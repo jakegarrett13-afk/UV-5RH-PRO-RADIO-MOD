@@ -15,6 +15,7 @@ import zlib
 ROOT = Path(__file__).resolve().parent.parent
 CAPACITY = 0x200000
 CUSTOM_START, CUSTOM_END = 0x190000, 0x1fe000
+DEFAULT_DEVICE_ID = 'UV-5RH'  # TEXT signature/device ID for newly commissioned radios
 
 
 def digest(data):
@@ -43,9 +44,11 @@ def make_token(backup):
     return b'PRO3-INITIALIZE'+struct.pack('<I', zlib.crc32(backup[:65536]))
 
 
-def profile_settings(template, tune):
+def profile_settings(template, tune, device_id=DEFAULT_DEVICE_ID):
     from configure_boot_tune import boot_payload
-    desired = bytearray(boot_payload(template, tune, '0.14.2'))
+    from configure_device_id import patched_settings
+    # The template's own device ID is never copied: every new radio gets its own.
+    desired = bytearray(patched_settings(boot_payload(template, tune, '0.14.2'), device_id))
     # Copy user interface preferences, not saved observer coordinates/band state.
     desired[32:40] = struct.pack('<ii', 0x7fffffff, 0x7fffffff)
     desired[56:66] = bytes(10)
@@ -117,7 +120,8 @@ def prepare(args, out):
         channels[i*32:(i+1)*32] = channel_record(raw, used, scan)
         if used:
             active.append(i)
-    inhibited, desired = profile_settings(args.settings_template.read_bytes(), (kernel/'startup_tune.bin').read_bytes())
+    inhibited, desired = profile_settings(args.settings_template.read_bytes(), (kernel/'startup_tune.bin').read_bytes(),
+                                          args.device_id)
     logo = ROOT/'artifacts/radio-0.11/reaper.rgb565'
     if len(logo.read_bytes()) != 40960:
         raise ValueError('Wrong Reaper dimensions')
@@ -227,6 +231,8 @@ def main():
     p.add_argument('--stock',type=Path)
     p.add_argument('--settings-template',type=Path,default=ROOT/'artifacts/radio-0.14.1/settings_after_startup_tune.bin')
     p.add_argument('--expected-plan-sha256')
+    p.add_argument('--device-id',default=DEFAULT_DEVICE_ID,
+                   help=f'TEXT signature/device ID for this radio, up to 12 characters (default {DEFAULT_DEVICE_ID})')
     args=p.parse_args()
     out=unit_folder(args.unit)
     if args.action=='backup':

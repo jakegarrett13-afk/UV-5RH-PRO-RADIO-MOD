@@ -134,7 +134,7 @@ py tools/general_tx_check.py --kernel radio-0.14.5 --timing --boot --screen --ap
 
 ### Converting a stock radio
 
-A stock radio is converted in seven steps. Pick a unit name for it, such as `radio-03`. Each step checks the one before, and nothing is written to the factory data or calibration. Between steps, wait about 5 s after the radio restarts.
+A stock radio is converted in six steps. Pick a unit name for it, such as `radio-03`. Each step checks the one before, and nothing is written to the factory data or calibration. Between steps, wait about 5 s after the radio restarts.
 
 1. **Back up the stock configuration** with the radio on and running stock firmware:
    ```powershell
@@ -154,15 +154,14 @@ A stock radio is converted in seven steps. Pick a unit name for it, such as `rad
    ```powershell
    py tools/commission_new_radio.py prepare --unit radio-03
    ```
+   The radio's TEXT signature (device ID) starts as `UV-5RH`. To use your own name, add `--device-id YOURNAME` (up to 12 characters, no spaces).
 5. **Apply the plan.** This installs the channels, the nine apps, the Reaper logo and the settings, verifies the factory data is unchanged, and then enables transmit:
    ```powershell
    py tools/commission_new_radio.py apply --unit radio-03 --expected-plan-sha256 <plan_sha256> --port COM5
    ```
 6. **Update to 0.14.5** with the `install_test_build.py` command above.
-7. **Set your own TEXT/APRS device ID.** The default settings use the developer's ("Jake"):
-   ```powershell
-   py tools/configure_device_id.py --name YOURNAME --port COM5
-   ```
+
+To change the TEXT signature later, run `py tools/configure_device_id.py --name YOURNAME --port COM5`, or edit it in Settings on the radio. The APRS device ID (default `UV5RH-1`) and callsign are separate, and are set in the APRS menu.
 
 Keep `radios/<unit>/` safe. It is that radio's only full backup and can't be recreated. The `backups/` and `radios/` folders in this repo belong to the two development radios: they are reference copies, never to be written to your radio.
 
