@@ -1,0 +1,2223 @@
+{
+  "source": "UV-5RM PLUS project folder (local)",
+  "commit": "256d6f15bc745c458818eae38c819ea48040a2be",
+  "dirty": false,
+  "files": [
+    {
+      "path": "firmware-source/.cargo/config.toml",
+      "sha256": "39c2ac4babe0929f0fdcf6e496005551da32edca5c8e674b880f018fb9ee173f"
+    },
+    {
+      "path": "firmware-source/.gitattributes",
+      "sha256": "c1b7119c2042f9a03132e7c4bf1781c726ebea9b5a8c600f6a4a2281cc6e89fc"
+    },
+    {
+      "path": "firmware-source/.gitignore",
+      "sha256": "5cc300e7450b10b2326fe4a47ac4b04808a4da2f5a0de934738193b954668f8c"
+    },
+    {
+      "path": "firmware-source/abi/build.rs",
+      "sha256": "0e248b6e9c496d1d3b88a4e0c45135de4bbcfd432884a3efc73164c500f8f4bc"
+    },
+    {
+      "path": "firmware-source/abi/Cargo.toml",
+      "sha256": "4c1eb28dfe231d0ac6b8291118b94a2eb9e64429169c161fc2ed1bac321cb630"
+    },
+    {
+      "path": "firmware-source/abi/src/lib.rs",
+      "sha256": "a7add33900ba8cc7c6ac6596e8f521b83b3f3b3ce8dc9c73e371eea1d16e1ff8"
+    },
+    {
+      "path": "firmware-source/apps/bandsweep/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/bandsweep/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/bandsweep/Cargo.lock",
+      "sha256": "73d6ab65059bee991b7522aaf0d80adf9abb685e2f1345fbb54ed696f26bcab6"
+    },
+    {
+      "path": "firmware-source/apps/bandsweep/Cargo.toml",
+      "sha256": "954b7e31c1fab6711d4503380d18e7708391d98748eb4b9dbcbe0ca011c3b46d"
+    },
+    {
+      "path": "firmware-source/apps/bandsweep/src/logic.rs",
+      "sha256": "49a50473c7fc8926cebe9ed6b8a9552ae593a096910e7487102b25d06338cc61"
+    },
+    {
+      "path": "firmware-source/apps/bandsweep/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "firmware-source/apps/chanmgr/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/chanmgr/Cargo.lock",
+      "sha256": "615c0b0013ec102e4c36c92ff0ae62c0be3f5e10e7f3214dd44b9d8f1ca20e86"
+    },
+    {
+      "path": "firmware-source/apps/chanmgr/Cargo.toml",
+      "sha256": "b26dd783bde1b7ec3a03d03010e262ec6d133e7329c4d605bb6f7beea776c554"
+    },
+    {
+      "path": "firmware-source/apps/chanmgr/src/main.rs",
+      "sha256": "845fd05a25609bad09e8a01d3e749fdc4a73422abc41c5613a91f706e727f06a"
+    },
+    {
+      "path": "firmware-source/apps/fm/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/fm/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/fm/Cargo.lock",
+      "sha256": "471a6153dcecbea5ec0ec8388ee69bef08337daad174f60c0de5b4b572d3042f"
+    },
+    {
+      "path": "firmware-source/apps/fm/Cargo.toml",
+      "sha256": "03ad51c3ad583fa6e48444d188901f713dacc67548a293243295c96ce342c818"
+    },
+    {
+      "path": "firmware-source/apps/fm/src/main.rs",
+      "sha256": "6476d885c748797fa203679313bde53d1b5abdb855f9895059b1d2908cd18a19"
+    },
+    {
+      "path": "firmware-source/apps/foxhunt/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/foxhunt/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/foxhunt/Cargo.lock",
+      "sha256": "2dce54d1fa308b8b4f1b039f9230933c91652d8e0534fac1bbb67f2c1cf0e987"
+    },
+    {
+      "path": "firmware-source/apps/foxhunt/Cargo.toml",
+      "sha256": "32eda021ac43e28146c085e131248593a6a885ac3531dda8800360058ed509e3"
+    },
+    {
+      "path": "firmware-source/apps/foxhunt/src/logic.rs",
+      "sha256": "55fdceb5823e9e0d29fe8d7333fe926267a0852fcb81f59f5fbcbcd2194b0b86"
+    },
+    {
+      "path": "firmware-source/apps/foxhunt/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "firmware-source/apps/hello/.cargo/config.toml",
+      "sha256": "ae8a9dabf12132bcf66fc7453c61d71ce4b349ff608265de8e281137e44de3eb"
+    },
+    {
+      "path": "firmware-source/apps/hello/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/hello/Cargo.lock",
+      "sha256": "4ac646c5ef07deef70328ef4839f889aa84330b9415d1edba028b72078afea0c"
+    },
+    {
+      "path": "firmware-source/apps/hello/Cargo.toml",
+      "sha256": "185b8f83152a6c15b851936225255ba236539b3405315293c7ffce18bdf39cb8"
+    },
+    {
+      "path": "firmware-source/apps/hello/src/main.rs",
+      "sha256": "2aaa5ec8f8589ffda362773bc5c404468ecc8e62d0000ae365f372fce85c064a"
+    },
+    {
+      "path": "firmware-source/apps/qtscan2/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/qtscan2/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/qtscan2/Cargo.lock",
+      "sha256": "96ea8b9b69ce1e632e8bf1b612c77d57212c0d3bb72db8f8f566fdfaf1d9c370"
+    },
+    {
+      "path": "firmware-source/apps/qtscan2/Cargo.toml",
+      "sha256": "6fed6c7d2dcdb64aad9c012cb1006b10771072a07c2243b96a2bc3e2fbf3b609"
+    },
+    {
+      "path": "firmware-source/apps/qtscan2/src/logic.rs",
+      "sha256": "f649c73572ba78899ddbed0ecbc29985978eeda3a48c558d6c40384eb056c061"
+    },
+    {
+      "path": "firmware-source/apps/qtscan2/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "firmware-source/apps/rptfind/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/rptfind/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/rptfind/Cargo.lock",
+      "sha256": "3034874ea8bd4139d8d1f95737dff45f17d2da1988c4a3dcf31a421360b4b0f6"
+    },
+    {
+      "path": "firmware-source/apps/rptfind/Cargo.toml",
+      "sha256": "a52e01f451bd2735e518d3567c7ae52239dacdd136fb98fab5110751eb0f9ab8"
+    },
+    {
+      "path": "firmware-source/apps/rptfind/src/logic.rs",
+      "sha256": "745fe3c8aab10bd22b5c46a804bbcbabb06438951e0667c29f7d7ad53de770ad"
+    },
+    {
+      "path": "firmware-source/apps/rptfind/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "firmware-source/apps/satellite/common.rs",
+      "sha256": "de26aa71c24a1d3614faf470da29aecc8393a2d6f22c795501e020e345f12782"
+    },
+    {
+      "path": "firmware-source/apps/satellite/list/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/satellite/list/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/satellite/list/Cargo.lock",
+      "sha256": "a5c00f2fdbebfccae6f29b5ae3d85bf359c28af4b874a4c3574b9a9b5794f872"
+    },
+    {
+      "path": "firmware-source/apps/satellite/list/Cargo.toml",
+      "sha256": "e8a313bbe48f02d3f761d388426627d233184696780896294e945d8cdfe1796d"
+    },
+    {
+      "path": "firmware-source/apps/satellite/list/src/main.rs",
+      "sha256": "255517e081e41d9ed4c80bc9cfba64f118bf6fb307319eaeb0349644bc9e275e"
+    },
+    {
+      "path": "firmware-source/apps/satellite/predict/app.x",
+      "sha256": "b60d05c56131533bf00324c0addd8d0dc594a96ce6f578456726816ef711a670"
+    },
+    {
+      "path": "firmware-source/apps/satellite/predict/Cargo.lock",
+      "sha256": "d289c21cd948eb6f27ab20b6c22e91e1b7c7f0296afee9f9798b9ee1fc94e2fc"
+    },
+    {
+      "path": "firmware-source/apps/satellite/predict/Cargo.toml",
+      "sha256": "8eedb75555493de47b9ff08a953381dd0ddd131d1c0f8f1d76bb2dec35297ae4"
+    },
+    {
+      "path": "firmware-source/apps/satellite/predict/src/main.rs",
+      "sha256": "a707aded9496e9635304d6581748500628577d6a3fc9325ee9f4641c5333e027"
+    },
+    {
+      "path": "firmware-source/apps/satellite/track/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/satellite/track/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/satellite/track/Cargo.lock",
+      "sha256": "0be55241db80d14e730e6330d07524f8c90f0c39c9e3043c9afef85ef34ea824"
+    },
+    {
+      "path": "firmware-source/apps/satellite/track/Cargo.toml",
+      "sha256": "9e1a8e5609934569631f5d647ba108b6abdcbb1e04e24415768432ad7cb4504d"
+    },
+    {
+      "path": "firmware-source/apps/satellite/track/src/main.rs",
+      "sha256": "9765da17816d26891a43325e507284e6c612f31f0ee80c0005239a7b7208f855"
+    },
+    {
+      "path": "firmware-source/apps/scanqt/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/scanqt/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/scanqt/Cargo.lock",
+      "sha256": "c4f35a6963f56b4c87cdeebb1e04ffd537eb0f4304f1e4019302e076ef910a19"
+    },
+    {
+      "path": "firmware-source/apps/scanqt/Cargo.toml",
+      "sha256": "aa4660209da5505f8845ea22045e5bd84f04822b94a3eee2a0799f63e5aff8f6"
+    },
+    {
+      "path": "firmware-source/apps/scanqt/src/main.rs",
+      "sha256": "1ab09d680e47579a68db76bfe7674feef6685c5faaaad6960ffd479489cd4b13"
+    },
+    {
+      "path": "firmware-source/apps/scramblelab/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/scramblelab/Cargo.lock",
+      "sha256": "344ba11f0b544b014c198dc52f9eb34f7fa9b38154905452ff9dbf9550c5f4d2"
+    },
+    {
+      "path": "firmware-source/apps/scramblelab/Cargo.toml",
+      "sha256": "d5e84a6017b2b672e854d69a9d326a1d79d6a8ed66e6eedcf79fc606ec1cb24e"
+    },
+    {
+      "path": "firmware-source/apps/scramblelab/src/main.rs",
+      "sha256": "ec7b6d2532863c0cc5dd3d34c1190a5e4a28f6fb455812c1e121d9f8e39722d1"
+    },
+    {
+      "path": "firmware-source/apps/search/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/search/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/search/Cargo.lock",
+      "sha256": "51ed6cd354b89a4b560509f5129ae39000e91ad8847fa450eeaa593478045f30"
+    },
+    {
+      "path": "firmware-source/apps/search/Cargo.toml",
+      "sha256": "52097d65eb5ca7798139de51e5210b64d952afc3d88dfeb3c3995d5355e5f8ff"
+    },
+    {
+      "path": "firmware-source/apps/search/src/main.rs",
+      "sha256": "85eb5997a7786884ccb2526e9c41c3984f9395ca66fcd291961ef39ed3214834"
+    },
+    {
+      "path": "firmware-source/apps/search2/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/search2/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/search2/Cargo.lock",
+      "sha256": "535eafc10c8b65421a35d26a97c64ab17255606401fc4e515b6dbb6a09448b18"
+    },
+    {
+      "path": "firmware-source/apps/search2/Cargo.toml",
+      "sha256": "f6a7bf92d78b053c1209207d6eeab29bd3d9c032c58b99d593acfe08d6b07770"
+    },
+    {
+      "path": "firmware-source/apps/search2/src/logic.rs",
+      "sha256": "ca9f77d945d6056e3805a37ae6b115235e24f596abac4e43b314777dd95e7549"
+    },
+    {
+      "path": "firmware-source/apps/search2/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "firmware-source/apps/settings/common.rs",
+      "sha256": "cdad574fe02b62f00039553528f33e7043ed20e4e8a526dc04fce457323bb020"
+    },
+    {
+      "path": "firmware-source/apps/settings/menu/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/settings/menu/Cargo.lock",
+      "sha256": "89a1df15d85d8bca1d1c23d70e58ad2141c4ca348ef321417ead2ce377194a1a"
+    },
+    {
+      "path": "firmware-source/apps/settings/menu/Cargo.toml",
+      "sha256": "c30154beb34c1525bbd3f8b8dcc7d593bc9b8e2ca597ab7f31ed3cbb2810d5df"
+    },
+    {
+      "path": "firmware-source/apps/settings/menu/src/main.rs",
+      "sha256": "25f08c2d0660af5593281115b882c127950899f46c1266d409907c103b23e93e"
+    },
+    {
+      "path": "firmware-source/apps/settings/radio/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/settings/radio/Cargo.lock",
+      "sha256": "915fccc410653896b93e6306dbe3b6a454a092e303d614957ad355993302693e"
+    },
+    {
+      "path": "firmware-source/apps/settings/radio/Cargo.toml",
+      "sha256": "ccd293d40a5756f9c7e73dd899195cd76b6dd9b685d184a1423d5d69c664b128"
+    },
+    {
+      "path": "firmware-source/apps/settings/radio/src/main.rs",
+      "sha256": "47aa19eaecd4b5f839f9b0d612a3680d3aeb4699ad2818fcc1ca54bc353a19d7"
+    },
+    {
+      "path": "firmware-source/apps/settings/system/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/settings/system/Cargo.lock",
+      "sha256": "df80153c294177e3d7c303d27abc05850177cd0c5103df705a47aeaa7e09ef91"
+    },
+    {
+      "path": "firmware-source/apps/settings/system/Cargo.toml",
+      "sha256": "1ee922ab3cf09b0c8880fde28ff5357de27505b925b37b3dbb295522eee067a2"
+    },
+    {
+      "path": "firmware-source/apps/settings/system/src/main.rs",
+      "sha256": "1f6223514e08a4db0e79b227712d47903801d78c4fffa113a5fbbaf334f03193"
+    },
+    {
+      "path": "firmware-source/apps/spectrum/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/spectrum/Cargo.lock",
+      "sha256": "b56d6f0ffb85cc2d7caf33c84c5519a23390992d0584ae4d2b9d3340b58fbb27"
+    },
+    {
+      "path": "firmware-source/apps/spectrum/Cargo.toml",
+      "sha256": "0393e99dbbb9d0a25c450e741bf740c047adfc2d7ea9b16a55a3b28ec339f142"
+    },
+    {
+      "path": "firmware-source/apps/spectrum/src/main.rs",
+      "sha256": "803fcf47b9bd252e076da444115ebd623aabe8956e9fbee619c351eae24df5ac"
+    },
+    {
+      "path": "firmware-source/apps/textapp/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/textapp/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/textapp/Cargo.lock",
+      "sha256": "f8faa4338f14e65b63bc856042cca76f0dcbc7a7d5d77c61431b477a06b13c3e"
+    },
+    {
+      "path": "firmware-source/apps/textapp/Cargo.toml",
+      "sha256": "c7c52274245555c2e43bfc4f40c99fdb2901f78230f1b4dade9ceb768dcc266b"
+    },
+    {
+      "path": "firmware-source/apps/textapp/src/logic.rs",
+      "sha256": "1bcbc1ef859ff075101ca4d09a5ee4a90cffb6e155384be5adbf03c931a46806"
+    },
+    {
+      "path": "firmware-source/apps/textapp/src/main.rs",
+      "sha256": "607a8df305d7094cfb4b212436d060d39ce00d654202ae1f3d866cdab706609c"
+    },
+    {
+      "path": "firmware-source/apps/txlab/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "firmware-source/apps/txlab/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "firmware-source/apps/txlab/Cargo.lock",
+      "sha256": "45ba1659111c769f58cc665a53d8c4fe6d9689080e86162d98689d916aeeb22f"
+    },
+    {
+      "path": "firmware-source/apps/txlab/Cargo.toml",
+      "sha256": "ae6702d2ff2f157e0718daca24e2fc7122f2fcb8e8c9f052a1a60b73a29c3147"
+    },
+    {
+      "path": "firmware-source/apps/txlab/src/logic.rs",
+      "sha256": "e7af837962e7e4122e5d7831a076c20b76a9296aae81cd0d04573f127ce7495f"
+    },
+    {
+      "path": "firmware-source/apps/txlab/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/.gitignore",
+      "sha256": "44c92e3a70ad3307b7056871c2bdb096d8bfa9373f5bf06a79bb6324a20ff2fb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/build.rs",
+      "sha256": "c63b54c6b3c28734d2614e1e857dfdfec6bf9e997f18aeb797d454bbf1247e50"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/Cargo.toml",
+      "sha256": "a9442d6b350994b7b8e0accc51e3da528a17d25efb5979a325a363fd9fe1fe1d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/device.x",
+      "sha256": "00e71a1567c622920df980ddbb262592b52a250e80af86b4a139d914635243a3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/ctrl1.rs",
+      "sha256": "73d70cbb1c3714f0e3195792ffc8373309d9a926f57dd3ae629c3c9d88102898"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/ctrl2.rs",
+      "sha256": "90f7837b3c565ac4589fba3db7a518faf756115c9621357404ee87e0cee1c6bd"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/odt.rs",
+      "sha256": "9415bcf1112698dfaad9f2a9a5575eeb56b3c05f880a3a4e584136fd008b75df"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/osq1.rs",
+      "sha256": "824b97761bb29790a19e523d4ddba3fd8f42d1a8790470a4565c512560c1f9d8"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/osq2.rs",
+      "sha256": "89cc59710308fc3dd3e3de087cf6bc97cd595086cfdd8cea5e302edb6d7f7622"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/osq3.rs",
+      "sha256": "5c8a2454f01b9497d6b9f0767e40a6eb4294f4a0426ab57b3e3157bae290028e"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/pcdto1.rs",
+      "sha256": "aca3fc7cabddc39d8b2d0565e6c62752576b0b3a0c210db3852c4b7216fa3bd4"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/pcdto2.rs",
+      "sha256": "563dd514a27e6e51750c4412c7723bca145ff48265c334e57a9176c7fabffeaa"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/pcdto3.rs",
+      "sha256": "1ff818d751aff8b8a69e7197c33a2996580b98aaecc31c1b7898c2733cc70da7"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/pcdto4.rs",
+      "sha256": "3618de6c7ec4c3a452f7d26be945d501ec5f17a6c410b4912c3185697ef2fdc4"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/pdt1.rs",
+      "sha256": "ef53e215d1ec8b7c2f76e3fa7496581b561465384e5233949734c2cd513ddca4"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/pdt2.rs",
+      "sha256": "1c50d8d1050ad96253f53854223c6e177fb6c9055aa582c92dd1281fd3c05d48"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/pdt3.rs",
+      "sha256": "77dfcd71755ba55e0ff94d45669299c2aed618df839392402723e076307ae059"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/pdt4.rs",
+      "sha256": "3f7dde6eae69cc2f048497aa1ef0ebd3b7ef889bda4dcef943249af72334b6cd"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/psq.rs",
+      "sha256": "94a8f30a4b3ca07ede023563dcc8401d5ab60b0a0c881352b4f36b4c2cde7f75"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/spt1.rs",
+      "sha256": "41b4cd3d14f9ccb8726af4f4ae188b65da2c6fc1da1550de466c5086f5018e6d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/spt2.rs",
+      "sha256": "067be39b03a5e4374fbf30fbb59106e1a8e7b4022bd5d74813c8c24538f42280"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/sts.rs",
+      "sha256": "b0d52e8666dc58d2e3206ce29b4ed85657accc11808071207d345c84a85c5db9"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/vmhb.rs",
+      "sha256": "95c0adb93f2000304a66f049ab314baffbdc7ee3607665eb1aa8780e54825fdb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc/vmlb.rs",
+      "sha256": "08f462a8367d4f85278647859c509acf9c1447af19420e254978aa00b38e21c7"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/adc.rs",
+      "sha256": "018082604304ef52ffbc66df0d6e69bdb1a1a2697459e5cbecef63f9a44d95e4"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/cmp/ctrlsts.rs",
+      "sha256": "ce6be05f1fcb48d4594c70e52808c6a4de3ba4739c59f0f94511e9788111700d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/cmp/g_filter_en.rs",
+      "sha256": "a5bbf8416286ef3e0920eccb4c9e488ad55abe057fb2560736902dd297c609aa"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/cmp/high_pulse.rs",
+      "sha256": "80266952c113f23d95ba3ba85d57a5aaa97de447e5025eea69b28e1023c55c7d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/cmp/low_pulse.rs",
+      "sha256": "cfd4544dd78aaf0bcdd1b24d5ea3230b802fc2d80998605028b5ee1551bee600"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/cmp.rs",
+      "sha256": "612e89fb3c373f5b701f21a709e51ace510dc480f909bc6475d0c0624ffc20b6"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crc/cdt.rs",
+      "sha256": "1a9469a46fa271a4608d23e5afed8a86432c951aff27eb39a61ca47937d5cdfd"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crc/ctrl.rs",
+      "sha256": "202cda7b50d71e69e9699e2be9eb456a4f870ed45c0f63a7a8274ed14c02a037"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crc/dt.rs",
+      "sha256": "2a5b17f86ae05fa78ca9682a0ab6e56f7cc16c3573f822b9d6cc0262192f9c0a"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crc/idt.rs",
+      "sha256": "0c88064043d29978c43743b40131b9523e63ad1ac44f4234f6e8c725cd3d34e5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crc.rs",
+      "sha256": "c14871aa7cb75fc9f7910d3cc41bc980c75fe1bc01a17a82059d342ffa0c1353"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/ahben.rs",
+      "sha256": "88e05e062aef8ef6ab068503c56def7a1c63a207aa7cfeeb65be816cded63aa5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/ahbrst.rs",
+      "sha256": "dfbc67cdc3833a9d3e92fb8518e3206f7e0415cac52aac2be85a5f8acd82504c"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/apb1en.rs",
+      "sha256": "10472900672d6b020d3f256e2cc2241940646d742a33c0bbe781670bcaaaf7ff"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/apb1rst.rs",
+      "sha256": "62dab2a7b6de37d54a589388c32891bf73f483c7ec304d0531a452ffc432cfee"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/apb2en.rs",
+      "sha256": "7930f1ac066c6d0e50dd3ee985d12830dd56530dba0cd472270a59124b846d21"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/apb2rst.rs",
+      "sha256": "908a0a9030e71d0280acaf213f1ca6aa674f9a07a01cca5ba1bb2bf132bbd6bb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/bpdc.rs",
+      "sha256": "43167984acfc7308faf24cfb36fe3dbb9c6e68d38887e8254afe9e50017aa51b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/cfg.rs",
+      "sha256": "d2be44f47857e50a02b4ba7c0be5930cffe076b1c33e0911dc5fa14c446c0c41"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/clkint.rs",
+      "sha256": "05a4b84f0934f88b5d5e0672d9ee5787e693501d7eb563e1b3d8e80d4eb92146"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/ctrl.rs",
+      "sha256": "d856ecf5bce336afef2584e774257f9e66cab5d1a90d7a930828ff570fbf9014"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/ctrlsts.rs",
+      "sha256": "78076123fe2606ffb712d16bde5e8a172b0fe830e919a08b0af87c2928cf70a2"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/misc1.rs",
+      "sha256": "5105a6081a2305d2d92c919c432120410595659f3220e32e3af129fe473d040c"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/misc2.rs",
+      "sha256": "20e8d9e7a50341a41c38247b0eb03da2d666745e6a81f686131d8c3e6d5ba2ce"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm/pll.rs",
+      "sha256": "8858e93bbc76b60d98369b38e7bbe637711a6233b6f595e281ec8398d87f2531"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/crm.rs",
+      "sha256": "ced3eee5ad79b3eaee9bc69c068cc800d99696ef1200ccb1d5b0a5a5d6302567"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/debug/ctrl.rs",
+      "sha256": "1faa4fdf866e749f70ac7740b43c8e58a1221d99507942ee8f9f0e85fb20dce7"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/debug/idcode.rs",
+      "sha256": "6b31d3788bb5d5ac1215e284ca67e140440629c6f9e6b70315a675462f6dad89"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/debug.rs",
+      "sha256": "b0550dbab8826db0da9a7ad573dfb57d501f6852d07d22b21b00d1aa75c8a135"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c1ctrl.rs",
+      "sha256": "5620de2c70a3c9f4b1f18645b03e68353c9354a1e14af91f46a34536aaacc4dd"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c1dtcnt.rs",
+      "sha256": "0ac390994d1e16d675695f20e1fc8d5cdda35598f01bebe5ac4291ec43e632d4"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c1maddr.rs",
+      "sha256": "db938b589f56425730aa5e890d16b7f08b367d7406d747eb28caa84685f709a4"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c1paddr.rs",
+      "sha256": "756cd76bf988dcbc14565a3cb233dfee89f1a4929d0f36644ad782c73fc3d2d8"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c2ctrl.rs",
+      "sha256": "26e40c3b060ae18ce61e0c8beac4f2e29519a7f39913ab9d89e32dd2ec7071bc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c2dtcnt.rs",
+      "sha256": "d6ba9b40e7db6d0cc2d4ac5ac1f866fa54511ff049e93f3c9d8929651021017c"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c2maddr.rs",
+      "sha256": "3360059de3568a7f036d411e282feffd7145091cbffeabec10951192f5d95a53"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c2paddr.rs",
+      "sha256": "d8a8c0bb095408bafb5ef60a343d5b686e4a4aaadc651e1acfa374e1a770d950"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c3ctrl.rs",
+      "sha256": "f1fae5c84d72db39591293d496b3c053f0e1b2f61b528681067abfaf8c10e879"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c3dtcnt.rs",
+      "sha256": "dbcc6d9b9f9cc3d9e853a48bdcb2ae4dd8f0cdf21ad933ad132101837790edfb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c3maddr.rs",
+      "sha256": "a883fbb8eda364d7b6be6c512999e2aa2465d7cf0b59c8e7800c8d5bde4df410"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c3paddr.rs",
+      "sha256": "2107742fbf8f68bd09b9d82579e4f30605a3acf5765f59b8b1878ea1ffd66ac1"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c4ctrl.rs",
+      "sha256": "5fc5c507720f57475d6b2eee3a72a832144fe2ddaac290133f2be8dcf64734bd"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c4dtcnt.rs",
+      "sha256": "c593070cd55bbc939ed09e2f13ea4e3da5d3e704124adfd03d1d4fb655129d3d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c4maddr.rs",
+      "sha256": "e2ef71f85b0d7ab88bae6d36c708df190a51d923bfd4d7b930f3a7eef1a2d2e2"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c4paddr.rs",
+      "sha256": "dd34faad007935d93ddc248f45e8584719d6ba6085c82f9f0f7aa028d60cdf07"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c5ctrl.rs",
+      "sha256": "8037c5f563d69054279a568c655de75250fcfe5850fdd7fe57d3e2721f46f343"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c5dtcnt.rs",
+      "sha256": "09b43a7b94e518af357978413c110d05e6674fd1b41753a9903c845d880ca3d3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c5maddr.rs",
+      "sha256": "a13094a0db8ce230166bace993d26cf29e90462cf5dac0b05cd02754546291b1"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/c5paddr.rs",
+      "sha256": "172bec9509654a028028195e0d5ca3d764d1ada17312c9c8dd0c02859db23ffa"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/clr.rs",
+      "sha256": "473697e7d99ef60d1d052c4a26c35c94fc0330ff03e7dc4a4cf28e73bd1a70c7"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1/sts.rs",
+      "sha256": "2ec19c222cb3e27199a61490186853938a893466d03d598aa4510ca22f3ec0bc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/dma1.rs",
+      "sha256": "236a9aa20814771d8a9b969aca2a862792f616c66245d3e624a5ca3ee1e5f5bc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/ala.rs",
+      "sha256": "0e4c5bf40afccba6e5c2f796351248da563ac6aa087a0b2ff863f973b765742d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/alasbs.rs",
+      "sha256": "2efedbca0eed25f3c3c2a943c3ef824218549ebfe178e49a2354a1a035b59f55"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/bpr1dt.rs",
+      "sha256": "b6b11d3f396422f16995e53adf5a6dfa75db41eb6450004359c834c29c821fa9"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/bpr2dt.rs",
+      "sha256": "b2d05c4dbe7dee8cfa63543ffc3bfd5ba765354a2af3eb4f7f6e44ed87d8596b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/bpr3dt.rs",
+      "sha256": "d307e9685640fb6712837787c0c715b6a73040c271ad9999c7789b753acf393f"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/bpr4dt.rs",
+      "sha256": "0e532d6a6184f02eae722755e7ac9b156fdc62051515748bde363a82df58dbd8"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/bpr5dt.rs",
+      "sha256": "69ea1dae9d464f881d112bf92d173dfb6db945fc3efe158eb9b143d1d137fde1"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/ctrl.rs",
+      "sha256": "6a6681dc759ff0a96f44af5763a07dc1303d77ae71ee452aba42b65fb70c6fde"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/date.rs",
+      "sha256": "765b47c9cdb1f1fce707e6971319565d84cf7600fe34390278ed75ebdfb00e73"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/div.rs",
+      "sha256": "7694da1b9bb91bd668658882a011a1f64e33b48111bfdcc2f25576f8dd845b53"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/sbs.rs",
+      "sha256": "87b4906666fde8729b066902bf484b954da8f74682771fa4856f4c8e89ff5564"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/scal.rs",
+      "sha256": "50745df402d5ca12379bbcbf8586af50813f41fb2ecb35fcf17735232acbb467"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/sts.rs",
+      "sha256": "bc8d358b8e1638d6fca4bbe1e1d77abee301a8dc3708ebc8a967ab0392570bfc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/tadj.rs",
+      "sha256": "a67d63c1c48a4eb02dc31e068792e3b29d7f7bba6a6ab94583e9add96adfe211"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/tamp.rs",
+      "sha256": "394ddc2cecb186f00be6563feb091e964d55d78e26ab093481e9bec6c82a10b8"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/time.rs",
+      "sha256": "93f14af1777acaa6ab38ddc8d4d644b9b0f16705d26e3edf88fce6d1f0db6e78"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/tsdt.rs",
+      "sha256": "2f5724a67f6e49665503306086a7a1509338f10074ad5e47c899707b0ff5495f"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/tssbs.rs",
+      "sha256": "b0f87644a2721bad5c4f420c8373e079aa28e9aa13ea0d5d272039e08f9c7d45"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/tstm.rs",
+      "sha256": "06381eaca9ff2f8ff26e4837e63ac5a11e385f2ebf65721d898dd85657843952"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc/wp.rs",
+      "sha256": "083162d3bdc27c885cd126702be5332fcfb8e2746203a8fb43730a261b023696"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/ertc.rs",
+      "sha256": "4609b4d9bd2221ea38ce5defbb795650f8ab23bb9ae16e1ac003b4b274f507ef"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/exint/evten.rs",
+      "sha256": "5f7a79ad608a8c89b42bb6bdce6e309828a18224a6c7178af8f31f362eec1447"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/exint/inten.rs",
+      "sha256": "4064ffb2f9b414395de6a2528390326e2f419ec51d8e3d24110d29acfbab00f5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/exint/intsts.rs",
+      "sha256": "afc6ef33fa5b2a18d759f126cc81b5a597c42677e18cc8ae98406808e1d34a18"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/exint/polcfg1.rs",
+      "sha256": "bff804ccf36cc180ee7854b3a01e09d2da02668d43b1a669a8510448aeb3c684"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/exint/polcfg2.rs",
+      "sha256": "def9f1465dae8fd394049fec0c165e49ceb526f9362659d4c21ac2f00b864cb0"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/exint/swtrg.rs",
+      "sha256": "a9f5df202ab3e6d183d40195509bd904479e7abe6b88fb3bc06bfaad7e0dcd29"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/exint.rs",
+      "sha256": "299c3bd54e133d0af6153b02bd740854d47d6d8404e4b1d2288517060ac11168"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/addr.rs",
+      "sha256": "2805ba952894ee69c70b11bbbd55497815a4b1bb1162cd72cb319203fc15f1f1"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/btm_mode_set.rs",
+      "sha256": "2ec0216bcce0cf25a1b1aef5e37428b9fd149c82d02797eef81d8b634817168a"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/crc_addr.rs",
+      "sha256": "333828e17eb02ad4017d539ee1eb19600165ae20426b6e9c19315e71a2b462a5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/crc_chkr.rs",
+      "sha256": "9fcd665c43c95bb97b9ad62b0840adad56659185350c844f81b0bd85ea94ce37"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/crc_ctrl.rs",
+      "sha256": "56fb301fbed57e671ac79a60f2249bb454ad25dc4bad0818b5701f6c41a2cf0f"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/ctrl.rs",
+      "sha256": "87786800b3836b95b95c2c471bdf5a6363a1107cd3158b47ae83215eb1ad4642"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/em_slib_set.rs",
+      "sha256": "c49b7d99d0cf70b02e4d223b0a4df11af119829d24862e818118a438094c8aaf"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/epps.rs",
+      "sha256": "4fd4adb09a527be1feaf5d4a1b23e1ed4e29c99252ffe0617b25f6616129edec"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/psr.rs",
+      "sha256": "1fc28a3be9cc74b4661e29d9051b5b7e869730a0e8762e11e1c14cf37db06c69"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/slib_misc_sts.rs",
+      "sha256": "1c0bd18e9ceaff1ee191140e5bdbf9ac3c0e5d3af6515212cddead81584b3684"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/slib_pwd_clr.rs",
+      "sha256": "9ed2a0d74c062cc436cc1d63d523c519d2defb8e96feaa8f7ffcd2c39742b0bb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/slib_set_pwd.rs",
+      "sha256": "1f1e46955f7d51fb5688ba17a1878869630837a0ddab60fac0a4c6cb279679f0"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/slib_set_range.rs",
+      "sha256": "56e1dcc01c8822b409718d8897b383f73d05b1dad8d2573205f08a2b8ef7cda2"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/slib_sts0.rs",
+      "sha256": "18258c1676e47d5b4930686bd35a0fed0db6221de625ce65f39f7131e47c721e"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/slib_sts1.rs",
+      "sha256": "e65a92cef9cf73909374e9f396c29f8b2b5d8fd17560bbf7ebc54650964c4b79"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/slib_unlock.rs",
+      "sha256": "e85f1e7e3f7e4a46ffb4d90c4fee7c7b178f20321dd1f8f593a356f23fefafe7"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/sts.rs",
+      "sha256": "7761286e1baa628521e5f12d8945f768c4f24bf14038d655d0931207fb212996"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/unlock.rs",
+      "sha256": "1610983417eb36e1db09ace0d967d51397bdf03a3745cd97159da4c175de6429"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/usd.rs",
+      "sha256": "cba127d8e6a97b79e95daa1edc7208d3b798d6f2f15422aca82e77ba2b83889e"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash/usd_unlock.rs",
+      "sha256": "d9440dcc1ea5ef3dc74a85a8f3cfbd826cc78040d451cbfb342a278049facd71"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/flash.rs",
+      "sha256": "3f320632c395b3e8e7413e82302edb6ff83bfecb328d336379b8ffe5f69788eb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/generic/raw.rs",
+      "sha256": "d2f486b422775819140c4bb7c218d8c06339b09cbffbe972b722d00145f1fdc0"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/generic.rs",
+      "sha256": "b062ce4aa4984febb20fef216251377afe3c4ecd7e29ef8c48633120a06b715b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/cfgr.rs",
+      "sha256": "677ef1a9fd568765f2f46d78d8eefe53bc6b9f15c58d8587bdc6c3284bf6d44e"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/clr.rs",
+      "sha256": "e377d8bbd2d5864e1dacf015ce7e496e26bd07646097b5e443921909aee2cf50"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/hdrv.rs",
+      "sha256": "7a68f8f9554dc4c7570d60630ca9af8a2edca2a0a4c463fd205c960bbbc82a38"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/idt.rs",
+      "sha256": "3af043933f967dba1077b8aed999fccad0210f64311b2a2a1ef3d84807b72378"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/muxh.rs",
+      "sha256": "0ae14e50516e503ced77c1a72d39fc4df59fca2695b41902a48a1e39057bf6de"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/muxl.rs",
+      "sha256": "3e79094f5666f1abee6e45980ff1f84e213af3347f0d7415d12a38f4fa32ac8a"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/odrvr.rs",
+      "sha256": "bdf15c14e227174bd0075376bf9a2b49ef2815588a7e3d8442e9fd17f2f4e2c6"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/odt.rs",
+      "sha256": "395d8252fc439ddd6de6f1c68105c95a35591ee00a51d877942212b4475018b7"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/omode.rs",
+      "sha256": "871ae1615a1594bcab5124885699de8a997b31413437028860e07885bda80a08"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/pull.rs",
+      "sha256": "0ca6d8377852851cd37311223c7e69e2310671c0d73a9eec21690dd7c241e815"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/scr.rs",
+      "sha256": "7088de92f5831d7a81ff7c57336453c5c6a0861d273713d3696bb2326653c3bf"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa/wpr.rs",
+      "sha256": "fd05a143fe50301dd3e3fb5e097051461a943cf15757d812056003015c956fda"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/gpioa.rs",
+      "sha256": "d0546fe858e9d0a25444a4a52819c28876901f727eabae2f5610aa08f8882740"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1/clkctrl.rs",
+      "sha256": "739676bfa3b748168239b8f8782cca01e7cd4d4343afd1a9473fa5152e400bdf"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1/ctrl1.rs",
+      "sha256": "fc47d3d7d427be16b27f20f8217744168adac7325974536a9a7b670068522b20"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1/ctrl2.rs",
+      "sha256": "418c0545328a90d7bcdba87dd7b8588549594b0159bda3adc7b7c6ceffa04434"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1/dt.rs",
+      "sha256": "a4f8036ee2951dba703cf0de7804c5f7f1ef3590456580619e3d7c4f84595cab"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1/oaddr1.rs",
+      "sha256": "6230ff5a704bc0eec53946749ec0beaf02b7276f343857d0e5d1723a7a5ef952"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1/oaddr2.rs",
+      "sha256": "c2d8436559fb05bb8c1b901c8d34dad926933127d3703cedaeeebcd42594ca95"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1/sts1.rs",
+      "sha256": "42b2a16fa882b61d92f61a7c3225b31cfd11f8fd8f234b6eaf928a9231d81467"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1/sts2.rs",
+      "sha256": "d04540b150b874c804c5614b4882f202f5e1dbed1b4a52c75f07f8682b44036a"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1/tmrise.rs",
+      "sha256": "f3a1f27242c12b9b7b1da129bd108325f69e6605900dd3b6c061c90cba0a7157"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/i2c1.rs",
+      "sha256": "8118c5fd9196a408b84546e539f46ab0f3a03d2f5d10beb1c8607713b79c88c0"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/lib.rs",
+      "sha256": "5b11ca8bc83da4b427222f7f1935e9251b5873ff66599d29e12301f8bdaab1af"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/pwc/ctrl.rs",
+      "sha256": "8882133a6ac27e75ecb25ffb4e7f51d55d05a41fd99551298dffb887c56951da"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/pwc/ctrl2.rs",
+      "sha256": "7a0ecd3af6ecd11507d8891a32d65dd6c9257d65642275647bec77d02e6de7c3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/pwc/ctrlsts.rs",
+      "sha256": "f13cade5e90fff42146635d86156ffa6af0466ee8dfd76865f57e948daaa888d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/pwc.rs",
+      "sha256": "46ab2fbda017a1ecc1a5dc3360642e818ff49325a457a4d71bedc1931f2a0779"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/scfg/cfg1.rs",
+      "sha256": "3c0fb6e5eeeb122bbaa1d3fc9cf7382df7205acafa4bc4c58a51d459c3d7326f"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/scfg/exintc1.rs",
+      "sha256": "3b3a2e9bfe3b00cfaa7daa75b70473469da7489a97a24d49cfe4521351513d3d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/scfg/exintc2.rs",
+      "sha256": "d30b3b8fafc789faec3f664514908bc1c02c59920a02c121306800ede2db8882"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/scfg/exintc3.rs",
+      "sha256": "2468961c4d4de8d1cdb72a154f629edca7572b7ccf0de9e2777d4645d50b808b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/scfg/exintc4.rs",
+      "sha256": "98ef58345c7931bd56a71a27c8fde63e1126c22f35b6f3cd7c855381df03e6a2"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/scfg.rs",
+      "sha256": "71cdf714ec90dae8a5aa443e163d751c33d240bad57dd62912473e23e5af6da7"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1/cpoly.rs",
+      "sha256": "f079f7c3fbd6f4c46d04ac8a894761f019bd4ede4b8422b8e24cc6aa7e4e1860"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1/ctrl1.rs",
+      "sha256": "d2fdc01a2487f2a03ec02af945731a1aaae727dc61f9c37dd0373b93b5fd0cb2"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1/ctrl2.rs",
+      "sha256": "245ff633763786f8bd2262651f05e68e5c4c2ed0d8b4103277fe60e1131c7f49"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1/dt.rs",
+      "sha256": "eed4f14d30f6de8e6728d8fbe619f2cedbfe9ceb04785255dee973b4e8d571a2"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1/i2sclk.rs",
+      "sha256": "0f637149abb4b115f8845666c9ef4aa51962f11a625055e67b8f564b5c33aa35"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1/i2sctrl.rs",
+      "sha256": "e674f2fa12168bac438837c7767ae0777924f6120e57eca47459c43a9775b7a5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1/rcrc.rs",
+      "sha256": "6acf689aa343a85faca9bb121b7e62dc3466b7f265261bd9107fdb1c96b605fb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1/sts.rs",
+      "sha256": "a3a69901b6cec370126dcdf55433dc66cb92e07e3092126d93ef49ab9a8ae3dc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1/tcrc.rs",
+      "sha256": "388e217e35ef3487b198da428603da9f39330eafc3b0b9a0bdaa87cee8c7119a"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/spi1.rs",
+      "sha256": "efa9970fa678fef95b2ee5edc27e87d945d8c7ff853bac2925021e8dafe4cded"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/brk.rs",
+      "sha256": "86293707607721730d06de7294673cd2cfe220cff5f254d1bb0efa189033a556"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/c1dt.rs",
+      "sha256": "e0084f2df1e796350d19eb272da44c47a8e18cda926a08f5ee4b62fc9a6a53a3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/c2dt.rs",
+      "sha256": "485b82bdd78466386a2e1a9903bd900efb5fbeafe2e0bbcef3dcb26be53cf70b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/c3dt.rs",
+      "sha256": "93d240bed4d72f4313cd35d2cd9fe2d36d089928f6db6d5d801cf5931e18fa60"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/c4dt.rs",
+      "sha256": "355fd77edd5ef7144e0377c12c89fbe9fb9e9141fc83e9356ca979f34b2d78a5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/cctrl.rs",
+      "sha256": "569b95c4b67ff7fc4850b488b3bd9da0a0645cbaf44e7d0e98f2cb826a46826c"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/cm1_input.rs",
+      "sha256": "63d3daba1c25ac7a9b989e042496639a495d6fe0563a0080ca99fdf6fd097163"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/cm1_output.rs",
+      "sha256": "33fffa6d3522d4eda763beab24c9affa3b0db0e8edb7e4201d32dbbcea978ea1"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/cm2_input.rs",
+      "sha256": "9b633eae2d131ba4b7331ad721247f4b816ea961445cfe380bb638d472ac85d8"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/cm2_output.rs",
+      "sha256": "d2208d269a97ecfc2014690318dcd3286f318b9036dc4fc5c2d71c515519bc6e"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/ctrl1.rs",
+      "sha256": "f94fbf38489ff74ffa222571dc21eeb335115b1a503995ce984a1c6fa113c82f"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/ctrl2.rs",
+      "sha256": "b0c44c0d4e80627b5b6ae1274a217f8b1c7bb74bed1be45ef60fee0924b5a1f1"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/cval.rs",
+      "sha256": "e6e8eb46d4540d9107c203b9f12fc5b43bc2f5350593b28e9b431f4a4dbd4249"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/div.rs",
+      "sha256": "917663ea9dd72d60236a7883d3cae9423eb4edb05c20c6e6b25e500ebdd35d8b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/dmactrl.rs",
+      "sha256": "aae1ead2e912382d133d96f698691d18bc6301f560a0044728be8684bb097d24"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/dmadt.rs",
+      "sha256": "45102b2579b8af77b4e4a55d88858ecbccc29ae51d582dbc4a1082deff1a2bee"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/iden.rs",
+      "sha256": "76bd1a38001213845d18351a5220463ae33515f1b6a18fa81a10d45565d5eae5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/ists.rs",
+      "sha256": "c37235fbe672e17e156b5e636072938db9661f0b75805d19cdc6c140e270f486"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/pr.rs",
+      "sha256": "cca32c0fce06420cdeb186cb4f336c748f7a09848f9dc727747b318bcf759705"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/rpr.rs",
+      "sha256": "3eabaa85ead01da03009d9950db61c8bc9b6bb6c9bfd21cda53ef899f0eceebc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/stctrl.rs",
+      "sha256": "a387d7ea33dff9185dcc495979ce82e7e756d95959fba5a7f4d7d2c7b5d81bfc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1/swevt.rs",
+      "sha256": "74c3ffc9539d256782cc372958d71e552ac167f648a864b5a90902d2842ab409"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr1.rs",
+      "sha256": "3896071a1d36ea76b8a6007ce54dc65379125d46fbb8e1d0a621d780e7eb6757"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/c1dt.rs",
+      "sha256": "e0084f2df1e796350d19eb272da44c47a8e18cda926a08f5ee4b62fc9a6a53a3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/cctrl.rs",
+      "sha256": "c7e9dc9cbfd937d2ea4337c545f6f123a23b5560f0aee8bb1cdfc9a6edbc224f"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/cm1_input.rs",
+      "sha256": "e3956309dec73abb7e0fce425d085900b0cad53880cc5ed6dbc38f08f5c15d68"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/cm1_output.rs",
+      "sha256": "c5a8cef5ab85a4fb612c58b1fe500d8f30af763de8c7a6aed6f7d7937d13f781"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/ctrl1.rs",
+      "sha256": "881c597f5da6a82aad620644e763bfcb2e0d68969ce3f1f3989c8404ed09528d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/cval.rs",
+      "sha256": "e6e8eb46d4540d9107c203b9f12fc5b43bc2f5350593b28e9b431f4a4dbd4249"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/div.rs",
+      "sha256": "917663ea9dd72d60236a7883d3cae9423eb4edb05c20c6e6b25e500ebdd35d8b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/iden.rs",
+      "sha256": "e12f0e10697764e718ce7024654f0c4621c5862be1b1a581ec2876459c98de80"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/ists.rs",
+      "sha256": "353f755e00a0e97f6f6a6162252b3c988a457875a44c2f8f6ea2806463430c77"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/pr.rs",
+      "sha256": "cca32c0fce06420cdeb186cb4f336c748f7a09848f9dc727747b318bcf759705"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14/swevt.rs",
+      "sha256": "f0241f7b367637e294289133688300e5a4cdf741e3262ca39a4152ec9630a703"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr14.rs",
+      "sha256": "e545e7a8da152e53128f65e2d990228f034784d01cb065bc2b4f581d945032bc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/brk.rs",
+      "sha256": "86293707607721730d06de7294673cd2cfe220cff5f254d1bb0efa189033a556"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/c1dt.rs",
+      "sha256": "e0084f2df1e796350d19eb272da44c47a8e18cda926a08f5ee4b62fc9a6a53a3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/c2dt.rs",
+      "sha256": "485b82bdd78466386a2e1a9903bd900efb5fbeafe2e0bbcef3dcb26be53cf70b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/cctrl.rs",
+      "sha256": "c54b8ecafffe0a514822cb0446590b7a71af4bd41e56e03d8dabd52e72fbec2c"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/cm1_input.rs",
+      "sha256": "63d3daba1c25ac7a9b989e042496639a495d6fe0563a0080ca99fdf6fd097163"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/cm1_output.rs",
+      "sha256": "33fffa6d3522d4eda763beab24c9affa3b0db0e8edb7e4201d32dbbcea978ea1"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/ctrl1.rs",
+      "sha256": "f94fbf38489ff74ffa222571dc21eeb335115b1a503995ce984a1c6fa113c82f"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/ctrl2.rs",
+      "sha256": "cd7b623b514286c7cef3a50da5050dfedecd52b417bfd93d4f4d7990596a3ec7"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/cval.rs",
+      "sha256": "e6e8eb46d4540d9107c203b9f12fc5b43bc2f5350593b28e9b431f4a4dbd4249"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/div.rs",
+      "sha256": "917663ea9dd72d60236a7883d3cae9423eb4edb05c20c6e6b25e500ebdd35d8b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/dmactrl.rs",
+      "sha256": "aae1ead2e912382d133d96f698691d18bc6301f560a0044728be8684bb097d24"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/dmadt.rs",
+      "sha256": "45102b2579b8af77b4e4a55d88858ecbccc29ae51d582dbc4a1082deff1a2bee"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/iden.rs",
+      "sha256": "2ad0a52df06636e2dbf642c6fd8b265db213ba9cdb06cec063c697f76b2e313e"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/ists.rs",
+      "sha256": "1a34803a87b78fc49324b0895e6278f4a34251792f55c4b427dd55ba709ea40f"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/pr.rs",
+      "sha256": "cca32c0fce06420cdeb186cb4f336c748f7a09848f9dc727747b318bcf759705"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/rpr.rs",
+      "sha256": "3eabaa85ead01da03009d9950db61c8bc9b6bb6c9bfd21cda53ef899f0eceebc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/stctrl.rs",
+      "sha256": "3031a7cd5b9518121e8739369e5ba8ae3044b646db9f02755ba008d7504827ff"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15/swevt.rs",
+      "sha256": "10c6b3605aaf8ccb026079a6cfc5dcf4024cf22909443427e2500b11b4870826"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr15.rs",
+      "sha256": "d0a25ef795a300e9f59962f7b86da8d0c5887810a364a515b616fc610cc14239"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/brk.rs",
+      "sha256": "86293707607721730d06de7294673cd2cfe220cff5f254d1bb0efa189033a556"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/c1dt.rs",
+      "sha256": "e0084f2df1e796350d19eb272da44c47a8e18cda926a08f5ee4b62fc9a6a53a3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/cctrl.rs",
+      "sha256": "55832e18eab2f730b645c952958e168325ea53d722e6150da721fc06c0baece9"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/cm1_input.rs",
+      "sha256": "e3956309dec73abb7e0fce425d085900b0cad53880cc5ed6dbc38f08f5c15d68"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/cm1_output.rs",
+      "sha256": "a50218ca8d621fed280cfe575a5c33c327d366eb5923188a11e937c66566dfcd"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/ctrl1.rs",
+      "sha256": "f6bdfe64ef4eccc8323075bbaf7b14ec87852a8e2d04d86d507af0bb73b07650"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/ctrl2.rs",
+      "sha256": "3a5bda40bf51116f5d2875a3565511fcc7b91efed36cf752950f0c519d2ba33b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/cval.rs",
+      "sha256": "e6e8eb46d4540d9107c203b9f12fc5b43bc2f5350593b28e9b431f4a4dbd4249"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/div.rs",
+      "sha256": "917663ea9dd72d60236a7883d3cae9423eb4edb05c20c6e6b25e500ebdd35d8b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/dmactrl.rs",
+      "sha256": "aae1ead2e912382d133d96f698691d18bc6301f560a0044728be8684bb097d24"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/dmadt.rs",
+      "sha256": "45102b2579b8af77b4e4a55d88858ecbccc29ae51d582dbc4a1082deff1a2bee"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/iden.rs",
+      "sha256": "eab5a0894d4225fded1ffc5b03a2ae16205c01f3d9fe00be89d9cb76958adfaa"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/ists.rs",
+      "sha256": "712977242b12f40392401fe8c70f6813d8b3ebb41fe201c4b63a076e7f68c5b7"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/pr.rs",
+      "sha256": "cca32c0fce06420cdeb186cb4f336c748f7a09848f9dc727747b318bcf759705"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/rpr.rs",
+      "sha256": "3eabaa85ead01da03009d9950db61c8bc9b6bb6c9bfd21cda53ef899f0eceebc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16/swevt.rs",
+      "sha256": "88a0894ebeafdddbdff0a0a464475c29fce913712a41cac78cd5c607646245a5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr16.rs",
+      "sha256": "8e1cbc3aa7a7ff46811643c242f66fcc8824c5d629faf7970026780f7f3b71fe"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/c1dt.rs",
+      "sha256": "e0084f2df1e796350d19eb272da44c47a8e18cda926a08f5ee4b62fc9a6a53a3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/c2dt.rs",
+      "sha256": "485b82bdd78466386a2e1a9903bd900efb5fbeafe2e0bbcef3dcb26be53cf70b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/c3dt.rs",
+      "sha256": "93d240bed4d72f4313cd35d2cd9fe2d36d089928f6db6d5d801cf5931e18fa60"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/c4dt.rs",
+      "sha256": "355fd77edd5ef7144e0377c12c89fbe9fb9e9141fc83e9356ca979f34b2d78a5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/cctrl.rs",
+      "sha256": "f01037969e00706d71bcce16d0c8a863d74ad868a4930682fbfbd1c571f3baeb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/cm1_input.rs",
+      "sha256": "63d3daba1c25ac7a9b989e042496639a495d6fe0563a0080ca99fdf6fd097163"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/cm1_output.rs",
+      "sha256": "33fffa6d3522d4eda763beab24c9affa3b0db0e8edb7e4201d32dbbcea978ea1"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/cm2_input.rs",
+      "sha256": "9b633eae2d131ba4b7331ad721247f4b816ea961445cfe380bb638d472ac85d8"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/cm2_output.rs",
+      "sha256": "d2208d269a97ecfc2014690318dcd3286f318b9036dc4fc5c2d71c515519bc6e"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/ctrl1.rs",
+      "sha256": "f94fbf38489ff74ffa222571dc21eeb335115b1a503995ce984a1c6fa113c82f"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/ctrl2.rs",
+      "sha256": "bf6d06501301b91d1da19fd13f07caeb2325ba2cb0dbfb7130286deea8bf9b8a"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/cval.rs",
+      "sha256": "e6e8eb46d4540d9107c203b9f12fc5b43bc2f5350593b28e9b431f4a4dbd4249"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/div.rs",
+      "sha256": "917663ea9dd72d60236a7883d3cae9423eb4edb05c20c6e6b25e500ebdd35d8b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/dmactrl.rs",
+      "sha256": "aae1ead2e912382d133d96f698691d18bc6301f560a0044728be8684bb097d24"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/dmadt.rs",
+      "sha256": "45102b2579b8af77b4e4a55d88858ecbccc29ae51d582dbc4a1082deff1a2bee"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/iden.rs",
+      "sha256": "9dde3d0a6bdf4b0780e61cc07be8eb3fdae742cc713be708e30994dedc2a3412"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/ists.rs",
+      "sha256": "cb1a4c2d70218479fa0b595794d3a451a05163cf19945c8d5ef802f399c93484"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/pr.rs",
+      "sha256": "cca32c0fce06420cdeb186cb4f336c748f7a09848f9dc727747b318bcf759705"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/stctrl.rs",
+      "sha256": "a387d7ea33dff9185dcc495979ce82e7e756d95959fba5a7f4d7d2c7b5d81bfc"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3/swevt.rs",
+      "sha256": "b0f4e0b6caa3f8eb7ec673a241a862024de3c4954dfb8a29d61429315715e28d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr3.rs",
+      "sha256": "97620f2726d9e8a837a37d2c3444250beecfc5952e8db3f5537fa9028b3222fa"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr6/ctrl1.rs",
+      "sha256": "3c449928efe29884e1d6abca78762c6dea10f4b7fdba5164d415630324c276b6"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr6/ctrl2.rs",
+      "sha256": "f0fea6b9b3b071396889e2452e4add8a80108f5f742d266d58f92f5d3c75024b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr6/cval.rs",
+      "sha256": "e6e8eb46d4540d9107c203b9f12fc5b43bc2f5350593b28e9b431f4a4dbd4249"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr6/div.rs",
+      "sha256": "917663ea9dd72d60236a7883d3cae9423eb4edb05c20c6e6b25e500ebdd35d8b"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr6/iden.rs",
+      "sha256": "252b4e5b15139a595f284e2cb371457b20de9fe911197ac0948b2a32880a504d"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr6/ists.rs",
+      "sha256": "6949c5619f80a5e65c30dfafee83635d6c3ec35b035bcc4c478bdf38078e9725"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr6/pr.rs",
+      "sha256": "cca32c0fce06420cdeb186cb4f336c748f7a09848f9dc727747b318bcf759705"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr6/swevt.rs",
+      "sha256": "a6df8b98ebfab2e7c4be0006d5acd2570ec796cdc2f97f298934791786cf8257"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/tmr6.rs",
+      "sha256": "7230d88ff58f43c56566d8352609798492b65f1470dd414f314766ec41ae1e92"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/usart1/baudr.rs",
+      "sha256": "d2f21060a58fcaa05c49214d065a654344b6bdeaa488b13847d0da3dc19378fb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/usart1/ctrl1.rs",
+      "sha256": "0e18b06a47c87f5175726089322b82059fcde33e401e88cd9a1150d5f69aa54a"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/usart1/ctrl2.rs",
+      "sha256": "c43947b1f0cc9b054913b0fec5fe729da119160adf402b55917337d368787ee3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/usart1/ctrl3.rs",
+      "sha256": "1b6c454452266d23de26a8e378479c607228afff4fea91680faa7bec09594482"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/usart1/dt.rs",
+      "sha256": "4d502ee97aa5816ce5caa6fb1309d427b92f051f06641c8f8f9936b370b9b485"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/usart1/gdiv.rs",
+      "sha256": "3ddb94fcc56e4bd00fcbb82f8a779ec7d5b8b3912718f9979dbe4767d39c92ec"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/usart1/sts.rs",
+      "sha256": "3e28aaf62ae162155339be7d6a6122ef2416f9f6ca0620cbf1a83bc463af7c63"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/usart1.rs",
+      "sha256": "114577149d4f26671b29309c65fd8f17b641096feb309933757f4089c8363c8e"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/wdt/cmd.rs",
+      "sha256": "c893e38b850695549654ebf3cbf4706e109b2cd437dd63a5179d160ab480dfa3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/wdt/div.rs",
+      "sha256": "41939675ae64e862078a57aa5841d20aa49b7eb869b18b4069521dfdb1c80fb2"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/wdt/rld.rs",
+      "sha256": "213450f76d6f1fb124ed50254bac05361258b4ff4b60a1093128b64ce633bab6"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/wdt/sts.rs",
+      "sha256": "95f8e691a8e8de649a267c65613670194f53a2557801025074ad32979925f8a5"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/wdt.rs",
+      "sha256": "58e9d262b19f85b08ddba16e53a3ef8e83330ccc3ae7f39ed3fdecd91bce89ec"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/wwdt/cfg.rs",
+      "sha256": "712672041f34ab83e8fefbbe0038136832fcbbdb71f111178c937d3bc989fb73"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/wwdt/ctrl.rs",
+      "sha256": "cc0ac8c3c437eff8d923b7cfa06f5ae8e7651a730ed4cc91efbe081be6ca75eb"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/wwdt/sts.rs",
+      "sha256": "c765b640c40e80bb048e5ba3cbbd183ff380f7042d5689eee117c9ead83527b0"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/src/wwdt.rs",
+      "sha256": "c54d97dc3901501c03dcc0824b4bcd9606687d12deff68e417638d53a18e9b05"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/svd/AT32F421xx_v2.svd",
+      "sha256": "14d1462c80a8674b622fa7396b091dbfd4e776308bceffe7a6a11fe1e20ce4f3"
+    },
+    {
+      "path": "firmware-source/at32f421-pac/svd/UPSTREAM-LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "firmware-source/build.rs",
+      "sha256": "757a0babd58bf837514fc5becda3e9344df2423e12f7d9eccf772f1a17fab1fd"
+    },
+    {
+      "path": "firmware-source/Cargo.lock",
+      "sha256": "968255ad317749aba7f8775967110ec3005e9e4bd0063f39f86c4215ff24c2ff"
+    },
+    {
+      "path": "firmware-source/Cargo.toml",
+      "sha256": "5df4074dc39bcbd993683fc5279e643b9b382c44552e5850100ecb4ed1a91f62"
+    },
+    {
+      "path": "firmware-source/flake.lock",
+      "sha256": "19adb18463845b2b4b9c418b5ae96b7fe92935a0ed13c0b7ac56f322934fc4ac"
+    },
+    {
+      "path": "firmware-source/flake.nix",
+      "sha256": "ad056688e6723694a1cd33f76ef61a3c65b6819a1749829492dbc72e8f98f83c"
+    },
+    {
+      "path": "firmware-source/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "firmware-source/make.sh",
+      "sha256": "2fcd668e7a4ae2c1ffedf1a5eea3789cd13ff69f4686d46c68adb3a3e4b3f6ac"
+    },
+    {
+      "path": "firmware-source/memory.x",
+      "sha256": "ee5ae9e4ba66282e11072f37611c1f2ce4b04569ded8b982a8c065b6b4b13939"
+    },
+    {
+      "path": "firmware-source/README.md",
+      "sha256": "ec47eeb58170ed2958f72451b050542c3887953b77bf2f4285ac8a3acd1edddc"
+    },
+    {
+      "path": "firmware-source/rust-toolchain.toml",
+      "sha256": "089e09ebbb750f561843f1dff96290a86f26bd426317f10b82ccfea04e2d1d87"
+    },
+    {
+      "path": "firmware-source/rustfmt.toml",
+      "sha256": "dccf3a048b5afb6f44640de92d637973464a88338189e7413fcbe11710e1df5c"
+    },
+    {
+      "path": "firmware-source/sgp4mini/Cargo.lock",
+      "sha256": "640ad23035c9ee4d76063a79c58265fd459ffdf2ad64cf159cd675694b212709"
+    },
+    {
+      "path": "firmware-source/sgp4mini/Cargo.toml",
+      "sha256": "2bd9b171655f24aa6bccc8dffb264634f0f30051275b97b877b03425fedd931c"
+    },
+    {
+      "path": "firmware-source/sgp4mini/src/lib.rs",
+      "sha256": "3adf30ae70f983415fd927d7877bcc5965a201d0879a928ca058a96720100686"
+    },
+    {
+      "path": "firmware-source/sgp4mini/src/look.rs",
+      "sha256": "16a62bdeceeb75bdb0e56958cb3788de5ae4541fbfe99be65d3b8fd5377cf31f"
+    },
+    {
+      "path": "firmware-source/sgp4mini/src/math.rs",
+      "sha256": "1a472e1fdd0c8ec4ec056a4a865b7b4f5ecb0d761010f07a8d2ed0b9886a1f1a"
+    },
+    {
+      "path": "firmware-source/sgp4mini/src/record.rs",
+      "sha256": "8c4535bb5783bb2121d019d49dddcf8ec3eb70681a69fdb5e324564e10ff0fed"
+    },
+    {
+      "path": "firmware-source/sgp4mini/src/sgp4.rs",
+      "sha256": "9b4aea08334fcf2610849f85f825efd663347d50848e1a18b10b5cec2e1569e6"
+    },
+    {
+      "path": "firmware-source/sgp4mini/src/time.rs",
+      "sha256": "d6dde1099933d6df69f9eeec2fe409e97778878065b72e7d8b93cf9355ef3884"
+    },
+    {
+      "path": "firmware-source/src/app/convert.rs",
+      "sha256": "471cd624ce1a7d527bc6e3b2b69996da8269fd87a4a9c0f8b6f6eb6ac31c3871"
+    },
+    {
+      "path": "firmware-source/src/app/input.rs",
+      "sha256": "f94436619849d8e53e5dbf3c8299e9c3523205cd795ce8b10ded17613a02370d"
+    },
+    {
+      "path": "firmware-source/src/app/keyfn.rs",
+      "sha256": "bd6080c16fedc88a43033f071f1479ad8f560dd5715df36982ce104227001e04"
+    },
+    {
+      "path": "firmware-source/src/app/keys.rs",
+      "sha256": "ac081a7fa751bf0f05eff25d6df7e900e65b8b9fb66122965de2759d4eb5d353"
+    },
+    {
+      "path": "firmware-source/src/app/launcher.rs",
+      "sha256": "f5588c1616e372bea82f21cb73693d6eda2d66caa00b4e26c835781aafa80055"
+    },
+    {
+      "path": "firmware-source/src/app/mod.rs",
+      "sha256": "39fe221190981e5fa452ed2945fdbbe2182bc4d0d77dded8419e91d9ccd439f5"
+    },
+    {
+      "path": "firmware-source/src/app/modes.rs",
+      "sha256": "ea85dfa03e69395c141727d68d88b61df55d4fb9c13fc2de55c195ca67e184a7"
+    },
+    {
+      "path": "firmware-source/src/app/overlay.rs",
+      "sha256": "f0976360f67da8f06639a552c7e9d3d0d6a9bcc2090e2a59aad851f7ddf68a28"
+    },
+    {
+      "path": "firmware-source/src/app/scan.rs",
+      "sha256": "9d4516c64ab3e907ead9aec6eeaff4b7a14b9c3ff1e283d1b34c8daef8e4ff0c"
+    },
+    {
+      "path": "firmware-source/src/app/settings.rs",
+      "sha256": "a27cce808e6b9c08048acf4f6cf72b44641aeedd2f414065e4b215d5f612a48e"
+    },
+    {
+      "path": "firmware-source/src/app/side.rs",
+      "sha256": "3b4629670934cc2576f591eb6c1b0cdbeb5506430c5876d2bcce48a0f28bf843"
+    },
+    {
+      "path": "firmware-source/src/app/side_ops.rs",
+      "sha256": "ecc9f9ee2706c42ff7fba8e63e791eb9015b8874fa4bcea1c152543bf18a74e9"
+    },
+    {
+      "path": "firmware-source/src/app/tx.rs",
+      "sha256": "cb29682c1248e5c9ebed30b9d6047201a0525cf193b919dd7babbf45dafbc803"
+    },
+    {
+      "path": "firmware-source/src/board/flashlight.rs",
+      "sha256": "bfd2416460f8b21a953f97aa92a054aff92c05dc2c0c9317ecd8cbc1b60caa11"
+    },
+    {
+      "path": "firmware-source/src/board/fm.rs",
+      "sha256": "f3e3ef786b1ee2fbbc529cfc51850b2f097142bc7a2ef7060caf8b1d08b4de1b"
+    },
+    {
+      "path": "firmware-source/src/board/keypad.rs",
+      "sha256": "a1fd86ff35be47ba412a9c789e2167e8bf6f42cd11c9d1115aa9ce73c7ed88be"
+    },
+    {
+      "path": "firmware-source/src/board/lcd.rs",
+      "sha256": "16ae58de75aaf9bc6e1ed78f4cab8efe674c73fc98ce1abca2d291d18b50a0a4"
+    },
+    {
+      "path": "firmware-source/src/board/leds.rs",
+      "sha256": "c9263647342eb063a3816d3b4d48d6ab1c16f65f0233b8c79e0c97a0129ddd5e"
+    },
+    {
+      "path": "firmware-source/src/board/mod.rs",
+      "sha256": "4731b6c0aab56c042bd4898970730c8aca66325d0ca2e578e084104416f387e8"
+    },
+    {
+      "path": "firmware-source/src/board/power.rs",
+      "sha256": "6838021650856ec81635189b88b69ec1ccf22d2347a7698bd0a0baedfbb205cc"
+    },
+    {
+      "path": "firmware-source/src/board/rf.rs",
+      "sha256": "2e904473505172ede39eda0ba4414ab1e95b364640458a89d80244d5afa820a7"
+    },
+    {
+      "path": "firmware-source/src/board/serial.rs",
+      "sha256": "c037012854c6ee3762d23ccf9116c963631de7c392e0c55e353071f9609efd04"
+    },
+    {
+      "path": "firmware-source/src/board/storage.rs",
+      "sha256": "1b7eb9195cf03a724961f716eac7d2d622acfc613b8a6c8544cf1c67c003c3dc"
+    },
+    {
+      "path": "firmware-source/src/cps/frame.rs",
+      "sha256": "0e72974966108c62e2aac4497d457b11279935be45347e92eb5214dceaea7412"
+    },
+    {
+      "path": "firmware-source/src/cps/mod.rs",
+      "sha256": "6246ff3f67997ba6927ec91afb6fa940a2f39dc66868d2c858f0355850766121"
+    },
+    {
+      "path": "firmware-source/src/device/display.rs",
+      "sha256": "0a0c9e1288f7e27f9e58095f967a878eaea053ddd3a31ff2d2b83aa5f6f8e561"
+    },
+    {
+      "path": "firmware-source/src/device/flashlight.rs",
+      "sha256": "aa6895fe7408409a292dceed7d91c85034272e2473f084430c6570ea3cb6fc9a"
+    },
+    {
+      "path": "firmware-source/src/device/fm_radio.rs",
+      "sha256": "acb5d35c2432d229eab88cfe14e6660926b0ef48492750e66311f1ab12bd313e"
+    },
+    {
+      "path": "firmware-source/src/device/keypad.rs",
+      "sha256": "1a64ba1100dd847323cbc7001f57fe818fa8539bb8556dd2c414918181a64399"
+    },
+    {
+      "path": "firmware-source/src/device/mod.rs",
+      "sha256": "ba8d01fa6d314e2f5c7d3396c630eb5f2d0667194da3e1066ec02ff44fa02491"
+    },
+    {
+      "path": "firmware-source/src/device/radio.rs",
+      "sha256": "3474e28763c7caa38a9231b74c53f6cfd824ff9d289213a1cf49d2ca3221283b"
+    },
+    {
+      "path": "firmware-source/src/device/storage.rs",
+      "sha256": "4060bb257a7f52280e80ab88a45f300079a89d34cd3acbe2e6a92355c03a0292"
+    },
+    {
+      "path": "firmware-source/src/drivers/fd6818b.rs",
+      "sha256": "f984468b6ff80a47ea46df9babec584ffd770251be40697ad3f7af1b64d9180c"
+    },
+    {
+      "path": "firmware-source/src/drivers/mod.rs",
+      "sha256": "b88e5c08fe7dd056bbaa4f62ae0991be6fda7db982c4e8d8e8c81f31a35c6c60"
+    },
+    {
+      "path": "firmware-source/src/drivers/norflash.rs",
+      "sha256": "a2f9404637990dceab1db49a0288cc19aab688255dcd5927f4e6ef9915539d41"
+    },
+    {
+      "path": "firmware-source/src/drivers/rda5807.rs",
+      "sha256": "b3d38b3a23971db911bce0f874efd0e956794e1fff13e0eb95b7e61faddc2d6b"
+    },
+    {
+      "path": "firmware-source/src/drivers/st7735.rs",
+      "sha256": "4b06cfce2c5620d5771e7c8a4a808814e0f34622e737bd669858e7596336fca7"
+    },
+    {
+      "path": "firmware-source/src/flash_map.rs",
+      "sha256": "34b563af4318d0016c83d6c5046ed25d2b08b436f4f79c59737fafdd02f50e73"
+    },
+    {
+      "path": "firmware-source/src/hal/adc.rs",
+      "sha256": "26bc7135a15b367a57a366c5d765fdae57f80412dcf1b589e2d1c485a5a0cb7a"
+    },
+    {
+      "path": "firmware-source/src/hal/clock.rs",
+      "sha256": "ebc8ddb1d91c052cdc8cf846ccf3451f3b631050d629b7cc53494f2e1252a330"
+    },
+    {
+      "path": "firmware-source/src/hal/debounce.rs",
+      "sha256": "c166a1000cdace6da06ef3ed439c67f2cc528c570efb5b7904266345ef0a7b00"
+    },
+    {
+      "path": "firmware-source/src/hal/delay.rs",
+      "sha256": "5a9ba8480ff7e7a55f1ef1d448edc452594bf8a51f005fe34c703b085549b203"
+    },
+    {
+      "path": "firmware-source/src/hal/mod.rs",
+      "sha256": "0e004c9013810e7de0403251478d64d73e8c5ee885ab77da14ebcf215f957cd4"
+    },
+    {
+      "path": "firmware-source/src/hal/stackprobe.rs",
+      "sha256": "f651c4eabf1b82ce239bb5d420cec729427e56410e74af4ca8722183d3e4e17f"
+    },
+    {
+      "path": "firmware-source/src/hal/uart.rs",
+      "sha256": "9a0074607f13d13b6c54e6791ee7f9c51a2d046e5e24321241d1a478006f274f"
+    },
+    {
+      "path": "firmware-source/src/hal/uptime.rs",
+      "sha256": "286af193464f51f8047ca020cc57eb43a531593710c2f1ceba28b5e88e191e9d"
+    },
+    {
+      "path": "firmware-source/src/hal/wear_leveled.rs",
+      "sha256": "3e2d0f6f0135e06c06034e067f73e5f77b4f3bf25c20de0268b78e57c0826896"
+    },
+    {
+      "path": "firmware-source/src/main.rs",
+      "sha256": "c03ff22243dc18d30a2c390c123e8bc79dcc54166e1ee81fc810fb30450087d3"
+    },
+    {
+      "path": "firmware-source/src/ui/backdrop.rs",
+      "sha256": "bf830cf444e52bc7ab90186f6a385a1c736773806179a978c4131e2e60445050"
+    },
+    {
+      "path": "firmware-source/src/ui/boot.rs",
+      "sha256": "77ac20943a91a94b39b84c9a0417a6d7e4c9c24ad4c837b20057931f5f7a4cdf"
+    },
+    {
+      "path": "firmware-source/src/ui/cps.rs",
+      "sha256": "22e6d89cf87e7bd7ada65e768c33c81291bfc279ed3e608eb13323d656350783"
+    },
+    {
+      "path": "firmware-source/src/ui/icons.rs",
+      "sha256": "6ee55ddd8858c3da229a903f983a946836cdfeaa6646d97361f3f7b6f5dfd7bc"
+    },
+    {
+      "path": "firmware-source/src/ui/launcher.rs",
+      "sha256": "49d385232c8aa873c054788ce6e8da862b1f08ed8da7cf9881e47c3025b17482"
+    },
+    {
+      "path": "firmware-source/src/ui/list.rs",
+      "sha256": "43495d29913836e11c20fc2b461ad690236a87ebdf69820c18474fd6f0c149df"
+    },
+    {
+      "path": "firmware-source/src/ui/mod.rs",
+      "sha256": "61fe0e7c7d3476b18779fdde23c6a91dd78de1951d60a408044e86468902f136"
+    },
+    {
+      "path": "firmware-source/src/ui/modes.rs",
+      "sha256": "bd3d5f28a6a5c815f6ee94c3d505c61481db235138581d94a84401065ca4bcae"
+    },
+    {
+      "path": "firmware-source/src/ui/scan.rs",
+      "sha256": "3bf1e96f7b3b34948e9068171080dc1963832e36114f4cb100e41626c4958fcb"
+    },
+    {
+      "path": "firmware-source/src/ui/standby.rs",
+      "sha256": "304cfdb90b23a74f2c5eaeb2cf33d7e19a9b599362c5c761e09e5654fa92b8ef"
+    },
+    {
+      "path": "firmware-source/tools/check_app.py",
+      "sha256": "b155737fd02033911dd2866c1ec79d939847c736d1f45874307f118fb4ed44a1"
+    },
+    {
+      "path": "firmware-source/tools/cps_proto.py",
+      "sha256": "e8148bce0e61351afa2f7840aad7e939a68848826e8b5ed0989256574056f403"
+    },
+    {
+      "path": "firmware-source/tools/flash.py",
+      "sha256": "2ae02f9dba2a1eba79f1a0bac51e4419dbaef8aff5124d3ccc008ee4ffc45dd4"
+    },
+    {
+      "path": "firmware-source/tools/install_all.py",
+      "sha256": "481be3ae5de0bf7800e54114d2c38a662344d6c27fa3037ed718e04e37bca789"
+    },
+    {
+      "path": "firmware-source/tools/mkapp.py",
+      "sha256": "a519f2126fbf04e64be760d0d5e1c0a87b9d7ecfd0e0d3dd895be185dd91e28c"
+    },
+    {
+      "path": "firmware-source/tools/push_app.py",
+      "sha256": "d3e4c48a30500b59d9405309ef6725c150a97a782b74825f201c161a183c2dd9"
+    },
+    {
+      "path": "firmware-source/tools/push_boot_logo.py",
+      "sha256": "9a7b0c9760d1612aaf907540a7791d4fb17d78c88c65775756ff0e7dcc622d88"
+    },
+    {
+      "path": "firmware-source/tools/push_sat.py",
+      "sha256": "da196b05ea9fa1eca91ffe3ad0f53b8931bb4a3820aa171060d4ce32138d5a3a"
+    },
+    {
+      "path": "FLASHING.md",
+      "sha256": "3a445aba22e53f7714a4b0f30d53d10367e1b2470b1ccf1831d309d02b08878e"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "README.md",
+      "sha256": "3fb3866bece91813c519120d36784af252aeb069dcf5c0284c613bc694d3acbe"
+    },
+    {
+      "path": "source-changes/apps_new/bandsweep/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "source-changes/apps_new/bandsweep/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "source-changes/apps_new/bandsweep/Cargo.toml",
+      "sha256": "954b7e31c1fab6711d4503380d18e7708391d98748eb4b9dbcbe0ca011c3b46d"
+    },
+    {
+      "path": "source-changes/apps_new/bandsweep/src/logic.rs",
+      "sha256": "49a50473c7fc8926cebe9ed6b8a9552ae593a096910e7487102b25d06338cc61"
+    },
+    {
+      "path": "source-changes/apps_new/bandsweep/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "source-changes/apps_new/foxhunt/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "source-changes/apps_new/foxhunt/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "source-changes/apps_new/foxhunt/Cargo.toml",
+      "sha256": "32eda021ac43e28146c085e131248593a6a885ac3531dda8800360058ed509e3"
+    },
+    {
+      "path": "source-changes/apps_new/foxhunt/src/logic.rs",
+      "sha256": "55fdceb5823e9e0d29fe8d7333fe926267a0852fcb81f59f5fbcbcd2194b0b86"
+    },
+    {
+      "path": "source-changes/apps_new/foxhunt/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "source-changes/apps_new/qtscan2/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "source-changes/apps_new/qtscan2/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "source-changes/apps_new/qtscan2/Cargo.toml",
+      "sha256": "6fed6c7d2dcdb64aad9c012cb1006b10771072a07c2243b96a2bc3e2fbf3b609"
+    },
+    {
+      "path": "source-changes/apps_new/qtscan2/src/logic.rs",
+      "sha256": "f649c73572ba78899ddbed0ecbc29985978eeda3a48c558d6c40384eb056c061"
+    },
+    {
+      "path": "source-changes/apps_new/qtscan2/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "source-changes/apps_new/rptfind/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "source-changes/apps_new/rptfind/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "source-changes/apps_new/rptfind/Cargo.toml",
+      "sha256": "a52e01f451bd2735e518d3567c7ae52239dacdd136fb98fab5110751eb0f9ab8"
+    },
+    {
+      "path": "source-changes/apps_new/rptfind/src/logic.rs",
+      "sha256": "745fe3c8aab10bd22b5c46a804bbcbabb06438951e0667c29f7d7ad53de770ad"
+    },
+    {
+      "path": "source-changes/apps_new/rptfind/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "source-changes/apps_new/search2/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "source-changes/apps_new/search2/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "source-changes/apps_new/search2/Cargo.toml",
+      "sha256": "f6a7bf92d78b053c1209207d6eeab29bd3d9c032c58b99d593acfe08d6b07770"
+    },
+    {
+      "path": "source-changes/apps_new/search2/src/logic.rs",
+      "sha256": "ca9f77d945d6056e3805a37ae6b115235e24f596abac4e43b314777dd95e7549"
+    },
+    {
+      "path": "source-changes/apps_new/search2/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "source-changes/apps_new/textapp/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "source-changes/apps_new/textapp/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "source-changes/apps_new/textapp/Cargo.toml",
+      "sha256": "c7c52274245555c2e43bfc4f40c99fdb2901f78230f1b4dade9ceb768dcc266b"
+    },
+    {
+      "path": "source-changes/apps_new/textapp/src/logic.rs",
+      "sha256": "1bcbc1ef859ff075101ca4d09a5ee4a90cffb6e155384be5adbf03c931a46806"
+    },
+    {
+      "path": "source-changes/apps_new/textapp/src/main.rs",
+      "sha256": "607a8df305d7094cfb4b212436d060d39ce00d654202ae1f3d866cdab706609c"
+    },
+    {
+      "path": "source-changes/apps_new/txlab/.cargo/config.toml",
+      "sha256": "c4d81b7c62496e2861dd3c5d5085f92f3f3596440aed36f1c0b68e59569eaefa"
+    },
+    {
+      "path": "source-changes/apps_new/txlab/app.x",
+      "sha256": "ab9e7df2046a7b1d0040dfeb732805a991409a74b6f3bd45eec3ed365f3cfc52"
+    },
+    {
+      "path": "source-changes/apps_new/txlab/Cargo.toml",
+      "sha256": "ae6702d2ff2f157e0718daca24e2fc7122f2fcb8e8c9f052a1a60b73a29c3147"
+    },
+    {
+      "path": "source-changes/apps_new/txlab/src/logic.rs",
+      "sha256": "e7af837962e7e4122e5d7831a076c20b76a9296aae81cd0d04573f127ce7495f"
+    },
+    {
+      "path": "source-changes/apps_new/txlab/src/main.rs",
+      "sha256": "f2ace9baea3e245362856253ad3e1cefbada706919c41dc0700053a77805ef16"
+    },
+    {
+      "path": "source-changes/arrange_apps.py",
+      "sha256": "386e0408ec70633c7f7df33a803701b6f0df961c7017660a5c2664d03470c6ed"
+    },
+    {
+      "path": "source-changes/backdrop.rs",
+      "sha256": "bf830cf444e52bc7ab90186f6a385a1c736773806179a978c4131e2e60445050"
+    },
+    {
+      "path": "source-changes/backup_radio.py",
+      "sha256": "d6885d8c54dbe53b5c6262a807bc2083bd317856eb74fe73bbce00bd90361baa"
+    },
+    {
+      "path": "source-changes/bootloader_probe.py",
+      "sha256": "f28a22a6cc2ac4bc6f72a5d25a8c02e1e12fb77089ab7e02d7f0332c3232586f"
+    },
+    {
+      "path": "source-changes/build_channels_page.py",
+      "sha256": "5ba52473221af1e1a2a5652506b55fe0a2dbd7153a8a24d994d6cfe9ceb323b7"
+    },
+    {
+      "path": "source-changes/channels_template.html",
+      "sha256": "d9ff2fad246ea461b972896a77ed9d474d3af447355d7fd4e74734adb969c260"
+    },
+    {
+      "path": "source-changes/channels_tests.js",
+      "sha256": "6ae395ee3f7cb9d51b5a6309e1df1d5e4e33549eb6f1a44c0a887942b9a0f3e8"
+    },
+    {
+      "path": "source-changes/cps_tool.py",
+      "sha256": "17a0b29ff8c57d84e6f862051b3ff720a13a3fa0909422c3b350b74dc8caa6b3"
+    },
+    {
+      "path": "source-changes/default_tune.rs",
+      "sha256": "6fb032d99a3bcc1aa0d3fe47250faacb02dcc3df9d48ada19bffdadfe396edef"
+    },
+    {
+      "path": "source-changes/elf2bin.py",
+      "sha256": "01327284f07eaf6bbcbf7751f12296ea589c255542555e12788c862e42758275"
+    },
+    {
+      "path": "source-changes/flash_bf.py",
+      "sha256": "023421cb21be987558f1566b7359c59308e380963405a47bb8571fac3a566965"
+    },
+    {
+      "path": "source-changes/install_new_apps.py",
+      "sha256": "731961436cbaa8f229e4e4eb5739576a00176801b0b1fc378b7033a0e251d25a"
+    },
+    {
+      "path": "source-changes/LICENSE-GPL3",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "source-changes/logo_eye_plus.py",
+      "sha256": "741bec3b59bd9af142344c3d7a4f73ad44a228d56edba4bf29562f539f0d2b6c"
+    },
+    {
+      "path": "source-changes/make_logo.py",
+      "sha256": "9caea268486b68011f0371c644c3fa925b3edac5ac2d7fc8c26bee6dcfeb73fa"
+    },
+    {
+      "path": "source-changes/modes_app.rs",
+      "sha256": "ea85dfa03e69395c141727d68d88b61df55d4fb9c13fc2de55c195ca67e184a7"
+    },
+    {
+      "path": "source-changes/modes_ui.rs",
+      "sha256": "bd3d5f28a6a5c815f6ee94c3d505c61481db235138581d94a84401065ca4bcae"
+    },
+    {
+      "path": "source-changes/pack_apps.py",
+      "sha256": "ef640e44f6a926066e7c2ee4ef31c5888b5842642cc4ffbbb00c7c7e55a8ef06"
+    },
+    {
+      "path": "source-changes/patch_fw.py",
+      "sha256": "3aa9d64699df7b31a03cbd287496f9ae68b19363fc3448efd23b5c39229a32a2"
+    },
+    {
+      "path": "source-changes/radio_read.py",
+      "sha256": "096788cb198eb12b93da75fcac29ae5a72b98af0af59a86c233517f09c303041"
+    },
+    {
+      "path": "source-changes/replace_app.py",
+      "sha256": "1930446fa5ae353c0c40a9960881a0116340d7a0c384d1364e93e3d7b2dc992f"
+    },
+    {
+      "path": "source-changes/set_boot_tune.py",
+      "sha256": "da31e751945dcf05724fdc6149f6931a0e898f8ad6d0b2b63d6a5f6600bac31d"
+    },
+    {
+      "path": "source-changes/set_radio2_mario_tune.py",
+      "sha256": "8c0e0ddb895f61536491b5ee56e3fa977d261d12f06b903859e6bf7b25738445"
+    },
+    {
+      "path": "source-changes/setup_radio.py",
+      "sha256": "eb6b02c20639b4ebf9217d4fcdb5d25e939a9ac420c9446b70700aa8d51873b1"
+    },
+    {
+      "path": "source-changes/simulator/Cargo.lock",
+      "sha256": "d3c825ab2638b795295f6d45651f96b2ea2c825c5c7ea3639c2f7b3c3aff449d"
+    },
+    {
+      "path": "source-changes/simulator/Cargo.toml",
+      "sha256": "321d6f525f1ef285f940b7a6675347ccd9f4f0e14fe0498e22f870ab4ae971b2"
+    },
+    {
+      "path": "source-changes/simulator/main.rs",
+      "sha256": "6cc17be734bad56b8f78462b37054dc3c57c20c7f5160fd873c7f3869a8a21b3"
+    },
+    {
+      "path": "source-changes/simulator/ui/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source-changes/wrap_bf.py",
+      "sha256": "40ed4953f6bb4069aa82ac4e3da8d6e4d287b4e409201f6b2c357650f7ee87aa"
+    },
+    {
+      "path": "TEXT_APP_FIX.md",
+      "sha256": "e48b6c113868012a992aa019d4e3a2a344ca4720869145e4ae8550fa4aff3803"
+    },
+    {
+      "path": "UV-5RM_PLUS_Channels.html",
+      "sha256": "a598ad3d2789d9572937180b1d9d326b3e3fe4590200748f61f505e2432bc4a2"
+    }
+  ]
+}

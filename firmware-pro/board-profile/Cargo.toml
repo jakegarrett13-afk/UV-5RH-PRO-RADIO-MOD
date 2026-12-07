@@ -1,0 +1,13 @@
+[package]
+name = "pro-board-profile"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[features]
+default = []
+# Experimental MMIO backend. No application image or flasher is provided.
+mmio = []
+
+[dependencies]
+pro-gps-core = { path = "../gps-core" }

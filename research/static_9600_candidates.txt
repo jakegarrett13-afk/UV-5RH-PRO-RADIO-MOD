@@ -1,0 +1,62 @@
+Published v1_0_92 candidate 9600-baud initialization contexts, not verified on connected unit.
+Baud constant candidate 0x800a7c8
+0800a798 movs r4, #4
+0800a79a strh.w r4, [sp, #0x3c]
+0800a79e movs r0, #3
+0800a7a0 strb.w r0, [sp, #0x3e]
+0800a7a4 movs r0, #0x18
+0800a7a6 ldr r5, [pc, #0xf8]
+0800a7a8 strb.w r0, [sp, #0x3f]
+0800a7ac add r1, sp, #0x3c
+0800a7ae mov r0, r5
+0800a7b0 bl #0x8003354
+0800a7b4 movs r1, #8
+0800a7b6 strh.w r1, [sp, #0x3c]
+0800a7ba strb.w r4, [sp, #0x3f]
+0800a7be add r1, sp, #0x3c
+0800a7c0 mov r0, r5
+0800a7c2 bl #0x8003354
+0800a7c6 movs r4, #0
+0800a7c8 mov.w r0, #0x2580
+0800a7cc str r0, [sp, #0x2c]
+0800a7ce strh.w r4, [sp, #0x34]
+0800a7d2 movs r0, #0xc
+0800a7d4 ldr r5, [pc, #0xcc]
+0800a7d6 strh.w r4, [sp, #0x30]
+0800a7da strh.w r0, [sp, #0x36]
+0800a7de strh.w r4, [sp, #0x32]
+0800a7e2 strh.w r4, [sp, #0x38]
+0800a7e6 add r1, sp, #0x2c
+0800a7e8 mov r0, r5
+0800a7ea bl #0x80265a8
+0800a7ee movs r1, #1
+0800a7f0 mov r0, r5
+0800a7f2 bl #0x8026508
+0800a7f6 movs r2, #0
+0800a7f8 movw r1, #0x525
+0800a7fc mov r0, r5
+0800a7fe bl #0x8026578
+0800a802 movs r2, #0
+0800a804 movw r1, #0x727
+0800a808 mov r0, r5
+0800a80a bl #0x8026578
+0800a80e movs r2, #0
+0800a810 movw r1, #0x626
+0800a814 mov r0, r5
+0800a816 bl #0x8026578
+0800a81a movs r2, #0
+0800a81c movs r1, #0x80
+0800a81e mov r0, r5
+0800a820 bl #0x802651c
+0800a824 movs r2, #1
+0800a826 movw r1, #0x424
+0800a82a mov r0, r5
+0800a82c bl #0x8026578
+0800a830 movs r2, #1
+0800a832 movs r1, #0x40
+0800a834 mov r0, r5
+0800a836 bl #0x802651c
+0800a83a movs r0, #0x26
+0800a83c strb.w r0, [sp, #0x40]
+0800a840 strb.w r4, [sp, #0x41]
+0800a844 movs r0, #7

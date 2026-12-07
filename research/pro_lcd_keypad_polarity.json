@@ -1,0 +1,84 @@
+{
+  "stock_package_sha256": "db97ac883de493720e8dc1677fe1e77be2aa6d981d6d30a0033a47590ef84855",
+  "on_routine": "0x0800bd00",
+  "off_routine": "0x0800620c",
+  "on": [
+    {
+      "setting": 0,
+      "writes": [
+        {
+          "address": "0x40011414",
+          "value": 4
+        },
+        {
+          "address": "0x40007414",
+          "value": 1800
+        }
+      ]
+    },
+    {
+      "setting": 1,
+      "writes": [
+        {
+          "address": "0x40011414",
+          "value": 4
+        },
+        {
+          "address": "0x40007414",
+          "value": 2000
+        }
+      ]
+    },
+    {
+      "setting": 2,
+      "writes": [
+        {
+          "address": "0x40011414",
+          "value": 4
+        },
+        {
+          "address": "0x40007414",
+          "value": 2200
+        }
+      ]
+    },
+    {
+      "setting": 3,
+      "writes": [
+        {
+          "address": "0x40011414",
+          "value": 4
+        },
+        {
+          "address": "0x40007414",
+          "value": 2400
+        }
+      ]
+    },
+    {
+      "setting": 4,
+      "writes": [
+        {
+          "address": "0x40011414",
+          "value": 4
+        },
+        {
+          "address": "0x40007414",
+          "value": 4095
+        }
+      ]
+    }
+  ],
+  "off": [
+    {
+      "address": "0x40011410",
+      "value": 4
+    },
+    {
+      "address": "0x40007414",
+      "value": 0
+    }
+  ],
+  "owner_observation": "PD2 high turns keypad lamps off but LCD is white at DAC4095; Reaper did not fade",
+  "conclusion": "PD2 keypad lamps and positive-polarity DAC2 LCD brightness are separate; LCDoff0, existing normal2400, maximum4095"
+}

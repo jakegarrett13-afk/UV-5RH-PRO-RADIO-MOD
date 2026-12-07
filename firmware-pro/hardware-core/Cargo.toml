@@ -1,0 +1,10 @@
+[package]
+name = "pro-hardware-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pro-gps-core = { path = "../gps-core" }
+
+[dev-dependencies]
+embedded-graphics = "0.8"

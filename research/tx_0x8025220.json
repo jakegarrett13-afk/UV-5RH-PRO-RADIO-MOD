@@ -1,0 +1,306 @@
+{
+  "start": 134369824,
+  "calls": [
+    134229180,
+    134275456,
+    134369860,
+    134369930,
+    134370424
+  ],
+  "literals": [
+    536871026
+  ],
+  "instructions": [
+    {
+      "address": 134369824,
+      "mnemonic": "push",
+      "operands": "{r0, r1, r2, r3, r4, r5, r6, lr}"
+    },
+    {
+      "address": 134369826,
+      "mnemonic": "mov",
+      "operands": "r4, r0"
+    },
+    {
+      "address": 134369828,
+      "mnemonic": "movw",
+      "operands": "r3, #0xffff"
+    },
+    {
+      "address": 134369832,
+      "mnemonic": "movs",
+      "operands": "r2, #0xa"
+    },
+    {
+      "address": 134369834,
+      "mnemonic": "movs",
+      "operands": "r1, #0"
+    },
+    {
+      "address": 134369836,
+      "mnemonic": "bl",
+      "operands": "#0x8025478"
+    },
+    {
+      "address": 134369840,
+      "mnemonic": "mov",
+      "operands": "r1, r0"
+    },
+    {
+      "address": 134369842,
+      "mnemonic": "ldr",
+      "operands": "r0, [pc, #0x80]",
+      "literal": 536871026
+    },
+    {
+      "address": 134369844,
+      "mnemonic": "ldrb",
+      "operands": "r0, [r0, r4]"
+    },
+    {
+      "address": 134369846,
+      "mnemonic": "cbz",
+      "operands": "r0, #0x802528e"
+    },
+    {
+      "address": 134369848,
+      "mnemonic": "cmp",
+      "operands": "r0, #1"
+    },
+    {
+      "address": 134369850,
+      "mnemonic": "beq",
+      "operands": "#0x8025294"
+    },
+    {
+      "address": 134369852,
+      "mnemonic": "cmp",
+      "operands": "r0, #2"
+    },
+    {
+      "address": 134369854,
+      "mnemonic": "beq",
+      "operands": "#0x802529a"
+    },
+    {
+      "address": 134369856,
+      "mnemonic": "movw",
+      "operands": "r0, #0xc1c8"
+    },
+    {
+      "address": 134369860,
+      "mnemonic": "ldr",
+      "operands": "r5, [pc, #0x6c]",
+      "literal": 536871026
+    },
+    {
+      "address": 134369862,
+      "mnemonic": "adds",
+      "operands": "r5, r5, #2"
+    },
+    {
+      "address": 134369864,
+      "mnemonic": "cbz",
+      "operands": "r1, #0x80252a0"
+    },
+    {
+      "address": 134369866,
+      "mnemonic": "add.w",
+      "operands": "r0, r0, r1, lsl #3"
+    },
+    {
+      "address": 134369870,
+      "mnemonic": "subs",
+      "operands": "r0, #8"
+    },
+    {
+      "address": 134369872,
+      "mnemonic": "uxth",
+      "operands": "r4, r0"
+    },
+    {
+      "address": 134369874,
+      "mnemonic": "mov",
+      "operands": "r2, sp"
+    },
+    {
+      "address": 134369876,
+      "mnemonic": "movs",
+      "operands": "r1, #8"
+    },
+    {
+      "address": 134369878,
+      "mnemonic": "mov",
+      "operands": "r0, r4"
+    },
+    {
+      "address": 134369880,
+      "mnemonic": "bl",
+      "operands": "#0x800e180"
+    },
+    {
+      "address": 134369884,
+      "mnemonic": "movs",
+      "operands": "r1, #8"
+    },
+    {
+      "address": 134369886,
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #8"
+    },
+    {
+      "address": 134369890,
+      "mnemonic": "add",
+      "operands": "r2, sp, #8"
+    },
+    {
+      "address": 134369892,
+      "mnemonic": "bl",
+      "operands": "#0x800e180"
+    },
+    {
+      "address": 134369896,
+      "mnemonic": "sub.w",
+      "operands": "r4, r5, #0xc"
+    },
+    {
+      "address": 134369900,
+      "mnemonic": "ldrb.w",
+      "operands": "r2, [sp, #8]"
+    },
+    {
+      "address": 134369904,
+      "mnemonic": "ldrb.w",
+      "operands": "r1, [sp]"
+    },
+    {
+      "address": 134369908,
+      "mnemonic": "ldrh",
+      "operands": "r0, [r4, #6]"
+    },
+    {
+      "address": 134369910,
+      "mnemonic": "bl",
+      "operands": "#0x8002cbc"
+    },
+    {
+      "address": 134369914,
+      "mnemonic": "strb",
+      "operands": "r0, [r5]"
+    },
+    {
+      "address": 134369916,
+      "mnemonic": "ldrb.w",
+      "operands": "r2, [sp, #0xc]"
+    },
+    {
+      "address": 134369920,
+      "mnemonic": "ldrb.w",
+      "operands": "r1, [sp, #4]"
+    },
+    {
+      "address": 134369924,
+      "mnemonic": "ldrh",
+      "operands": "r0, [r4, #6]"
+    },
+    {
+      "address": 134369926,
+      "mnemonic": "bl",
+      "operands": "#0x8002cbc"
+    },
+    {
+      "address": 134369930,
+      "mnemonic": "strb",
+      "operands": "r0, [r5, #1]"
+    },
+    {
+      "address": 134369932,
+      "mnemonic": "pop",
+      "operands": "{r0, r1, r2, r3, r4, r5, r6, pc}"
+    },
+    {
+      "address": 134369934,
+      "mnemonic": "movw",
+      "operands": "r0, #0xc130"
+    },
+    {
+      "address": 134369938,
+      "mnemonic": "b",
+      "operands": "#0x8025244"
+    },
+    {
+      "address": 134369940,
+      "mnemonic": "movw",
+      "operands": "r0, #0xc160"
+    },
+    {
+      "address": 134369944,
+      "mnemonic": "b",
+      "operands": "#0x8025244"
+    },
+    {
+      "address": 134369946,
+      "mnemonic": "movw",
+      "operands": "r0, #0xc198"
+    },
+    {
+      "address": 134369950,
+      "mnemonic": "b",
+      "operands": "#0x8025244"
+    },
+    {
+      "address": 134369952,
+      "mnemonic": "mov",
+      "operands": "r2, sp"
+    },
+    {
+      "address": 134369954,
+      "mnemonic": "movs",
+      "operands": "r1, #8"
+    },
+    {
+      "address": 134369956,
+      "mnemonic": "bl",
+      "operands": "#0x800e180"
+    },
+    {
+      "address": 134369960,
+      "mnemonic": "ldrb.w",
+      "operands": "r0, [sp]"
+    },
+    {
+      "address": 134369964,
+      "mnemonic": "strb",
+      "operands": "r0, [r5]"
+    },
+    {
+      "address": 134369966,
+      "mnemonic": "ldrb.w",
+      "operands": "r0, [sp, #4]"
+    },
+    {
+      "address": 134369970,
+      "mnemonic": "b",
+      "operands": "#0x802528a"
+    }
+  ],
+  "unresolved_control_flow": false,
+  "callers": [
+    134247088,
+    134269872,
+    134247116,
+    134269928,
+    134269936,
+    134270038,
+    134270082,
+    134270376,
+    134270382,
+    134270458,
+    134270464,
+    134250044,
+    134250098,
+    134250134,
+    134250144,
+    134250390
+  ]
+}

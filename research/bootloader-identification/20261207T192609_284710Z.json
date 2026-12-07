@@ -1,0 +1,10 @@
+{
+  "port": "COM5",
+  "timestamp_utc": "2026-12-07T19:26:09.279085+00:00",
+  "response_hex": "56325f30305f3030",
+  "response_ascii": "V2_00_00",
+  "family": "V2 PRO update loader",
+  "recognized": true,
+  "transmitted_hex": "444f574e4c4f4144",
+  "persistent_writes": false
+}

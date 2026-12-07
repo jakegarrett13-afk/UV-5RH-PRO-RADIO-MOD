@@ -1,0 +1,25 @@
+{
+  "published_firmware_sha256": "07ed427a05939132f6e0aa34a51301ad2627e19dd64ee2ead6b684e3315051df",
+  "adc_base": "0x40012400",
+  "battery_channel": 10,
+  "battery_pin": "PC0",
+  "adc_selection_routines": [
+    "0x08006814",
+    "0x080068a4"
+  ],
+  "sample_cycles": 239.5,
+  "bar_threshold_routine": "0x080065f4",
+  "bar_thresholds_raw": [
+    1608,
+    1840,
+    1968,
+    2064
+  ],
+  "threshold_comparison": "raw <= threshold selects lower bar count",
+  "voltage_scale": "Stock decivolts: 58+max(raw-1552,0)//26; if >82 use84; 0.1V resolution",
+  "limits": "Published v1_0_92 family evidence; ADC input and bar plausibility require validation on connected v1_0_09 unit",
+  "c4fe_note": "0xC4FE value feeds stock DCS polynomial encoder routines0x08002908 and0x08002a68; not battery scaling",
+  "voltage_routine": "0x08008380",
+  "voltage_display_caller": "0x08014fc4",
+  "voltage_validation": "All4096 valid raw readings matched published ARM stock routine in Unicorn; no meter measurement"
+}

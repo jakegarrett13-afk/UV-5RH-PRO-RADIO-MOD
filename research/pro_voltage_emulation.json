@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "stock_package_sha256": "07ed427a05939132f6e0aa34a51301ad2627e19dd64ee2ead6b684e3315051df",
+  "routine": "0x08008380",
+  "voltage_display_caller": "0x08014fc4",
+  "input_ram": "0x20000056",
+  "raw_values_compared": 4096,
+  "resolution_cv": 10,
+  "scope": "Published stock code emulation; no physical meter measurement",
+  "samples": [
+    {
+      "raw": 1552,
+      "voltage_cv": 580
+    },
+    {
+      "raw": 1608,
+      "voltage_cv": 600
+    },
+    {
+      "raw": 1840,
+      "voltage_cv": 690
+    },
+    {
+      "raw": 1968,
+      "voltage_cv": 740
+    },
+    {
+      "raw": 2068,
+      "voltage_cv": 770
+    },
+    {
+      "raw": 2070,
+      "voltage_cv": 770
+    },
+    {
+      "raw": 2153,
+      "voltage_cv": 810
+    },
+    {
+      "raw": 2201,
+      "voltage_cv": 820
+    },
+    {
+      "raw": 2202,
+      "voltage_cv": 840
+    },
+    {
+      "raw": 4095,
+      "voltage_cv": 840
+    }
+  ]
+}

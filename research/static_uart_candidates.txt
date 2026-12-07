@@ -1,0 +1,147 @@
+BF_5RH_501_v1_0_92.dat
+STM32F1-layout candidate IRQ 37: handler 0x8026471, offset 0x25470
+  08026470 b.w #0x802640c
+  08026474 push {r4, r5, r6, lr}
+  08026476 ldr r4, [pc, #0x38]
+  08026478 movw r5, #0x424
+  0802647c mov r1, r5
+  0802647e mov r0, r4
+  08026480 bl #0x802653a
+  08026484 cmp r0, #0
+  08026486 beq #0x80264ae
+  08026488 mov r1, r5
+  0802648a mov r0, r4
+  0802648c bl #0x80264fc
+  08026490 mov r0, r4
+  08026492 bl #0x802665c
+  08026496 movs r1, #0
+  08026498 ldr r0, [pc, #0x18]
+  0802649a bl #0x8002b7c
+  0802649e mov.w r0, #0xf00000
+  080264a2 bl #0x8002b64
+  080264a6 pop.w {r4, r5, r6, lr}
+  080264aa b.w #0x8009610
+  080264ae pop {r4, r5, r6, pc}
+STM32F1-layout candidate IRQ 38: handler 0x8026475, offset 0x25474
+  08026474 push {r4, r5, r6, lr}
+  08026476 ldr r4, [pc, #0x38]
+  08026478 movw r5, #0x424
+  0802647c mov r1, r5
+  0802647e mov r0, r4
+  08026480 bl #0x802653a
+  08026484 cmp r0, #0
+  08026486 beq #0x80264ae
+  08026488 mov r1, r5
+  0802648a mov r0, r4
+  0802648c bl #0x80264fc
+  08026490 mov r0, r4
+  08026492 bl #0x802665c
+  08026496 movs r1, #0
+  08026498 ldr r0, [pc, #0x18]
+  0802649a bl #0x8002b7c
+  0802649e mov.w r0, #0xf00000
+  080264a2 bl #0x8002b64
+  080264a6 pop.w {r4, r5, r6, lr}
+  080264aa b.w #0x8009610
+  080264ae pop {r4, r5, r6, pc}
+STM32F1-layout candidate IRQ 39: handler 0x80264b9, offset 0x254b8
+  080264b8 push {r4, r5, r6, lr}
+  080264ba ldr r4, [pc, #0x38]
+  080264bc movw r5, #0x424
+  080264c0 mov r1, r5
+  080264c2 mov r0, r4
+  080264c4 bl #0x802653a
+  080264c8 cmp r0, #0
+  080264ca beq #0x80264f2
+  080264cc mov r1, r5
+  080264ce mov r0, r4
+  080264d0 bl #0x80264fc
+  080264d4 mov r0, r4
+  080264d6 bl #0x802665c
+  080264da movs r1, #0
+  080264dc ldr r0, [pc, #0x18]
+  080264de bl #0x8002b7c
+  080264e2 mov.w r0, #0xf00
+  080264e6 bl #0x8002b64
+  080264ea pop.w {r4, r5, r6, lr}
+  080264ee b.w #0x80263f8
+  080264f2 pop {r4, r5, r6, pc}
+NMEA-like ASCII strings:
+  0806e16c b'GNSS'
+  0806e83c b'GNSS On/Off'
+  0806e848 b'GPS Info'
+  0806eba0 b'GNSS System'
+BF_5RH_501_v2_0_9.dat
+STM32F1-layout candidate IRQ 37: handler 0x8032ba5, offset 0x31ba4
+  08032ba4 b.w #0x8032b40
+  08032ba8 push {r4, r5, r6, lr}
+  08032baa ldr r4, [pc, #0x38]
+  08032bac movw r5, #0x424
+  08032bb0 mov r1, r5
+  08032bb2 mov r0, r4
+  08032bb4 bl #0x8032c6e
+  08032bb8 cmp r0, #0
+  08032bba beq #0x8032be2
+  08032bbc mov r1, r5
+  08032bbe mov r0, r4
+  08032bc0 bl #0x8032c30
+  08032bc4 mov r0, r4
+  08032bc6 bl #0x8032d90
+  08032bca movs r1, #0
+  08032bcc ldr r0, [pc, #0x18]
+  08032bce bl #0x800668c
+  08032bd2 mov.w r0, #0xf00000
+  08032bd6 bl #0x8006674
+  08032bda pop.w {r4, r5, r6, lr}
+  08032bde b.w #0x800f1cc
+  08032be2 pop {r4, r5, r6, pc}
+STM32F1-layout candidate IRQ 38: handler 0x8032ba9, offset 0x31ba8
+  08032ba8 push {r4, r5, r6, lr}
+  08032baa ldr r4, [pc, #0x38]
+  08032bac movw r5, #0x424
+  08032bb0 mov r1, r5
+  08032bb2 mov r0, r4
+  08032bb4 bl #0x8032c6e
+  08032bb8 cmp r0, #0
+  08032bba beq #0x8032be2
+  08032bbc mov r1, r5
+  08032bbe mov r0, r4
+  08032bc0 bl #0x8032c30
+  08032bc4 mov r0, r4
+  08032bc6 bl #0x8032d90
+  08032bca movs r1, #0
+  08032bcc ldr r0, [pc, #0x18]
+  08032bce bl #0x800668c
+  08032bd2 mov.w r0, #0xf00000
+  08032bd6 bl #0x8006674
+  08032bda pop.w {r4, r5, r6, lr}
+  08032bde b.w #0x800f1cc
+  08032be2 pop {r4, r5, r6, pc}
+STM32F1-layout candidate IRQ 39: handler 0x8032bed, offset 0x31bec
+  08032bec push {r4, r5, r6, lr}
+  08032bee ldr r4, [pc, #0x38]
+  08032bf0 movw r5, #0x424
+  08032bf4 mov r1, r5
+  08032bf6 mov r0, r4
+  08032bf8 bl #0x8032c6e
+  08032bfc cmp r0, #0
+  08032bfe beq #0x8032c26
+  08032c00 mov r1, r5
+  08032c02 mov r0, r4
+  08032c04 bl #0x8032c30
+  08032c08 mov r0, r4
+  08032c0a bl #0x8032d90
+  08032c0e movs r1, #0
+  08032c10 ldr r0, [pc, #0x18]
+  08032c12 bl #0x800668c
+  08032c16 mov.w r0, #0xf00
+  08032c1a bl #0x8006674
+  08032c1e pop.w {r4, r5, r6, lr}
+  08032c22 b.w #0x8032b2c
+  08032c26 pop {r4, r5, r6, pc}
+NMEA-like ASCII strings:
+  0805f154 b'GNSS'
+  0805f94c b'GNSS On/Off'
+  0805f958 b'GPS Info'
+  0805fd28 b'GNSS System'
+  080603d8 b'GPS Beacon'

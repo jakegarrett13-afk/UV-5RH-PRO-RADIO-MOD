@@ -1,0 +1,23 @@
+[package]
+name = "pro-diagnostic"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+build = "build.rs"
+
+[features]
+default = []
+image = ["dep:cortex-m", "dep:cortex-m-rt", "dep:panic-halt"]
+
+[[bin]]
+name = "pro-diagnostic"
+path = "src/main.rs"
+test = false
+bench = false
+required-features = ["image"]
+
+[dependencies]
+pro-board-profile = { path = "../board-profile", features = ["mmio"] }
+cortex-m = { version = "0.7", optional = true }
+cortex-m-rt = { version = "0.7", optional = true }
+panic-halt = { version = "0.2", optional = true }

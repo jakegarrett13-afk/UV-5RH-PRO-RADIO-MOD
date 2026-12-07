@@ -1,0 +1,56 @@
+{
+  "loader_observed": "V2_00_00",
+  "connected_firmware": "v1_0_09",
+  "air32_sdk_commit": "c10eaeb13dd133f35bc9d8ed1137072897339db2",
+  "records": [
+    {
+      "published_version": "v1_0_92",
+      "package_sha256": "07ed427a05939132f6e0aa34a51301ad2627e19dd64ee2ead6b684e3315051df",
+      "gps_uart_init": "0x800a784",
+      "gps_enable_disable": "0x800815c",
+      "gps_uart_peripheral": "0x40004400",
+      "gpio_port_a": "0x40010800",
+      "gps_uart_pins": [
+        "PA2 TX (unused by diagnostic)",
+        "PA3 RX"
+      ],
+      "gps_enable": "PB6 active high",
+      "confidence": "Confirmed in published executable, not physically verified on connected unit"
+    },
+    {
+      "published_version": "v2_0_9",
+      "package_sha256": "db97ac883de493720e8dc1677fe1e77be2aa6d981d6d30a0033a47590ef84855",
+      "gps_uart_init": "0x80102a0",
+      "gps_enable_disable": "0x800da10",
+      "gps_uart_peripheral": "0x40004400",
+      "gpio_port_a": "0x40010800",
+      "gps_uart_pins": [
+        "PA2 TX (unused by diagnostic)",
+        "PA3 RX"
+      ],
+      "gps_enable": "PB6 active high",
+      "confidence": "Confirmed in published executable, not physically verified on connected unit"
+    }
+  ],
+  "connected_runtime_verified": {
+    "date_local": "2026-12-05",
+    "installed_diagnostic_sha256": "a4d47373b531ba8daaeae912a1617d28d9755d1f1eb10fd02dbef6e38f189c1d",
+    "serial_telemetry": "COM5 at 115200",
+    "gps_receive": "UART2 PA3 at 9600 while PB6 is high",
+    "evidence": "Repeated parsed GPS SEARCH status with valid UTC and zero UART errors",
+    "position_fix_confirmed": true,
+    "cpu_cpuid_captured": false,
+    "exact_processor_marking_confirmed": false,
+    "runtime_validation": "../artifacts/diagnostic/runtime_validation.json",
+    "gps_fix_validation": {
+      "timestamp_utc": "2026-12-06T03:45:29.830864+00:00",
+      "capture_report": "artifacts\\diagnostic\\telemetry\\20261206T034448_484494Z.json",
+      "position_fix_confirmed": true,
+      "consecutive_fix_lines": 10,
+      "satellites_used_min": 11,
+      "satellites_used_max": 11,
+      "uart_errors_max": 0,
+      "position_time_date_altitude_reported": true
+    }
+  }
+}

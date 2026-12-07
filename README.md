@@ -1,0 +1,134 @@
+# UV-5RH PRO Radio Mod
+
+Custom firmware for the **Baofeng UV-5RH PRO** (AIR32 Cortex-M3 + BK4829 RF chip, with GPS).
+It ports the UV5-RM-PLUS-MOD firmware (snapshot in [`base-uv5rm-plus/`](base-uv5rm-plus/)),
+itself built on [bf-5rh-firmware-open](https://github.com/sophiel-meow/bf-5rh-firmware-open),
+to the PRO's different board: a new MCU, LCD, NOR flash, keypad and RF drivers, plus GPS and APRS.
+
+> **Flashing is at your own risk and cannot be undone.** No verified copy of the factory
+> v1_0_09 firmware exists, so there is no known way back to stock, and CHIRP stops working
+> once the radio is converted. This has been run on two radios. Each radio's factory
+> calibration is kept in place and never copied between units.
+
+**Current release: 0.14.5**, running on two radios and confirmed by the owner on both.
+
+| File | SHA-256 |
+|---|---|
+| [`artifacts/radio-0.14.5/UV-5RH_PRO_0.14.5_CHANNEL_MEMORY.dat`](artifacts/radio-0.14.5/) | `61f08c51db5dd89e8991e2825876c7635fb50d9aab0f61923ba5f3b5edc746a8` |
+
+## Features
+
+| Feature | What it does |
+|---|---|
+| **Main menu** | Settings, Channel Manager, Apps, Text, GPS and APRS |
+| **Apps** | Search/QT scan, Spectrum, Band Sweep, Fox Hunt, Repeater Finder and FM radio |
+| **TEXT** | Short messages between radios, with delivery confirmation and ten quick texts. The first quick text sends your live GPS position |
+| **GPS** | Fix status, position and UTC clock, with a saved local time offset in 15-minute steps. The main-screen clock appears once there is a fix |
+| **APRS** | 1200-baud AX.25 position beacons, automatic or on demand. Off by default |
+| **Channel memory** | The selected channel and A/B side are saved 2 s after you stop changing them, so they survive a power cycle (the PRO has no soft power switch) |
+| **RX/TX LEDs** | Green lights while receiving, red while transmitting, driven through the BK4829 GPIO pins as the stock firmware does |
+| **Look and feel** | Reaper boot and menu artwork, a smooth backlight fade, and a configurable startup tune. The boot budget is 3.5 s |
+| **Transmit** | Calibrated voice/VOX/app TX using each radio's own factory calibration. Normal TX inhibit, frequency lock and timeout controls apply |
+
+### APRS options
+
+- **Beacons:** off by default. MENU toggles automatic reports.
+- **Interval:** 30 s, 1, 2, 5 or 10 minutes. The default is 5 minutes.
+- **Report channel:** *Current* uses the main side's receive frequency, simplex. Repeater offsets and subaudio are not applied.
+  - Or enter a custom frequency as seven digits: `1443900` means 144.3900 MHz.
+- **Device ID:** a label of up to nine characters. The default is `UV5RH-1`.
+- **Callsign:** 1–6 letters and digits, plus an optional SSID from 0 to 15. It becomes the AX.25 source address.
+  - When a callsign is set, the device ID moves into the comment as `ID:<label>`.
+- **Path:** Direct, WIDE1-1, WIDE2-1, or WIDE1-1,WIDE2-1.
+- **Power:** Low, Medium or High, set separately from voice power. **Symbol:** person, car or home.
+- **TX delay:** 100, 200, 300 or 500 ms.
+- **Send now:** queues a single beacon.
+
+Beacons need a fresh GPS fix. They wait while the radio is receiving, PTT is held or a scan is running. If the channel is busy, the beacon retries after 5 s.
+
+APRS receive, digipeating and internet gating are not implemented. The packets have been decoded by Dire Wolf from synthetic audio, but RF deviation and spectrum have not been measured.
+
+## Hardware notes
+
+- **MCU:** AIR32 (Cortex-M3).
+  - GPS is on USART2, the LCD on SPI2, and the 2 MiB NOR flash (GT25Q16A) on SPI3.
+- **RF:** BK4829, on a bit-banged two-wire bus (PA14/PC15).
+  - REG 0x33 is the chip's GPIO register.
+  - GPIO1 drives the green RX LED and GPIO2 the red TX LED.
+  - GPIO3–6 switch the band filters.
+- **Programming:** CH340 serial at 115200 baud.
+- **Bootloader:** a V2 loader (`V2_00_00`). To enter update mode, power on while holding **PTT and both side buttons**.
+- **Factory data and calibration live in NOR.** The firmware treats it as read-only, and custom settings sit in separate wear-leveled records.
+
+More detail is in [`research/HARDWARE_RESEARCH.md`](research/HARDWARE_RESEARCH.md) and the other `research/*.md` evidence files.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `firmware-pro/radio/` | The radio kernel (Rust, `thumbv7m-none-eabi`) and the overlay apps |
+| `firmware-pro/hardware-core/` | Host-testable logic, including RF sequencing, APRS/AFSK, storage, LEDs and channel memory |
+| `firmware-pro/gps-core/` | `no_std` NMEA parser |
+| `firmware-pro/programming-core/` | PC programming protocol |
+| `firmware-pro/text-simulator/` | Host simulator for the TEXT protocol |
+| `tools/` | Python build, flash, commissioning and diagnostic scripts, with their tests |
+| `artifacts/` | The current release kernel and app packages |
+| `base-uv5rm-plus/` | Source snapshot of the PLUS firmware this port started from |
+| `UV Channels.html` | Browser-based channel programming app |
+| `PORT_STATUS.md` | Full development log, one section per version |
+
+## Building
+
+You need:
+
+- Rust with the `thumbv7m-none-eabi` target.
+- Python 3 with `pyserial`.
+- A local clone of [kholdfuzion/Baofeng-5RHPRO-RE](https://github.com/kholdfuzion/Baofeng-5RHPRO-RE) at `research/Baofeng-5RHPRO-RE/`.
+  - It supplies the stock V2 container header the build copies, and the firmware updater.
+  - It is not redistributed here.
+
+```powershell
+rustup target add thumbv7m-none-eabi
+git clone https://github.com/kholdfuzion/Baofeng-5RHPRO-RE research/Baofeng-5RHPRO-RE
+
+py tools/build_radio.py                     # writes artifacts/radio-0.14.5/
+cargo test --manifest-path firmware-pro/Cargo.toml --workspace
+cargo clippy --manifest-path firmware-pro/Cargo.toml -p pro-hardware-core --all-targets -- -D warnings
+py -m unittest discover -s tools -p "test_*.py"
+```
+
+`artifacts/radio-0.14.5/manifest.json` records the SHA-256 of every source file the release was built from, plus the binary and package hashes.
+
+## Flashing
+
+**Radios already running this firmware:** put the radio in update mode, then run:
+
+```powershell
+py tools/install_test_build.py 0.14.5 --expected-sha256 61f08c51db5dd89e8991e2825876c7635fb50d9aab0f61923ba5f3b5edc746a8 --port COM5
+```
+
+The tool refuses a package whose hash doesn't match. Settings, channels, apps and calibration are left untouched.
+
+To check a radio afterwards without transmitting:
+
+```powershell
+py tools/general_tx_check.py --kernel radio-0.14.5 --timing --boot --screen --aprs --port COM5
+```
+
+**A stock radio** must be commissioned first with `tools/commission_new_radio.py`, in three steps: `backup`, then `prepare`, then `apply`.
+
+- `backup` saves a full copy of that radio's NOR flash, including its factory calibration, under `radios/<unit>/`.
+- `prepare` and `apply` then install the kernel, the apps, the boot artwork and default settings.
+
+Commissioning also needs local assets that this repo doesn't include: the boot logo image, a settings template and the 0.14.2 build. Keep each radio's backup safe, because it can't be recreated.
+
+## Credits and license
+
+- [bf-5rh-firmware-open](https://github.com/sophiel-meow/bf-5rh-firmware-open): the open firmware this work is based on.
+- UV5-RM-PLUS-MOD (`base-uv5rm-plus/`): the PLUS firmware this is ported from.
+- [kamilsss655/uv-k5-firmware-custom](https://github.com/kamilsss655/uv-k5-firmware-custom): modem settings for the TEXT protocol.
+- [kholdfuzion/Baofeng-5RHPRO-RE](https://github.com/kholdfuzion/Baofeng-5RHPRO-RE), [MrJeems/Baofeng_UV-5RM-Pro-GPS](https://github.com/MrJeems/Baofeng_UV-5RM-Pro-GPS) and [stefendy-dotcom/NUSA-UV5RH-PRO-V2-APRS](https://github.com/stefendy-dotcom/NUSA-UV5RH-PRO-V2-APRS): PRO reverse-engineering references.
+- [APRS Protocol Reference 1.0.1](https://www.aprs.org/doc/APRS101.PDF) and [Dire Wolf](https://github.com/wb2osz/direwolf): protocol reference and independent decoder.
+
+This project is licensed under the GNU General Public License v3.0; see [LICENSE](LICENSE).
+Transmitting requires an appropriate license for the frequencies you use. Check your local regulations.

@@ -1,0 +1,93 @@
+Reachable candidate GPS parser comparisons (published v1_0_92 only).
+Routine 0x8008944
+0800896c cmp.w ip, #0x41
+Routine 0x80096aa
+080096ae cmp r2, #0x2c
+Routine 0x80096cc
+080096d0 cmp r2, #0x2c
+Routine 0x8009756
+0800975a cmp r3, #0x2c
+Routine 0x8009866
+08009868 cmp r7, #0x2c
+Routine 0x80098b2
+080098b4 cmp r3, #0x2c
+Routine 0x80099c8
+080099ca cmp r3, #0x2c
+Routine 0x8009a30
+08009a32 cmp r0, #0x2c
+Routine 0x8009a5c
+08009a5e cmp r4, #0x2c
+Routine 0x8009aa4
+08009aa6 cmp r4, #0x2c
+Routine 0x8009ac4
+08009ac6 cmp r4, #0x2c
+Routine 0x8009b50
+08009b46 cmp r0, #0x2a
+Routine 0x8009c4c
+08009c4e cmp r1, #0x4d
+08009c54 cmp r0, #0x43
+Routine 0x8009c70
+08009c74 cmp r2, #0x2c
+Routine 0x8009c94
+08009c98 cmp r3, #0x2c
+Routine 0x8009d16
+08009d1a cmp r1, #0x2c
+08009d2e cmp r0, #0x41
+Routine 0x8009d6c
+08009d6e cmp r2, #0x2c
+Routine 0x8009e76
+08009e78 cmp r7, #0x2c
+Routine 0x8009ec2
+08009ec4 cmp r3, #0x2c
+Routine 0x8009fea
+08009fec cmp r3, #0x2c
+Routine 0x800a044
+0800a046 cmp r1, #0x2c
+Routine 0x800a060
+0800a062 cmp r2, #0x2c
+Routine 0x800a07c
+0800a07e cmp r1, #0x2c
+Routine 0x800a0e8
+0800966e cmp r0, #0x24
+08009678 cmp r1, #0x47
+0800967c cmp r1, #0x52
+08009688 cmp r1, #0x47
+0800968e cmp r0, #0x41
+0800a0de cmp r0, #0x2a
+Routine 0x800a0ec
+0800966e cmp r0, #0x24
+08009678 cmp r1, #0x47
+0800967c cmp r1, #0x52
+08009688 cmp r1, #0x47
+0800968e cmp r0, #0x41
+Routine 0x800a1fe
+0800966e cmp r0, #0x24
+08009678 cmp r1, #0x47
+0800967c cmp r1, #0x52
+08009688 cmp r1, #0x47
+0800968e cmp r0, #0x41
+0800a206 cmp r0, #0x41
+Routine 0x800a20a
+0800966e cmp r0, #0x24
+08009678 cmp r1, #0x47
+0800967c cmp r1, #0x52
+08009688 cmp r1, #0x47
+0800968e cmp r0, #0x41
+Routine 0x800a20e
+0800966e cmp r0, #0x24
+08009678 cmp r1, #0x47
+0800967c cmp r1, #0x52
+08009688 cmp r1, #0x47
+0800968e cmp r0, #0x41
+Routine 0x800a25e
+0800a262 cmp r2, #0x2c
+Routine 0x800a282
+0800a286 cmp r3, #0x2c
+Routine 0x800a304
+0800a308 cmp r4, #0x2c
+Routine 0x800a340
+0800a344 cmp r4, #0x2c
+Routine 0x800a37a
+0800a37e cmp r4, #0x2c
+Routine 0x800a3be
+0800a3b4 cmp r0, #0x2a

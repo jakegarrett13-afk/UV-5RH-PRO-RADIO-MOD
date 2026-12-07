@@ -1,0 +1,237 @@
+{
+  "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "0",
+    "STAR",
+    "HASH",
+    "MENU",
+    "EXIT",
+    "UP",
+    "DOWN",
+    "VM",
+    "AB",
+    "BAND",
+    "SIDE1"
+  ],
+  "complete": false,
+  "presses": [
+    3,
+    18,
+    14,
+    6,
+    2,
+    17,
+    9,
+    5,
+    1,
+    13,
+    10,
+    16,
+    19,
+    7,
+    15,
+    11,
+    4,
+    12,
+    8,
+    2
+  ],
+  "events": [
+    {
+      "seconds": 23.465,
+      "raw": 3
+    },
+    {
+      "seconds": 24.066,
+      "raw": 255
+    },
+    {
+      "seconds": 25.274,
+      "raw": 18
+    },
+    {
+      "seconds": 25.988,
+      "raw": 255
+    },
+    {
+      "seconds": 27.029,
+      "raw": 14
+    },
+    {
+      "seconds": 27.633,
+      "raw": 255
+    },
+    {
+      "seconds": 28.731,
+      "raw": 6
+    },
+    {
+      "seconds": 29.386,
+      "raw": 255
+    },
+    {
+      "seconds": 30.647,
+      "raw": 2
+    },
+    {
+      "seconds": 31.409,
+      "raw": 255
+    },
+    {
+      "seconds": 32.561,
+      "raw": 17
+    },
+    {
+      "seconds": 33.328,
+      "raw": 255
+    },
+    {
+      "seconds": 34.483,
+      "raw": 9
+    },
+    {
+      "seconds": 35.195,
+      "raw": 255
+    },
+    {
+      "seconds": 36.288,
+      "raw": 5
+    },
+    {
+      "seconds": 37.052,
+      "raw": 255
+    },
+    {
+      "seconds": 38.205,
+      "raw": 1
+    },
+    {
+      "seconds": 38.915,
+      "raw": 255
+    },
+    {
+      "seconds": 40.231,
+      "raw": 13
+    },
+    {
+      "seconds": 40.999,
+      "raw": 255
+    },
+    {
+      "seconds": 42.096,
+      "raw": 10
+    },
+    {
+      "seconds": 42.863,
+      "raw": 255
+    },
+    {
+      "seconds": 44.453,
+      "raw": 16
+    },
+    {
+      "seconds": 45.169,
+      "raw": 255
+    },
+    {
+      "seconds": 46.707,
+      "raw": 19
+    },
+    {
+      "seconds": 47.42,
+      "raw": 255
+    },
+    {
+      "seconds": 48.903,
+      "raw": 7
+    },
+    {
+      "seconds": 49.668,
+      "raw": 255
+    },
+    {
+      "seconds": 50.987,
+      "raw": 15
+    },
+    {
+      "seconds": 51.755,
+      "raw": 255
+    },
+    {
+      "seconds": 52.961,
+      "raw": 11
+    },
+    {
+      "seconds": 53.779,
+      "raw": 255
+    },
+    {
+      "seconds": 56.688,
+      "raw": 4
+    },
+    {
+      "seconds": 57.617,
+      "raw": 255
+    },
+    {
+      "seconds": 59.044,
+      "raw": 12
+    },
+    {
+      "seconds": 59.919,
+      "raw": 255
+    },
+    {
+      "seconds": 63.106,
+      "raw": 8
+    },
+    {
+      "seconds": 63.926,
+      "raw": 255
+    },
+    {
+      "seconds": 68.366,
+      "raw": 2
+    }
+  ],
+  "before": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 981,
+    "gps_errors": 0,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": false,
+    "gps_fix": false,
+    "tx_inhibited": true,
+    "nor_read_only": true,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "jedec_valid": true
+  },
+  "after": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 981,
+    "gps_errors": 0,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": false,
+    "gps_fix": false,
+    "tx_inhibited": true,
+    "nor_read_only": true,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "jedec_valid": true
+  }
+}

@@ -1,0 +1,608 @@
+{
+  "sha": "46ccb3abe554dab084b4c2982db8307153fde833",
+  "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/46ccb3abe554dab084b4c2982db8307153fde833",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "CPS_5RH",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ef38463caeadd0f24cb61c04891b69f60508eba9",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/ef38463caeadd0f24cb61c04891b69f60508eba9"
+    },
+    {
+      "path": "CPS_5RH/bin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b91f831a8981c4621fa5942a812acdd463ab0de1",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/b91f831a8981c4621fa5942a812acdd463ab0de1"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "65b261df41addd14dc867c2c7dfa2eb65df42561",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/65b261df41addd14dc867c2c7dfa2eb65df42561"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "91dfeb996af72785cb8e5da28748c0b10e23c709",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/91dfeb996af72785cb8e5da28748c0b10e23c709"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/CPS.exe",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57ab1df2b4860cb1aa27bc95f6d2fee4845dd2f0",
+      "size": 1186304,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/57ab1df2b4860cb1aa27bc95f6d2fee4845dd2f0"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/CPS.exe.config",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1e328a07f01f6377f9c498f7631b781342cb80a",
+      "size": 799,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/f1e328a07f01f6377f9c498f7631b781342cb80a"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/CPS.pdb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e97451e2d632b67da043e562b396e247ee5841f3",
+      "size": 182640,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/e97451e2d632b67da043e562b396e247ee5841f3"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/CPS.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b30b3138a52aa9cb90c89f8f9f68f9bdde8e3d51",
+      "size": 22055,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/b30b3138a52aa9cb90c89f8f9f68f9bdde8e3d51"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/DevComponents.DotNetBar2.dll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57d38f517826bdc2cb6df379cc388fd09086740f",
+      "size": 5677056,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/57d38f517826bdc2cb6df379cc388fd09086740f"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/License.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/Setting.ini",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ff92705f99ac76b661d1b546b42c7c7b198d70d",
+      "size": 58,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/8ff92705f99ac76b661d1b546b42c7c7b198d70d"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/SharpConfig.dll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8c191d87c957aa5ec62d75890888097192eaf94",
+      "size": 34816,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/f8c191d87c957aa5ec62d75890888097192eaf94"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/default data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "135779472c6d12142597553ec9b3076c1f5fdaa2",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/135779472c6d12142597553ec9b3076c1f5fdaa2"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/default data/5RH Pro-1111-011001-0.xlc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/default data/K6-0000-000000-0.xlc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/en",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bfaa67c8a037ddda64d5913be3b1123e52a7ecc3",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/bfaa67c8a037ddda64d5913be3b1123e52a7ecc3"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/en/CPS.resources.dll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d2d0277174f20bdb443e0d4b89017eaa799fed6",
+      "size": 69632,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/5d2d0277174f20bdb443e0d4b89017eaa799fed6"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/lang-cn.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "548deebe96672d951e0e74e9b8afcef0bb7e190f",
+      "size": 11556,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/548deebe96672d951e0e74e9b8afcef0bb7e190f"
+    },
+    {
+      "path": "CPS_5RH/bin/Debug/net20/lang-en.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1739d45fe457c1b5e4bb97736b8b23f77e90d3c4",
+      "size": 6240,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/1739d45fe457c1b5e4bb97736b8b23f77e90d3c4"
+    },
+    {
+      "path": "CPS_5RH/bin/Release",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ce0a7f429bfe2bb680c62d9d160dabffb19f3621",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/ce0a7f429bfe2bb680c62d9d160dabffb19f3621"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6c60cf3199974d54ad389e93f4d55195bb32ebac",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/6c60cf3199974d54ad389e93f4d55195bb32ebac"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/CPS.exe",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4121ed9dd4ea28f72bfdbf77ba7e6d4cc00f18e7",
+      "size": 1152000,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/4121ed9dd4ea28f72bfdbf77ba7e6d4cc00f18e7"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/CPS.exe.config",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1e328a07f01f6377f9c498f7631b781342cb80a",
+      "size": 799,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/f1e328a07f01f6377f9c498f7631b781342cb80a"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/CPS.pdb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b97ebf92914092700232854003af9f9049331ff8",
+      "size": 140812,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/b97ebf92914092700232854003af9f9049331ff8"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/CPS.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b30b3138a52aa9cb90c89f8f9f68f9bdde8e3d51",
+      "size": 22055,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/b30b3138a52aa9cb90c89f8f9f68f9bdde8e3d51"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/DevComponents.DotNetBar2.dll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57d38f517826bdc2cb6df379cc388fd09086740f",
+      "size": 5677056,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/57d38f517826bdc2cb6df379cc388fd09086740f"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/License.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/Setting.ini",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ff92705f99ac76b661d1b546b42c7c7b198d70d",
+      "size": 58,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/8ff92705f99ac76b661d1b546b42c7c7b198d70d"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/SharpConfig.dll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8c191d87c957aa5ec62d75890888097192eaf94",
+      "size": 34816,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/f8c191d87c957aa5ec62d75890888097192eaf94"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/default data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "135779472c6d12142597553ec9b3076c1f5fdaa2",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/135779472c6d12142597553ec9b3076c1f5fdaa2"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/default data/5RH Pro-1111-011001-0.xlc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/default data/K6-0000-000000-0.xlc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/en",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bfaa67c8a037ddda64d5913be3b1123e52a7ecc3",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/bfaa67c8a037ddda64d5913be3b1123e52a7ecc3"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/en/CPS.resources.dll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d2d0277174f20bdb443e0d4b89017eaa799fed6",
+      "size": 69632,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/5d2d0277174f20bdb443e0d4b89017eaa799fed6"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/lang-cn.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "548deebe96672d951e0e74e9b8afcef0bb7e190f",
+      "size": 11556,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/548deebe96672d951e0e74e9b8afcef0bb7e190f"
+    },
+    {
+      "path": "CPS_5RH/bin/Release/net20/lang-en.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1739d45fe457c1b5e4bb97736b8b23f77e90d3c4",
+      "size": 6240,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/1739d45fe457c1b5e4bb97736b8b23f77e90d3c4"
+    },
+    {
+      "path": "FontTool",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d5d8b02809c94835e1ea31fce2864fb2bfefc689",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/d5d8b02809c94835e1ea31fce2864fb2bfefc689"
+    },
+    {
+      "path": "FontTool/bin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5d358f5f46d4ade47b9b3be66c6de9c569694828",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/5d358f5f46d4ade47b9b3be66c6de9c569694828"
+    },
+    {
+      "path": "FontTool/bin/Debug",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d9d44637912a821be05e09daa30a6ce787d141bf",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/d9d44637912a821be05e09daa30a6ce787d141bf"
+    },
+    {
+      "path": "FontTool/bin/Debug/net20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ede29edb4d359c9011756ebbf441c1158444f30b",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/ede29edb4d359c9011756ebbf441c1158444f30b"
+    },
+    {
+      "path": "FontTool/bin/Debug/net20/Radio.exe",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64a33682826d7a93f54a9a61133ea9267cd5fe9d",
+      "size": 113152,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/64a33682826d7a93f54a9a61133ea9267cd5fe9d"
+    },
+    {
+      "path": "FontTool/bin/Debug/net20/Radio.exe.config",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13b7edb3afd008f29207a0ed08cfca0cfd6dab13",
+      "size": 142,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/13b7edb3afd008f29207a0ed08cfca0cfd6dab13"
+    },
+    {
+      "path": "FontTool/bin/Debug/net20/Radio.pdb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee15939e5f588f426633f220144a5eec4f90cb83",
+      "size": 48476,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/ee15939e5f588f426633f220144a5eec4f90cb83"
+    },
+    {
+      "path": "FontTool/bin/Debug/net20/Setup.ini",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ced9ab1fca0d03178aa684163298c297ca9a3e19",
+      "size": 18,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/ced9ab1fca0d03178aa684163298c297ca9a3e19"
+    },
+    {
+      "path": "FontTool/bin/Debug/net20/font.TXT",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7747bb74abefb9d55bb8c18276d91688ede1027e",
+      "size": 712365,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/7747bb74abefb9d55bb8c18276d91688ede1027e"
+    },
+    {
+      "path": "FontTool/bin/Release",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3f3b976648092d30df4b6e99406e125b49860a82",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/3f3b976648092d30df4b6e99406e125b49860a82"
+    },
+    {
+      "path": "FontTool/bin/Release/net20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4c30f3d86111705382aa3234e40bc52ed446ba53",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/4c30f3d86111705382aa3234e40bc52ed446ba53"
+    },
+    {
+      "path": "FontTool/bin/Release/net20/Radio.exe",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8b707861d631548dd1be04130998957a63b3999",
+      "size": 105984,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/d8b707861d631548dd1be04130998957a63b3999"
+    },
+    {
+      "path": "FontTool/bin/Release/net20/Radio.exe.config",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13b7edb3afd008f29207a0ed08cfca0cfd6dab13",
+      "size": 142,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/13b7edb3afd008f29207a0ed08cfca0cfd6dab13"
+    },
+    {
+      "path": "FontTool/bin/Release/net20/Radio.pdb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d67fbf49f1a3bd6f6c27b11610f9f833831d171",
+      "size": 38712,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/5d67fbf49f1a3bd6f6c27b11610f9f833831d171"
+    },
+    {
+      "path": "FontTool/bin/Release/net20/Setup.ini",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ced9ab1fca0d03178aa684163298c297ca9a3e19",
+      "size": 18,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/ced9ab1fca0d03178aa684163298c297ca9a3e19"
+    },
+    {
+      "path": "FontTool/bin/Release/net20/font.TXT",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7747bb74abefb9d55bb8c18276d91688ede1027e",
+      "size": 712365,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/7747bb74abefb9d55bb8c18276d91688ede1027e"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74ea48d0fa803cf60ce69cc70f807c1423b6fca0",
+      "size": 96,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/74ea48d0fa803cf60ce69cc70f807c1423b6fca0"
+    },
+    {
+      "path": "UpgradeTool",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bd23bab7fe97d1e1fb0d583a4139e5752c6f2812",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/bd23bab7fe97d1e1fb0d583a4139e5752c6f2812"
+    },
+    {
+      "path": "UpgradeTool/bin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf65ab458913fcc56801fe95c74290374567efcc",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/cf65ab458913fcc56801fe95c74290374567efcc"
+    },
+    {
+      "path": "UpgradeTool/bin/Debug",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aa28315b3bd6a7bd855d7db0358e35c09dc7d2f2",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/aa28315b3bd6a7bd855d7db0358e35c09dc7d2f2"
+    },
+    {
+      "path": "UpgradeTool/bin/Debug/net20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc881692d31f1ea2fce843aff1694e9212987253",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/bc881692d31f1ea2fce843aff1694e9212987253"
+    },
+    {
+      "path": "UpgradeTool/bin/Debug/net20/Radio.exe",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "111a8fbe8a0d35bb6ec65f1addf6a8a0b9b275de",
+      "size": 115712,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/111a8fbe8a0d35bb6ec65f1addf6a8a0b9b275de"
+    },
+    {
+      "path": "UpgradeTool/bin/Debug/net20/Radio.exe.config",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13b7edb3afd008f29207a0ed08cfca0cfd6dab13",
+      "size": 142,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/13b7edb3afd008f29207a0ed08cfca0cfd6dab13"
+    },
+    {
+      "path": "UpgradeTool/bin/Debug/net20/Radio.pdb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b18c11e4c38d026c0017dec6747d6aa9e0898b03",
+      "size": 49136,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/b18c11e4c38d026c0017dec6747d6aa9e0898b03"
+    },
+    {
+      "path": "UpgradeTool/bin/Debug/net20/Setup.ini",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abb8a9d613cf1eb7f886c3cf10d8b53c90e1eabf",
+      "size": 17,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/abb8a9d613cf1eb7f886c3cf10d8b53c90e1eabf"
+    },
+    {
+      "path": "UpgradeTool/bin/Release",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2f3d5d359aac240bc9749383021be3bb2ff60b41",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/2f3d5d359aac240bc9749383021be3bb2ff60b41"
+    },
+    {
+      "path": "UpgradeTool/bin/Release/net20",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2141034e8d7aac12f391a83cc03fd87a5b934c2b",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/2141034e8d7aac12f391a83cc03fd87a5b934c2b"
+    },
+    {
+      "path": "UpgradeTool/bin/Release/net20/Radio.exe",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c72d624321a28cfaaf499a729cd996ff2bef053",
+      "size": 108544,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/7c72d624321a28cfaaf499a729cd996ff2bef053"
+    },
+    {
+      "path": "UpgradeTool/bin/Release/net20/Radio.exe.config",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13b7edb3afd008f29207a0ed08cfca0cfd6dab13",
+      "size": 142,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/13b7edb3afd008f29207a0ed08cfca0cfd6dab13"
+    },
+    {
+      "path": "UpgradeTool/bin/Release/net20/Radio.pdb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b31c97dabb22acaa770e78d5e4a3f67e31b03b8e",
+      "size": 38948,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/b31c97dabb22acaa770e78d5e4a3f67e31b03b8e"
+    },
+    {
+      "path": "UpgradeTool/bin/Release/net20/Setup.ini",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abb8a9d613cf1eb7f886c3cf10d8b53c90e1eabf",
+      "size": 17,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/abb8a9d613cf1eb7f886c3cf10d8b53c90e1eabf"
+    },
+    {
+      "path": "firmware",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e94ed07af44d9772364b5087a70b2c9e34824220",
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/trees/e94ed07af44d9772364b5087a70b2c9e34824220"
+    },
+    {
+      "path": "firmware/BF_5RH_501_v1_0_92.dat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d5bdf36295ba2d8113f63beed3723bec4fd3cf3",
+      "size": 458832,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/0d5bdf36295ba2d8113f63beed3723bec4fd3cf3"
+    },
+    {
+      "path": "firmware/BF_5RH_501_v1_0_97.dat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19c3ee85b7da7c18defc75031a9c6f27b0926337",
+      "size": 458832,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/19c3ee85b7da7c18defc75031a9c6f27b0926337"
+    },
+    {
+      "path": "firmware/BF_5RH_501_v1_1_00.dat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cda2e05a3a8a52aa6c976ccc87fdd04f674b72b7",
+      "size": 462928,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/cda2e05a3a8a52aa6c976ccc87fdd04f674b72b7"
+    },
+    {
+      "path": "firmware/BF_5RH_501_v1_1_04.dat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb48c03cb7c97fb56d007e2eabf0f84dfa633840",
+      "size": 467024,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/cb48c03cb7c97fb56d007e2eabf0f84dfa633840"
+    },
+    {
+      "path": "firmware/BF_5RH_501_v2_0_7.dat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a76e67d7e5b36974e1a9bb36bd7fd72ed75106f8",
+      "size": 401488,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/a76e67d7e5b36974e1a9bb36bd7fd72ed75106f8"
+    },
+    {
+      "path": "firmware/BF_5RH_501_v2_0_9.dat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f5b37830af813fa91dde6640cddc4f16236338c",
+      "size": 401488,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/5f5b37830af813fa91dde6640cddc4f16236338c"
+    },
+    {
+      "path": "font_updater.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f9a7d41491f7597f3fabc676f0a7e7b110d37fa",
+      "size": 13922,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/3f9a7d41491f7597f3fabc676f0a7e7b110d37fa"
+    },
+    {
+      "path": "fw_updater.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cb9477ba4376ded2dca4a8073087c4b32ecb6c7",
+      "size": 24201,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/5cb9477ba4376ded2dca4a8073087c4b32ecb6c7"
+    },
+    {
+      "path": "fwtool.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a580a379edf0c74e4bd44acb3e59f44a0da44f50",
+      "size": 6658,
+      "url": "https://api.github.com/repos/kholdfuzion/Baofeng-5RHPRO-RE/git/blobs/a580a379edf0c74e4bd44acb3e59f44a0da44f50"
+    }
+  ],
+  "truncated": false
+}

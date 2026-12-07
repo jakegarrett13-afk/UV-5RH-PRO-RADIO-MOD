@@ -1,0 +1,29 @@
+{
+  "full_nor": "backups\\pro-kernel-20261206T042258_325920Z\\external_nor.bin",
+  "full_sha256": "44dc9a135c02a57f025ed1c70b01a15d2aec277fa4a717a8e78b14463b4d9902",
+  "first64KiB_sha256": "e48c93cccd6d0c5b88a0fb783b4e31f9492654f74ed1076940a21e9f07c3618f",
+  "calibration_C000_FFFF_sha256": "e5d35d6a86fd3127ad6b8243d6fa72f87ea6dea16235c16aca7888105d3d5051",
+  "protected_proposed_region": [
+    0,
+    1638400
+  ],
+  "custom_namespace_proposed": {
+    "settings": [
+      1638400,
+      1703936
+    ],
+    "overlays": [
+      1703936,
+      1998848
+    ],
+    "logo": [
+      1998848,
+      2039808
+    ],
+    "app_data": [
+      2039808,
+      2088960
+    ]
+  },
+  "note": "Proposal only; no NOR writes authorized by this file and no storage write implementation installed. Tail1FE000 contains334 nonzero/nonFF bytes; preserve it."
+}

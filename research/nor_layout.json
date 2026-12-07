@@ -1,0 +1,136 @@
+{
+  "backup": "backups\\pro-kernel-20261206T042258_325920Z",
+  "sha256": "44dc9a135c02a57f025ed1c70b01a15d2aec277fa4a717a8e78b14463b4d9902",
+  "bytes": 2097152,
+  "blocks": [
+    {
+      "start": 0,
+      "bytes_not_ff": 53512
+    },
+    {
+      "start": 65536,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 131072,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 196608,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 262144,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 327680,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 393216,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 458752,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 524288,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 589824,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 655360,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 720896,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 786432,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 851968,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 917504,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 983040,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1048576,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1114112,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1179648,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1245184,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1310720,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1376256,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1441792,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1507328,
+      "bytes_not_ff": 65054
+    },
+    {
+      "start": 1572864,
+      "bytes_not_ff": 65034
+    },
+    {
+      "start": 1638400,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1703936,
+      "bytes_not_ff": 61440
+    },
+    {
+      "start": 1769472,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1835008,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1900544,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 1966080,
+      "bytes_not_ff": 65536
+    },
+    {
+      "start": 2031616,
+      "bytes_not_ff": 65531
+    }
+  ],
+  "stock_config_verified": "49f995385b29f3fdc5a5449e31cf74aa6b37ef8ea1f9b2135b34a25c15bc4483"
+}

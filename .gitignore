@@ -1,0 +1,39 @@
+# Build outputs and caches
+target/
+__pycache__/
+*.pyc
+fw_update.log
+
+# Per-device data: NOR dumps, calibration, settings backups (never publish)
+backups/
+radios/
+
+# Local third-party tools (unicorn, Dire Wolf)
+.tools/
+
+# Build artifacts: publish only the current release kernel and app packages
+artifacts/*
+!artifacts/radio-0.14.5/
+artifacts/radio-0.14.5/*
+!artifacts/radio-0.14.5/*.dat
+!artifacts/radio-0.14.5/*.bin
+!artifacts/radio-0.14.5/manifest.json
+!artifacts/radio-0.14.2-apps/
+artifacts/radio-0.14.2-apps/*
+!artifacts/radio-0.14.2-apps/*.app
+!artifacts/radio-0.14.2-apps/manifest.json
+
+# Third-party research material (clone separately; see README)
+research/Baofeng-5RHPRO-RE/
+research/UV5RM-Pro-GPS/
+research/NUSA-UV5RH-PRO-V2-APRS/
+research/air32-sdk-reference/
+research/air32_sdk_tree.json
+research/analysis-v*/
+research/baofeng_5rh_pro.py
+research/*.pdf
+research/GT25Q16A_selected_text.txt
+research/teardown_*
+
+# Boot logo source image (not redistributed)
+Reaper.png

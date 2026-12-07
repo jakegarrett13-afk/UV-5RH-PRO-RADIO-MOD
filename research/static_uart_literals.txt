@@ -1,0 +1,100 @@
+Published v1_0_92 only; NOT confirmed for the connected v1_0_09 unit.
+Routine candidate 0x0802640c
+0802640c push.w {r4, r5, r6, r7, r8, lr}
+08026410 ldr r7, [pc, #0x50] ; literal at 0x08026464 = 0x40013800
+08026412 movw r1, #0x525
+08026416 mov r0, r7
+08026418 bl #0x802653a
+0802641c cmp r0, #0
+0802641e beq #0x8026446
+08026420 ldr r4, [pc, #0x44] ; literal at 0x08026468 = 0x200000fe
+08026422 movs r5, #0x14
+08026424 ldr r6, [pc, #0x44] ; literal at 0x0802646c = 0x20003c8f
+08026426 ldrb r0, [r4, #1]
+08026428 cmp r0, #0x14
+0802642a beq #0x802644a
+0802642c ldrb r1, [r4]
+0802642e add r0, r1
+08026430 udiv r1, r0, r5
+08026434 mls r5, r5, r1, r0
+08026438 mov r0, r7
+0802643a bl #0x802665c
+0802643e strb r0, [r6, r5]
+08026440 ldrb r0, [r4, #1]
+08026442 adds r0, r0, #1
+08026444 strb r0, [r4, #1]
+08026446 pop.w {r4, r5, r6, r7, r8, pc}
+0802644a mov r0, r7
+0802644c bl #0x802665c
+08026450 ldrb r1, [r4]
+08026452 strb r0, [r6, r1]
+08026454 adds r1, r1, #1
+08026456 udiv r0, r1, r5
+0802645a mls r0, r5, r0, r1
+0802645e strb r0, [r4]
+08026460 b #0x8026446
+08026462 movs r0, r0
+08026464 subs r0, #0
+08026466 ands r1, r0
+08026468 lsls r6, r7, #3
+0802646a movs r0, #0
+0802646c subs r4, #0x8f
+0802646e movs r0, #0
+Routine candidate 0x08026474
+08026474 push {r4, r5, r6, lr}
+08026476 ldr r4, [pc, #0x38] ; literal at 0x080264b0 = 0x40004400
+08026478 movw r5, #0x424
+0802647c mov r1, r5
+0802647e mov r0, r4
+08026480 bl #0x802653a
+08026484 cmp r0, #0
+08026486 beq #0x80264ae
+08026488 mov r1, r5
+0802648a mov r0, r4
+0802648c bl #0x80264fc
+08026490 mov r0, r4
+08026492 bl #0x802665c
+08026496 movs r1, #0
+08026498 ldr r0, [pc, #0x18] ; literal at 0x080264b4 = 0x4002006c
+0802649a bl #0x8002b7c
+0802649e mov.w r0, #0xf00000
+080264a2 bl #0x8002b64
+080264a6 pop.w {r4, r5, r6, lr}
+080264aa b.w #0x8009610
+080264ae pop {r4, r5, r6, pc}
+Routine candidate 0x080264b8
+080264b8 push {r4, r5, r6, lr}
+080264ba ldr r4, [pc, #0x38] ; literal at 0x080264f4 = 0x40004800
+080264bc movw r5, #0x424
+080264c0 mov r1, r5
+080264c2 mov r0, r4
+080264c4 bl #0x802653a
+080264c8 cmp r0, #0
+080264ca beq #0x80264f2
+080264cc mov r1, r5
+080264ce mov r0, r4
+080264d0 bl #0x80264fc
+080264d4 mov r0, r4
+080264d6 bl #0x802665c
+080264da movs r1, #0
+080264dc ldr r0, [pc, #0x18] ; literal at 0x080264f8 = 0x40020030
+080264de bl #0x8002b7c
+080264e2 mov.w r0, #0xf00
+080264e6 bl #0x8002b64
+080264ea pop.w {r4, r5, r6, lr}
+080264ee b.w #0x80263f8
+080264f2 pop {r4, r5, r6, pc}
+Routine candidate 0x080263f8
+080263f8 ldr r1, [pc, #0xc] ; literal at 0x08026408 = 0x20001230
+080263fa ldrb r0, [r1]
+080263fc lsls r2, r0, #0x1f
+080263fe beq #0x8026406
+08026400 orr r0, r0, #4
+08026404 strb r0, [r1]
+08026406 bx lr
+Routine candidate 0x08009610
+08009610 ldr r0, [pc, #8] ; literal at 0x0800961c = 0x200011dc
+08009612 ldrb r1, [r0]
+08009614 orr r1, r1, #2
+08009618 strb r1, [r0]
+0800961a bx lr

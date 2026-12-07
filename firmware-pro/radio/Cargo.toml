@@ -1,0 +1,38 @@
+[workspace]
+members = ["abi"]
+
+[package]
+name = "pro-radio"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "pro-radio"
+test = false
+bench = false
+
+[features]
+default = []
+
+[dependencies]
+pro-hardware-core = { path = "../hardware-core" }
+pro-gps-core = { path = "../gps-core" }
+cortex-m = "0.7"
+cortex-m-rt = { version = "0.7", features = ["device"] }
+panic-halt = "0.2"
+embedded-graphics = "0.8"
+bf5rh-abi = { path = "abi" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+debug = true
+panic = "abort"
+
+[profile.dev]
+opt-level = "z"
+panic = "abort"
+lto = true
+codegen-units = 1
+overflow-checks = false

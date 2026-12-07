@@ -1,0 +1,116 @@
+{
+  "start": 134229180,
+  "calls": [
+    134229218
+  ],
+  "literals": [
+    536871016
+  ],
+  "instructions": [
+    {
+      "address": 134229180,
+      "mnemonic": "push",
+      "operands": "{r4, r5, lr}"
+    },
+    {
+      "address": 134229182,
+      "mnemonic": "ldr",
+      "operands": "r5, [pc, #0x28]",
+      "literal": 536871016
+    },
+    {
+      "address": 134229184,
+      "mnemonic": "ldrh",
+      "operands": "r4, [r5, #2]"
+    },
+    {
+      "address": 134229186,
+      "mnemonic": "subs",
+      "operands": "r3, r0, r4"
+    },
+    {
+      "address": 134229188,
+      "mnemonic": "ldrh",
+      "operands": "r0, [r5, #4]"
+    },
+    {
+      "address": 134229190,
+      "mnemonic": "subs",
+      "operands": "r0, r0, r4"
+    },
+    {
+      "address": 134229192,
+      "mnemonic": "cmp",
+      "operands": "r1, r2"
+    },
+    {
+      "address": 134229194,
+      "mnemonic": "bhs",
+      "operands": "#0x8002cd8"
+    },
+    {
+      "address": 134229196,
+      "mnemonic": "subs",
+      "operands": "r2, r2, r1"
+    },
+    {
+      "address": 134229198,
+      "mnemonic": "muls",
+      "operands": "r2, r3, r2"
+    },
+    {
+      "address": 134229200,
+      "mnemonic": "sdiv",
+      "operands": "r0, r2, r0"
+    },
+    {
+      "address": 134229204,
+      "mnemonic": "add",
+      "operands": "r0, r1"
+    },
+    {
+      "address": 134229206,
+      "mnemonic": "b",
+      "operands": "#0x8002ce2"
+    },
+    {
+      "address": 134229208,
+      "mnemonic": "subs",
+      "operands": "r2, r1, r2"
+    },
+    {
+      "address": 134229210,
+      "mnemonic": "muls",
+      "operands": "r2, r3, r2"
+    },
+    {
+      "address": 134229212,
+      "mnemonic": "sdiv",
+      "operands": "r0, r2, r0"
+    },
+    {
+      "address": 134229216,
+      "mnemonic": "subs",
+      "operands": "r0, r1, r0"
+    },
+    {
+      "address": 134229218,
+      "mnemonic": "uxtb",
+      "operands": "r0, r0"
+    },
+    {
+      "address": 134229220,
+      "mnemonic": "pop",
+      "operands": "{r4, r5, pc}"
+    }
+  ],
+  "unresolved_control_flow": false,
+  "callers": [
+    134368840,
+    134369824,
+    134374216,
+    134368876,
+    134369860,
+    134374252
+  ]
+}

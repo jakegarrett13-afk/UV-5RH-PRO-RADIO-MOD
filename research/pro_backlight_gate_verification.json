@@ -1,0 +1,27 @@
+{
+  "stock_sha256": "07ed427a05939132f6e0aa34a51301ad2627e19dd64ee2ead6b684e3315051df",
+  "stock_on_routine": "0x08006524",
+  "stock_off_routine": "0x080026f8",
+  "on_trace": [
+    {
+      "address": "0x40011414",
+      "value": 4
+    },
+    {
+      "address": "0x40007414",
+      "value": 2400
+    }
+  ],
+  "off_trace": [
+    {
+      "address": "0x40011410",
+      "value": 4
+    },
+    {
+      "address": "0x40007414",
+      "value": 4095
+    }
+  ],
+  "conclusion": "PD2 is active-low backlight enable: BRR bit2 on; BSRR bit2 off. DAC2 brightness alone is insufficient.",
+  "superseded_for_connected_unit": "PD2 controls keypad lamps only; connected LCD matches positive-polarity V2 reference in pro_lcd_keypad_polarity.json"
+}
