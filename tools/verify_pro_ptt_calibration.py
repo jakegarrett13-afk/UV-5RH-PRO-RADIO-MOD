@@ -7,7 +7,6 @@ import time
 
 import serial
 
-from emulate_pro_calibration import Stock
 from pro_readback import Reader
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -53,6 +52,7 @@ def main():
     parser.add_argument("--kernel", choices=["radio-0.5", "radio-0.5.1"], default="radio-0.5")
     args = parser.parse_args()
     out = ROOT / "artifacts" / args.kernel
+    from emulate_pro_calibration import Stock  # needs Unicorn and the stock firmware
     reference = Stock()
     report = {"success": False, "phase": args.phase, "port": args.port, "read_only": True,
               "pa_reference_package_sha256": reference.package_sha}

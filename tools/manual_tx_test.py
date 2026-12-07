@@ -8,7 +8,6 @@ import serial
 
 import pro_readback as pro
 from commission_pro import digest
-from emulate_pro_calibration import Stock
 from verify_pro_ptt_calibration import connect_diagnostic, parse_profile, parse_ptt
 from clock_check import parse_clock
 
@@ -63,6 +62,7 @@ def main():
     if args.mic_step is not None and (not args.arm or args.kernel != "radio-0.6.3"):
         parser.error("--mic-step requires --arm and radio-0.6.3")
     manifest = json.loads((out / "manifest.json").read_text())
+    from emulate_pro_calibration import Stock  # needs Unicorn and the stock firmware
     reference = Stock()
     targets, _ = reference.targets(FREQUENCY)
     expected_word = reference.pa_word(targets[0], 0)

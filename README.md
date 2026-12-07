@@ -103,6 +103,8 @@ py -m unittest discover -s tools -p "test_*.py"
 
 `artifacts/radio-0.14.5/manifest.json` records the SHA-256 of every source file the release was built from, plus the binary and package hashes. A test (`tools/test_pro_container.py`) checks that repackaging the release binary reproduces the published `.dat` exactly.
 
+**Rebuilding elsewhere won't match the published hash.** Rust mixes the folder location of the shared crates into symbol names, and the linker orders code by those names. So a build in a different folder produces the same code in a different layout, with a different SHA-256. The published `.dat` is the build that was tested on the radios: flash it unless you're changing the code. If you flash your own build, pass its SHA-256 (from the new `manifest.json`) to `install_test_build.py`.
+
 To rebuild the overlay apps: `py tools/build_pro_apps.py --kernel radio-0.14.2`.
 
 ### Optional tools
