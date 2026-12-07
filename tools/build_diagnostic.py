@@ -18,7 +18,7 @@ def main():
     OUTPUT.mkdir(parents=True, exist_ok=True)
     elf = ROOT / "firmware-pro/target/thumbv7m-none-eabi/release/pro-diagnostic"
     binary = OUTPUT / "UV-5RH_PRO_GPS_Diagnostic_0.1.bin"
-    subprocess.run([sys.executable, str(ROOT / "base-uv5rm-plus/source-changes/elf2bin.py"),
+    subprocess.run([sys.executable, str(ROOT / "UV-5RM-PLUS/UV-5RM Custom Firmware/source-changes/elf2bin.py"),
                     str(elf), str(binary)], cwd=ROOT, check=True)
     payload = binary.read_bytes()
     if not 0 < len(payload) <= 28 * 1024:

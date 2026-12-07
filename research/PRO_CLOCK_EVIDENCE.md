@@ -5,7 +5,7 @@ two menu openings. artifacts/radio-0.6.1/display_report.json. CPU is8MHz HSI,
 LCD4MHz and NOR1MHz in that build. This is not a measured hardware maximum.
 
 Owner's selected UV-5RM PLUS source explicitly sets120MHz in:
-../base-uv5rm-plus/firmware-source/src/hal/clock.rs (pristine snapshot), also
+../UV-5RM-PLUS/UV-5RM Custom Firmware/firmware-source/src/hal/clock.rs, also
 the desktop original under UV-5RM PLUS/UV-5RM Custom Firmware/firmware-source.
 
 Published PRO v1_0_92, SHA256

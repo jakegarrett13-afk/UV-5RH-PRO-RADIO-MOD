@@ -1,8 +1,8 @@
 # UV-5RH PRO Radio Mod
 
 Custom firmware for the **Baofeng UV-5RH PRO** (AIR32 Cortex-M3 + BK4829 RF chip, with GPS).
-It ports the UV5-RM-PLUS-MOD firmware (snapshot in [`base-uv5rm-plus/`](base-uv5rm-plus/)),
-itself built on [bf-5rh-firmware-open](https://github.com/sophiel-meow/bf-5rh-firmware-open),
+It ports the [UV-5RM PLUS Radio Mod](https://github.com/jakegarrett13-afk/UV-5RM-PLUS-Radio-Mod)
+firmware, which is included in full in [`UV-5RM-PLUS/`](UV-5RM-PLUS/) and is itself built on [bf-5rh-firmware-open](https://github.com/sophiel-meow/bf-5rh-firmware-open),
 to the PRO's different board: a new MCU, LCD, NOR flash, keypad and RF drivers, plus GPS and APRS.
 
 > **Flashing is at your own risk and cannot be undone.** No verified copy of the factory
@@ -73,7 +73,7 @@ More detail is in [`research/HARDWARE_RESEARCH.md`](research/HARDWARE_RESEARCH.m
 | `firmware-pro/text-simulator/` | Host simulator for the TEXT protocol |
 | `tools/` | Python build, flash, commissioning and diagnostic scripts, with their tests |
 | `artifacts/` | The current release kernel and app packages |
-| `base-uv5rm-plus/` | Source snapshot of the PLUS firmware this port started from |
+| `UV-5RM-PLUS/` | The complete UV-5RM PLUS Radio Mod: source, ready-to-flash firmware, apps and flashing guide (see below) |
 | `UV Channels.html` | Browser-based channel programming app |
 | `PORT_STATUS.md` | Full development log, one section per version |
 
@@ -122,10 +122,35 @@ py tools/general_tx_check.py --kernel radio-0.14.5 --timing --boot --screen --ap
 
 Commissioning also needs local assets that this repo doesn't include: the boot logo image, a settings template and the 0.14.2 build. Keep each radio's backup safe, because it can't be recreated.
 
+## UV-5RM PLUS firmware (included)
+
+[`UV-5RM-PLUS/`](UV-5RM-PLUS/) is a full copy of the
+[UV-5RM PLUS Radio Mod](https://github.com/jakegarrett13-afk/UV-5RM-PLUS-Radio-Mod) repo, with its
+history, so both radios' firmware is in one place:
+
+| Path | Contents |
+|---|---|
+| [`UV-5RM-PLUS/README.md`](UV-5RM-PLUS/README.md) | PLUS features and how to check that your radio is the right hardware |
+| [`UV-5RM-PLUS/FLASHING.md`](UV-5RM-PLUS/FLASHING.md) | Step-by-step flashing guide for the PLUS |
+| `UV-5RM-PLUS/UV-5RM Custom Firmware/UV-5RM_PLUS_Custom_Firmware.BF` | Ready-to-flash PLUS firmware |
+| `UV-5RM-PLUS/UV-5RM Custom Firmware/apps/` | PLUS app packages |
+| `UV-5RM-PLUS/UV-5RM Custom Firmware/firmware-source/` | PLUS source code, which the PRO port started from |
+| `UV-5RM-PLUS/UV-5RM_PLUS_Channels.html` | PLUS channel programming app |
+
+> **The PLUS and PRO files are not interchangeable.** The `.BF` file and apps in `UV-5RM-PLUS/`
+> are for the **UV-5RM PLUS (5RHNRF hardware) only**. Never flash them on a UV-5RH PRO, and never
+> flash the PRO files in `artifacts/` on a PLUS. The boards use different chips.
+
+To pull in later changes from the PLUS repo:
+
+```powershell
+git subtree pull --prefix=UV-5RM-PLUS https://github.com/jakegarrett13-afk/UV-5RM-PLUS-Radio-Mod.git main
+```
+
 ## Credits and license
 
 - [bf-5rh-firmware-open](https://github.com/sophiel-meow/bf-5rh-firmware-open): the open firmware this work is based on.
-- UV5-RM-PLUS-MOD (`base-uv5rm-plus/`): the PLUS firmware this is ported from.
+- [UV-5RM PLUS Radio Mod](https://github.com/jakegarrett13-afk/UV-5RM-PLUS-Radio-Mod) (`UV-5RM-PLUS/`): the PLUS firmware this is ported from.
 - [kamilsss655/uv-k5-firmware-custom](https://github.com/kamilsss655/uv-k5-firmware-custom): modem settings for the TEXT protocol.
 - [kholdfuzion/Baofeng-5RHPRO-RE](https://github.com/kholdfuzion/Baofeng-5RHPRO-RE), [MrJeems/Baofeng_UV-5RM-Pro-GPS](https://github.com/MrJeems/Baofeng_UV-5RM-Pro-GPS) and [stefendy-dotcom/NUSA-UV5RH-PRO-V2-APRS](https://github.com/stefendy-dotcom/NUSA-UV5RH-PRO-V2-APRS): PRO reverse-engineering references.
 - [APRS Protocol Reference 1.0.1](https://www.aprs.org/doc/APRS101.PDF) and [Dire Wolf](https://github.com/wb2osz/direwolf): protocol reference and independent decoder.

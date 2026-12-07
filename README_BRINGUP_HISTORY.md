@@ -34,7 +34,8 @@ executable or use its calibration addresses on this board.
 
 ## Source and build
 
-- `base-uv5rm-plus/`: unchanged 554-file source snapshot, verified by SHA-256.
+- `UV-5RM-PLUS/`: the full UV-5RM PLUS repo (originally a 554-file source
+  snapshot named `base-uv5rm-plus/`, verified by SHA-256).
   Original desktop project `UV-5RM PLUS`, commit
   `256d6f15bc745c458818eae38c819ea48040a2be`, remains untouched.
 - `firmware-pro/radio/`: independent working kernel port, Cortex-M3, 8 MHz HSI,
