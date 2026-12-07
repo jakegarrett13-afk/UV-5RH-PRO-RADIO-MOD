@@ -1,0 +1,111 @@
+{
+  "preview_only": true,
+  "radio_modified": false,
+  "firmware_modified": false,
+  "pitch_basis": "Exactly double the installed octave-5 tone-table frequencies: 550->1100, 740->1480, 590->1180 Hz. C#6/F#6/D6 nominal names.",
+  "scope": "Synthetic monophonic speaker-tone preview; not a recording of the radio.",
+  "variants": [
+    {
+      "file": "sequence_once_octave_up_120bpm.wav",
+      "bpm": 120,
+      "subdivision": "quarter notes; one note per beat",
+      "notes": [
+        [
+          "C#6",
+          1100
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "C#6",
+          1100
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "C#6",
+          1100
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "D6",
+          1180
+        ],
+        [
+          "F#6",
+          1480
+        ]
+      ],
+      "note_ms": 500,
+      "repeat_count": 1,
+      "duration_seconds": 5.0,
+      "sha256": "84102586105e0cd10b7ff5ad7d174bfe9fe212ae1118029a324d34c06e74d34b"
+    },
+    {
+      "file": "sequence_once_octave_up_120bpm_eighth_notes.wav",
+      "bpm": 120,
+      "subdivision": "eighth notes; two notes per beat",
+      "notes": [
+        [
+          "C#6",
+          1100
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "C#6",
+          1100
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "C#6",
+          1100
+        ],
+        [
+          "F#6",
+          1480
+        ],
+        [
+          "D6",
+          1180
+        ],
+        [
+          "F#6",
+          1480
+        ]
+      ],
+      "note_ms": 250,
+      "repeat_count": 1,
+      "duration_seconds": 2.5,
+      "sha256": "d95ff9fade85b356b9861b4e84ba2eef8e903a8b5a5a7e111680de8d6053e491"
+    }
+  ]
+}

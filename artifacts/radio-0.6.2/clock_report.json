@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "read_only": true,
+  "clock": {
+    "status": 0,
+    "core_hz": 64000000,
+    "pclk1_hz": 32000000,
+    "pclk2_hz": 64000000,
+    "chip_id": 447372760,
+    "rom_entry": 536865149,
+    "rcc_cr": 50541699,
+    "rcc_cfgr": 1688586,
+    "cps_uart_brr": 556,
+    "gps_uart_brr": 3333,
+    "systick_reload": 63999
+  },
+  "last_menu_ms": 216,
+  "max_menu_ms": 217,
+  "menu_opens": 2,
+  "hardware": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 12816,
+    "gps_errors": 0,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": false,
+    "tx_inhibited": true,
+    "nor_read_only": false,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "storage_protocol": 3,
+    "battery_raw": 1924,
+    "battery_bars": 2,
+    "jedec_valid": true
+  },
+  "manual_test": "54584c31907a931bb80b00000000010000000000000000004861a3080000000160ea0000"
+}

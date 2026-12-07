@@ -1,0 +1,10 @@
+{
+  "plan_sha256": "6c2bbd9307a9123aaea12f6ee437af2494b474218c601c6ef4baedb0edf32892",
+  "slots": {
+    "0": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.10-apps\\slot_backups_20261207T023951_205965Z\\slot_0.bin",
+      "before_sha256": "c998ca2969ebb01c9d24053fa70661f58a4447b33480df2790882ed0fe1695d3",
+      "phase": "verified"
+    }
+  }
+}

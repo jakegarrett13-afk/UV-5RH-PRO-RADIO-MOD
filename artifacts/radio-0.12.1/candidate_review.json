@@ -1,0 +1,18 @@
+{
+  "version": "0.12.1",
+  "installed": false,
+  "package_sha256": "beea2f1733852007d71a39179c2f2cb946c2c2d5768c4549e31f2333b638490f",
+  "app_or_artwork_writes_required": false,
+  "settings_writes_required": false,
+  "no_hardware_writes_this_turn": true,
+  "software_validation": {
+    "rust_tests_passed": 88,
+    "python_tests_passed": 60,
+    "hardware_core_clippy": "passed",
+    "stock_on_off_routines": "Emulated actual stock routines confirming PD2 low=on/high=off plus DAC2 values",
+    "actual_kernel_pre_init": "Emulated; gate set off before stack painting",
+    "main_fixed_stack_bytes": 2008,
+    "apps": "all9 identical to installed0.12/0.11",
+    "source_package_hashes": "verified"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "success": true,
+  "decoder": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\.tools\\direwolf-1.8.1\\atest.exe",
+  "synthetic_audio_only": true,
+  "physical_radio_tested": false,
+  "vectors": [
+    {
+      "vector": "path0.tones",
+      "success": true,
+      "symbols": 905,
+      "exit_code": 0,
+      "expected_packet": "UV5RH-1>APZUVR:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO",
+      "output": "48000 samples per second.  16 bits per sample.  1 audio channels.\n91600 audio bytes in file.  Duration = 1.0 seconds.\nFix Bits level = 0\nChannel 0: 1200 baud, AFSK 1200 & 2200 Hz, A, 48000 sample rate, Tx AX.25.\n\nDECODED[1] 0:00.846 UV5RH-1 audio level = 73(21/20)     \n[0] UV5RH-1>APZUVR:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO\n\n\n1 from C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14\\aprs_vectors\\path0.wav\n1 packets decoded in 0.013 seconds.  71.3 x realtime\n"
+    },
+    {
+      "vector": "path1.tones",
+      "success": true,
+      "symbols": 962,
+      "exit_code": 0,
+      "expected_packet": "UV5RH-1>APZUVR,WIDE1-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO",
+      "output": "48000 samples per second.  16 bits per sample.  1 audio channels.\n96160 audio bytes in file.  Duration = 1.0 seconds.\nFix Bits level = 0\nChannel 0: 1200 baud, AFSK 1200 & 2200 Hz, A, 48000 sample rate, Tx AX.25.\n\nDECODED[1] 0:00.893 UV5RH-1 audio level = 73(21/20)     \n[0] UV5RH-1>APZUVR,WIDE1-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO\n\n\n1 from C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14\\aprs_vectors\\path1.wav\n1 packets decoded in 0.012 seconds.  80.2 x realtime\n"
+    },
+    {
+      "vector": "path2.tones",
+      "success": true,
+      "symbols": 961,
+      "exit_code": 0,
+      "expected_packet": "UV5RH-1>APZUVR,WIDE2-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO",
+      "output": "48000 samples per second.  16 bits per sample.  1 audio channels.\n96080 audio bytes in file.  Duration = 1.0 seconds.\nFix Bits level = 0\nChannel 0: 1200 baud, AFSK 1200 & 2200 Hz, A, 48000 sample rate, Tx AX.25.\n\nDECODED[1] 0:00.893 UV5RH-1 audio level = 73(21/20)     \n[0] UV5RH-1>APZUVR,WIDE2-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO\n\n\n1 from C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14\\aprs_vectors\\path2.wav\n1 packets decoded in 0.012 seconds.  82.0 x realtime\n"
+    },
+    {
+      "vector": "path3.tones",
+      "success": true,
+      "symbols": 1017,
+      "exit_code": 0,
+      "expected_packet": "UV5RH-1>APZUVR,WIDE1-1,WIDE2-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO",
+      "output": "48000 samples per second.  16 bits per sample.  1 audio channels.\n100560 audio bytes in file.  Duration = 1.0 seconds.\nFix Bits level = 0\nChannel 0: 1200 baud, AFSK 1200 & 2200 Hz, A, 48000 sample rate, Tx AX.25.\n\nDECODED[1] 0:00.939 UV5RH-1 audio level = 73(21/20)     \n[0] UV5RH-1>APZUVR,WIDE1-1,WIDE2-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO\n\n\n1 from C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14\\aprs_vectors\\path3.wav\n1 packets decoded in 0.015 seconds.  71.4 x realtime\n"
+    },
+    {
+      "vector": "callpath0.tones",
+      "success": true,
+      "symbols": 993,
+      "exit_code": 0,
+      "expected_packet": "K7ABC-7>APZUVR:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO ID:UV5RH-1",
+      "output": "48000 samples per second.  16 bits per sample.  1 audio channels.\n98640 audio bytes in file.  Duration = 1.0 seconds.\nFix Bits level = 0\nChannel 0: 1200 baud, AFSK 1200 & 2200 Hz, A, 48000 sample rate, Tx AX.25.\n\nDECODED[1] 0:00.919 K7ABC-7 audio level = 73(21/20)     \n[0] K7ABC-7>APZUVR:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO ID:UV5RH-1\n\n\n1 from C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14\\aprs_vectors\\callpath0.wav\n1 packets decoded in 0.014 seconds.  71.3 x realtime\n"
+    },
+    {
+      "vector": "callpath1.tones",
+      "success": true,
+      "symbols": 1049,
+      "exit_code": 0,
+      "expected_packet": "K7ABC-7>APZUVR,WIDE1-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO ID:UV5RH-1",
+      "output": "48000 samples per second.  16 bits per sample.  1 audio channels.\n103120 audio bytes in file.  Duration = 1.1 seconds.\nFix Bits level = 0\nChannel 0: 1200 baud, AFSK 1200 & 2200 Hz, A, 48000 sample rate, Tx AX.25.\n\nDECODED[1] 0:00.966 K7ABC-7 audio level = 73(21/20)     \n[0] K7ABC-7>APZUVR,WIDE1-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO ID:UV5RH-1\n\n\n1 from C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14\\aprs_vectors\\callpath1.wav\n1 packets decoded in 0.015 seconds.  73.7 x realtime\n"
+    },
+    {
+      "vector": "callpath2.tones",
+      "success": true,
+      "symbols": 1049,
+      "exit_code": 0,
+      "expected_packet": "K7ABC-7>APZUVR,WIDE2-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO ID:UV5RH-1",
+      "output": "48000 samples per second.  16 bits per sample.  1 audio channels.\n103120 audio bytes in file.  Duration = 1.1 seconds.\nFix Bits level = 0\nChannel 0: 1200 baud, AFSK 1200 & 2200 Hz, A, 48000 sample rate, Tx AX.25.\n\nDECODED[1] 0:00.966 K7ABC-7 audio level = 73(21/21)     \n[0] K7ABC-7>APZUVR,WIDE2-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO ID:UV5RH-1\n\n\n1 from C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14\\aprs_vectors\\callpath2.wav\n1 packets decoded in 0.013 seconds.  81.9 x realtime\n"
+    },
+    {
+      "vector": "callpath3.tones",
+      "success": true,
+      "symbols": 1105,
+      "exit_code": 0,
+      "expected_packet": "K7ABC-7>APZUVR,WIDE1-1,WIDE2-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO ID:UV5RH-1",
+      "output": "48000 samples per second.  16 bits per sample.  1 audio channels.\n107600 audio bytes in file.  Duration = 1.1 seconds.\nFix Bits level = 0\nChannel 0: 1200 baud, AFSK 1200 & 2200 Hz, A, 48000 sample rate, Tx AX.25.\n\nDECODED[1] 0:01.013 K7ABC-7 audio level = 73(21/20)     \n[0] K7ABC-7>APZUVR,WIDE1-1,WIDE2-1:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO ID:UV5RH-1\n\n\n1 from C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14\\aprs_vectors\\callpath3.wav\n1 packets decoded in 0.014 seconds.  79.7 x realtime\n"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "main_stack_frame_bytes": 2128,
+  "binary_sha256": "1271d7f697cc09034c2bc04b90422b771ef72fcce5bec60388a6aef31f21137c",
+  "scope": "Actual ARM main prologue only; runtime high-water check still needed",
+  "trace": [
+    {
+      "address": "0x80036f0",
+      "sp": "0x20004000"
+    },
+    {
+      "address": "0x80036f2",
+      "sp": "0x20003ff8"
+    },
+    {
+      "address": "0x80036f4",
+      "sp": "0x20003ff8"
+    },
+    {
+      "address": "0x80036f8",
+      "sp": "0x200037b0"
+    },
+    {
+      "address": "0x80036fc",
+      "sp": "0x200037b0"
+    },
+    {
+      "address": "0x8003700",
+      "sp": "0x200037b0"
+    },
+    {
+      "address": "0x8003702",
+      "sp": "0x200037b0"
+    },
+    {
+      "address": "0x8003704",
+      "sp": "0x200037b0"
+    },
+    {
+      "address": "0x800370e",
+      "sp": "0x200037b0"
+    }
+  ]
+}

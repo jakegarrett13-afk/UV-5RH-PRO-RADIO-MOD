@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-07T02:52:55.902586+00:00",
+  "port": "COM5",
+  "package": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.10.1\\UV-5RH_PRO_0.10.1_TX_KEY_BATTERY.dat",
+  "sha256": "da1f4a6d5974cb9bfcbb0ef675d53a0c16b3ed5f15b93029d42c0564d02a81e5",
+  "updater_reported_success": true,
+  "verification": "Loader block acknowledgments and final checksum; not an independent executable readback"
+}

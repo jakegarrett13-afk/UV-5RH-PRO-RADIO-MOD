@@ -1,0 +1,341 @@
+   Compiling pro-radio v0.1.0 (C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\firmware-pro\radio)
+warning: use of deprecated macro `cortex_m_rt::pre_init`: Use core::arch::global_asm! to define the __pre_init function instead
+  --> src\hal\stackprobe.rs:18:3
+   |
+18 | #[cortex_m_rt::pre_init]
+   |   ^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+
+warning: constant `FIRMWARE_VERSION` is never used
+  --> src\app\mod.rs:27:11
+   |
+27 | pub const FIRMWARE_VERSION: &str = env!("GIT_VERSION");
+   |           ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `BATTERY_CAL_REFERENCE_CV` is never used
+  --> src\app\mod.rs:76:11
+   |
+76 | pub const BATTERY_CAL_REFERENCE_CV: u16 = 760;
+   |           ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: fields `battery_cal`, `battery_bars`, and `battery_sample_idx` are never read
+   --> src\app\mod.rs:167:5
+    |
+113 | pub struct App<'a> {
+    |            --- fields in this struct
+...
+167 |     battery_cal: [u8; addr::DEV_BATT_LEN],
+    |     ^^^^^^^^^^^
+168 |     battery_bars: u8,
+    |     ^^^^^^^^^^^^
+169 |     battery_samples: [u16; 4],
+170 |     battery_sample_idx: usize,
+    |     ^^^^^^^^^^^^^^^^^^
+
+warning: methods `reset_power_save`, `poll_battery`, `init_battery_samples`, `battery_bars`, and `battery_voltage_cv` are never used
+   --> src\app\mod.rs:486:8
+    |
+197 | impl<'a> App<'a> {
+    | ---------------- methods in this implementation
+...
+486 |     fn reset_power_save(&mut self, syst: &mut SYST) {
+    |        ^^^^^^^^^^^^^^^^
+...
+708 |     pub fn poll_battery(&mut self) {
+    |            ^^^^^^^^^^^^
+...
+731 |     pub fn init_battery_samples(&mut self) {
+    |            ^^^^^^^^^^^^^^^^^^^^
+...
+756 |     pub fn battery_bars(&self) -> u8 {
+    |            ^^^^^^^^^^^^
+...
+760 |     pub fn battery_voltage_cv(&self) -> u16 {
+    |            ^^^^^^^^^^^^^^^^^^
+
+warning: constant `SUBAUDIO_MAX_INDEX` is never used
+   --> src\app\convert.rs:109:18
+    |
+109 | pub(super) const SUBAUDIO_MAX_INDEX: i32 =
+    |                  ^^^^^^^^^^^^^^^^^^
+
+warning: function `clamp_step` is never used
+   --> src\app\convert.rs:161:15
+    |
+161 | pub(super) fn clamp_step(cur: i32, up: bool, lo: i32, hi: i32) -> i32 {
+    |               ^^^^^^^^^^
+
+warning: function `wrap_step` is never used
+   --> src\app\convert.rs:169:15
+    |
+169 | pub(super) fn wrap_step(cur: i32, up: bool, lo: i32, hi: i32) -> i32 {
+    |               ^^^^^^^^^
+
+warning: methods `is_full` and `backspace` are never used
+  --> src\app\input.rs:20:19
+   |
+ 7 | impl<const N: usize> DigitInput<N> {
+   | ---------------------------------- methods in this implementation
+...
+20 |     pub(crate) fn is_full(&self) -> bool {
+   |                   ^^^^^^^
+...
+29 |     pub(crate) fn backspace(&mut self) {
+   |                   ^^^^^^^^^
+
+warning: method `label` is never used
+  --> src\app\keyfn.rs:22:12
+   |
+21 | impl KeyFunction {
+   | ---------------- method in this implementation
+22 |     pub fn label(self) -> &'static str {
+   |            ^^^^^
+
+warning: methods `any_pressed` and `is_pressed` are never used
+   --> src\device\keypad.rs:227:12
+    |
+132 | impl<'a> Keypad<'a> {
+    | ------------------- methods in this implementation
+...
+227 |     pub fn any_pressed(&mut self, syst: &mut SYST) -> bool {
+    |            ^^^^^^^^^^^
+...
+231 |     pub fn is_pressed(&mut self, syst: &mut SYST, key: KeyId) -> bool {
+    |            ^^^^^^^^^^
+
+warning: constant `BIT_DELAY_US` is never used
+ --> src\drivers\fd6818b.rs:6:7
+  |
+6 | const BIT_DELAY_US: u32 = 1;
+  |       ^^^^^^^^^^^^
+
+warning: variants `Cw` and `Cwf` are never constructed
+   --> src\drivers\fd6818b.rs:471:5
+    |
+466 | pub enum Modulation {
+    |          ---------- variants in this enum
+...
+471 |     Cw,
+    |     ^^
+...
+474 |     Cwf,
+    |     ^^^
+    |
+    = note: `Modulation` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+
+warning: fields `gpioa` and `gpioc` are never read
+   --> src\drivers\fd6818b.rs:542:5
+    |
+541 | pub struct Fd6818<'a> {
+    |            ------ fields in this struct
+542 |     gpioa: &'a pac::Gpioa,
+    |     ^^^^^
+543 |     gpioc: &'a pac::Gpioc,
+    |     ^^^^^
+
+warning: field `spi2` is never read
+  --> src\drivers\st7735.rs:19:5
+   |
+17 | pub struct St7735<'a> {
+   |            ------ field in this struct
+18 |     gpiob: &'a pac::Gpiob,
+19 |     spi2: &'a pac::Spi2,
+   |     ^^^^
+
+warning: constant `FG` is never used
+  --> src\ui\boot.rs:15:7
+   |
+15 | const FG: Rgb565 = Rgb565::WHITE;
+   |       ^^
+
+warning: constant `ACCENT` is never used
+  --> src\ui\boot.rs:17:7
+   |
+17 | const ACCENT: Rgb565 = Rgb565::new(0, 55, 28);
+   |       ^^^^^^
+
+warning: constant `HEADER_BG` is never used
+  --> src\ui\boot.rs:18:7
+   |
+18 | const HEADER_BG: Rgb565 = Rgb565::BLACK;
+   |       ^^^^^^^^^
+
+warning: constant `AMBER` is never used
+  --> src\ui\boot.rs:20:7
+   |
+20 | const AMBER: Rgb565 = Rgb565::new(31, 50, 0);
+   |       ^^^^^
+
+warning: constant `DIM` is never used
+  --> src\ui\boot.rs:22:7
+   |
+22 | const DIM: Rgb565 = Rgb565::new(13, 26, 13);
+   |       ^^^
+
+warning: constant `HAIR` is never used
+  --> src\ui\boot.rs:24:7
+   |
+24 | const HAIR: Rgb565 = Rgb565::new(6, 12, 6);
+   |       ^^^^
+
+warning: constant `GAUGE_OK` is never used
+  --> src\ui\boot.rs:25:7
+   |
+25 | const GAUGE_OK: Rgb565 = Rgb565::new(0, 55, 6);
+   |       ^^^^^^^^
+
+warning: constant `GAUGE_WARN` is never used
+  --> src\ui\boot.rs:26:7
+   |
+26 | const GAUGE_WARN: Rgb565 = Rgb565::new(31, 50, 0);
+   |       ^^^^^^^^^^
+
+warning: constant `GAUGE_LOW` is never used
+  --> src\ui\boot.rs:27:7
+   |
+27 | const GAUGE_LOW: Rgb565 = Rgb565::new(31, 8, 4);
+   |       ^^^^^^^^^
+
+warning: constant `BIG_W` is never used
+  --> src\ui\boot.rs:29:7
+   |
+29 | const BIG_W: i32 = FONT_9X18.character_size.width as i32;
+   |       ^^^^^
+
+warning: constant `SMALL_W` is never used
+  --> src\ui\boot.rs:30:7
+   |
+30 | const SMALL_W: i32 = FONT_6X10.character_size.width as i32;
+   |       ^^^^^^^
+
+warning: function `text_big` is never used
+  --> src\ui\boot.rs:52:4
+   |
+52 | fn text_big<D>(lcd: &mut D, s: &str, x: i32, baseline: i32, color: Rgb565)
+   |    ^^^^^^^^
+
+warning: function `text_small` is never used
+  --> src\ui\boot.rs:65:4
+   |
+65 | fn text_small<D>(lcd: &mut D, s: &str, x: i32, baseline: i32, color: Rgb565)
+   |    ^^^^^^^^^^
+
+warning: function `centered` is never used
+  --> src\ui\boot.rs:78:4
+   |
+78 | fn centered(text: &str, char_w: i32) -> i32 {
+   |    ^^^^^^^^
+
+warning: function `ascii_line` is never used
+  --> src\ui\boot.rs:82:4
+   |
+82 | fn ascii_line(raw: &[u8; 16]) -> &str {
+   |    ^^^^^^^^^^
+
+warning: function `text_lines` is never used
+  --> src\ui\boot.rs:90:4
+   |
+90 | fn text_lines(settings: &Settings) -> (&str, &str) {
+   |    ^^^^^^^^^^
+
+warning: function `draw_header` is never used
+   --> src\ui\boot.rs:100:4
+    |
+100 | fn draw_header<D>(lcd: &mut D)
+    |    ^^^^^^^^^^^
+
+warning: function `draw_lines` is never used
+   --> src\ui\boot.rs:118:4
+    |
+118 | fn draw_lines<D>(lcd: &mut D, settings: &Settings)
+    |    ^^^^^^^^^^
+
+warning: constant `GAUGE_Y` is never used
+   --> src\ui\boot.rs:133:7
+    |
+133 | const GAUGE_Y: i32 = 97;
+    |       ^^^^^^^
+
+warning: constant `GAUGE_W` is never used
+   --> src\ui\boot.rs:134:7
+    |
+134 | const GAUGE_W: i32 = 63;
+    |       ^^^^^^^
+
+warning: constant `GAUGE_SEGMENTS` is never used
+   --> src\ui\boot.rs:135:7
+    |
+135 | const GAUGE_SEGMENTS: i32 = 4;
+    |       ^^^^^^^^^^^^^^
+
+warning: function `draw_battery` is never used
+   --> src\ui\boot.rs:137:4
+    |
+137 | fn draw_battery<D>(lcd: &mut D, voltage_cv: u16, bars: u8)
+    |    ^^^^^^^^^^^^
+
+warning: constant `FOOTER_RULE_Y` is never used
+   --> src\ui\boot.rs:166:7
+    |
+166 | const FOOTER_RULE_Y: i32 = 110;
+    |       ^^^^^^^^^^^^^
+
+warning: constant `FOOTER_BASELINE` is never used
+   --> src\ui\boot.rs:167:7
+    |
+167 | const FOOTER_BASELINE: i32 = 120;
+    |       ^^^^^^^^^^^^^^^
+
+warning: function `draw_footer` is never used
+   --> src\ui\boot.rs:169:4
+    |
+169 | fn draw_footer<D>(lcd: &mut D, chip_id: u16)
+    |    ^^^^^^^^^^^
+
+warning: function `draw_message` is never used
+   --> src\ui\boot.rs:198:8
+    |
+198 | pub fn draw_message<D>(lcd: &mut D, settings: &Settings, voltage_cv: u16, bars: u8, chip_id: u16)
+    |        ^^^^^^^^^^^^
+
+warning: constant `BATTERY_W` is never used
+  --> src\ui\icons.rs:30:11
+   |
+30 | pub const BATTERY_W: i32 = 22;
+   |           ^^^^^^^^^
+
+warning: constant `BATTERY_H` is never used
+  --> src\ui\icons.rs:31:11
+   |
+31 | pub const BATTERY_H: i32 = 10;
+   |           ^^^^^^^^^
+
+warning: constant `BATTERY_BODY_W` is never used
+  --> src\ui\icons.rs:32:7
+   |
+32 | const BATTERY_BODY_W: i32 = 20;
+   |       ^^^^^^^^^^^^^^
+
+warning: constant `BATTERY_NUB_W` is never used
+  --> src\ui\icons.rs:33:7
+   |
+33 | const BATTERY_NUB_W: i32 = 2;
+   |       ^^^^^^^^^^^^^
+
+warning: constant `BATTERY_SEGMENTS` is never used
+  --> src\ui\icons.rs:34:7
+   |
+34 | const BATTERY_SEGMENTS: i32 = 4;
+   |       ^^^^^^^^^^^^^^^^
+
+warning: function `draw_battery` is never used
+  --> src\ui\icons.rs:36:8
+   |
+36 | pub fn draw_battery<D>(target: &mut D, x: i32, y: i32, bars: u8, shell: Rgb565, fill: Rgb565)
+   |        ^^^^^^^^^^^^
+
+warning: `pro-radio` (bin "pro-radio") generated 47 warnings
+    Finished `release` profile [optimized + debuginfo] target(s) in 14.27s

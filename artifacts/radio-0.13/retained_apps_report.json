@@ -1,0 +1,61 @@
+{
+  "success": true,
+  "abi_hash": "0xa9b26cca",
+  "packages": [
+    {
+      "slot": 0,
+      "file": "settings.app",
+      "identical_to_installed_0_12_2": true,
+      "sha256": "9c6465189cd2e89cbf6a7ed107b216168c091a07afb29cae1ec08e1dfbc9601b"
+    },
+    {
+      "slot": 1,
+      "file": "chanmgr.app",
+      "identical_to_installed_0_12_2": true,
+      "sha256": "0b32a8f2373e9dd84e0269e89d137b9dff0db07625da8797b3f447191f5dbb92"
+    },
+    {
+      "slot": 2,
+      "file": "searchqt.app",
+      "identical_to_installed_0_12_2": true,
+      "sha256": "7d08053981057f86aab1a57438c30c5e64e4f5bbbacb6949475fcdd9ef6b004b"
+    },
+    {
+      "slot": 3,
+      "file": "spectrum.app",
+      "identical_to_installed_0_12_2": true,
+      "sha256": "0dc7fe5cea04132e6e3eece2d9285c82998439f9a3a5ac5956f0e0ab06a72f4d"
+    },
+    {
+      "slot": 4,
+      "file": "bandsweep.app",
+      "identical_to_installed_0_12_2": true,
+      "sha256": "40a689e33810b23dd1069e39f64270bb6b2145718388bea670e384fbbf9297a6"
+    },
+    {
+      "slot": 5,
+      "file": "foxhunt.app",
+      "identical_to_installed_0_12_2": true,
+      "sha256": "d3e5edc1de1a9a76e9a8a5ee13e42e8f0971148435667e17d31090dd143e8bcc"
+    },
+    {
+      "slot": 6,
+      "file": "rptfinder.app",
+      "identical_to_installed_0_12_2": true,
+      "sha256": "2d3d59357179ae07e1cc722f4fe0878415741c26fbe67501f8e3cf5296163d07"
+    },
+    {
+      "slot": 7,
+      "file": "text.app",
+      "identical_to_installed_0_12_2": true,
+      "sha256": "5864ae7cf0ca28824924d1920f08effd121147635bd36e7d6ff486e78528b19d"
+    },
+    {
+      "slot": 8,
+      "file": "fm.app",
+      "identical_to_installed_0_12_2": true,
+      "sha256": "cd9eafc05c18ef96022e0922d0d8c4a3f39079c7df6e621e7b4fedd46c94f7de"
+    }
+  ],
+  "physical_readback_this_build": false
+}

@@ -1,0 +1,362 @@
+{
+  "kernel_package_sha256": "a054eabf9356e07d05b3721ac2ef4923296ccf4184abbce14d2b8726072705c6",
+  "arena_origin": "0x20000800",
+  "abi_hash": "0xa9b26cca",
+  "slots": [
+    {
+      "slot": 0,
+      "before": {
+        "slot": 0,
+        "file": "settings.app",
+        "title": "SETTINGS",
+        "bytes": 22504,
+        "sha256": "9c6465189cd2e89cbf6a7ed107b216168c091a07afb29cae1ec08e1dfbc9601b",
+        "segments": [
+          {
+            "source": "settings/menu",
+            "image_bytes": 6552,
+            "bss_bytes": 4,
+            "entry_offset": 3977
+          },
+          {
+            "source": "settings/radio",
+            "image_bytes": 7752,
+            "bss_bytes": 4,
+            "entry_offset": 5297
+          },
+          {
+            "source": "settings/system",
+            "image_bytes": 8092,
+            "bss_bytes": 4,
+            "entry_offset": 5581
+          }
+        ]
+      },
+      "after": {
+        "slot": 0,
+        "file": "settings.app",
+        "title": "SETTINGS",
+        "bytes": 22504,
+        "sha256": "9c6465189cd2e89cbf6a7ed107b216168c091a07afb29cae1ec08e1dfbc9601b",
+        "segments": [
+          {
+            "source": "settings/menu",
+            "image_bytes": 6552,
+            "bss_bytes": 4,
+            "entry_offset": 3977
+          },
+          {
+            "source": "settings/radio",
+            "image_bytes": 7752,
+            "bss_bytes": 4,
+            "entry_offset": 5297
+          },
+          {
+            "source": "settings/system",
+            "image_bytes": 8092,
+            "bss_bytes": 4,
+            "entry_offset": 5581
+          }
+        ]
+      },
+      "physical_start": 1703936
+    },
+    {
+      "slot": 1,
+      "before": {
+        "slot": 1,
+        "file": "chanmgr.app",
+        "title": "CHAN MGR",
+        "bytes": 7792,
+        "sha256": "0b32a8f2373e9dd84e0269e89d137b9dff0db07625da8797b3f447191f5dbb92",
+        "segments": [
+          {
+            "source": "chanmgr",
+            "image_bytes": 7684,
+            "bss_bytes": 136,
+            "entry_offset": 2121
+          }
+        ]
+      },
+      "after": {
+        "slot": 1,
+        "file": "chanmgr.app",
+        "title": "CHAN MGR",
+        "bytes": 7792,
+        "sha256": "0b32a8f2373e9dd84e0269e89d137b9dff0db07625da8797b3f447191f5dbb92",
+        "segments": [
+          {
+            "source": "chanmgr",
+            "image_bytes": 7684,
+            "bss_bytes": 136,
+            "entry_offset": 2121
+          }
+        ]
+      },
+      "physical_start": 1736704
+    },
+    {
+      "slot": 2,
+      "before": {
+        "slot": 2,
+        "file": "searchqt.app",
+        "title": "SEARCH/QT SCAN",
+        "bytes": 3680,
+        "sha256": "7d08053981057f86aab1a57438c30c5e64e4f5bbbacb6949475fcdd9ef6b004b",
+        "segments": [
+          {
+            "source": "qtscan2",
+            "image_bytes": 1184,
+            "bss_bytes": 8,
+            "entry_offset": 241
+          },
+          {
+            "source": "search2",
+            "image_bytes": 2388,
+            "bss_bytes": 24,
+            "entry_offset": 449
+          }
+        ]
+      },
+      "after": {
+        "slot": 2,
+        "file": "searchqt.app",
+        "title": "SEARCH/QT SCAN",
+        "bytes": 3680,
+        "sha256": "7d08053981057f86aab1a57438c30c5e64e4f5bbbacb6949475fcdd9ef6b004b",
+        "segments": [
+          {
+            "source": "qtscan2",
+            "image_bytes": 1184,
+            "bss_bytes": 8,
+            "entry_offset": 241
+          },
+          {
+            "source": "search2",
+            "image_bytes": 2388,
+            "bss_bytes": 24,
+            "entry_offset": 449
+          }
+        ]
+      },
+      "physical_start": 1769472
+    },
+    {
+      "slot": 3,
+      "before": {
+        "slot": 3,
+        "file": "spectrum.app",
+        "title": "SPECTRUM",
+        "bytes": 6176,
+        "sha256": "370ef19d0f1699c1962be51953fdd5ff835064406955645873bd5cb53f52d746",
+        "segments": [
+          {
+            "source": "spectrum",
+            "image_bytes": 6068,
+            "bss_bytes": 1348,
+            "entry_offset": 1929
+          }
+        ]
+      },
+      "after": {
+        "slot": 3,
+        "file": "spectrum.app",
+        "title": "SPECTRUM",
+        "bytes": 6176,
+        "sha256": "0dc7fe5cea04132e6e3eece2d9285c82998439f9a3a5ac5956f0e0ab06a72f4d",
+        "segments": [
+          {
+            "source": "spectrum",
+            "image_bytes": 6068,
+            "bss_bytes": 1348,
+            "entry_offset": 1929
+          }
+        ]
+      },
+      "physical_start": 1802240
+    },
+    {
+      "slot": 4,
+      "before": {
+        "slot": 4,
+        "file": "bandsweep.app",
+        "title": "BAND SWEEP",
+        "bytes": 6756,
+        "sha256": "8629f1c766a63cd706314d52102ffe845bb7b7f48e97f17219f5977b3a765901",
+        "segments": [
+          {
+            "source": "bandsweep",
+            "image_bytes": 6648,
+            "bss_bytes": 4,
+            "entry_offset": 1401
+          }
+        ]
+      },
+      "after": {
+        "slot": 4,
+        "file": "bandsweep.app",
+        "title": "BAND SWEEP",
+        "bytes": 6744,
+        "sha256": "40a689e33810b23dd1069e39f64270bb6b2145718388bea670e384fbbf9297a6",
+        "segments": [
+          {
+            "source": "bandsweep",
+            "image_bytes": 6636,
+            "bss_bytes": 4,
+            "entry_offset": 1401
+          }
+        ]
+      },
+      "physical_start": 1835008
+    },
+    {
+      "slot": 5,
+      "before": {
+        "slot": 5,
+        "file": "foxhunt.app",
+        "title": "FOX HUNT",
+        "bytes": 5028,
+        "sha256": "260a8fb6f7cb3774642f6438ae939630f3acd83da8b8f4c586cd90410d49a929",
+        "segments": [
+          {
+            "source": "foxhunt",
+            "image_bytes": 4920,
+            "bss_bytes": 4,
+            "entry_offset": 965
+          }
+        ]
+      },
+      "after": {
+        "slot": 5,
+        "file": "foxhunt.app",
+        "title": "FOX HUNT",
+        "bytes": 4964,
+        "sha256": "d3e5edc1de1a9a76e9a8a5ee13e42e8f0971148435667e17d31090dd143e8bcc",
+        "segments": [
+          {
+            "source": "foxhunt",
+            "image_bytes": 4856,
+            "bss_bytes": 4,
+            "entry_offset": 965
+          }
+        ]
+      },
+      "physical_start": 1867776
+    },
+    {
+      "slot": 6,
+      "before": {
+        "slot": 6,
+        "file": "rptfinder.app",
+        "title": "RPT FINDER",
+        "bytes": 5460,
+        "sha256": "0a17447e168f882b174f2f6ea0c64f123bf0b7baa6ff3c689d8fbc75803cc9aa",
+        "segments": [
+          {
+            "source": "rptfind",
+            "image_bytes": 5352,
+            "bss_bytes": 4,
+            "entry_offset": 773
+          }
+        ]
+      },
+      "after": {
+        "slot": 6,
+        "file": "rptfinder.app",
+        "title": "RPT FINDER",
+        "bytes": 5460,
+        "sha256": "2d3d59357179ae07e1cc722f4fe0878415741c26fbe67501f8e3cf5296163d07",
+        "segments": [
+          {
+            "source": "rptfind",
+            "image_bytes": 5352,
+            "bss_bytes": 4,
+            "entry_offset": 773
+          }
+        ]
+      },
+      "physical_start": 1900544
+    },
+    {
+      "slot": 7,
+      "before": {
+        "slot": 7,
+        "file": "text.app",
+        "title": "TEXT",
+        "bytes": 7777,
+        "sha256": "0762f20738f0981600eaf4c4aa9febb40bfe31881894497e6c3b0790f088ac33",
+        "segments": [
+          {
+            "source": "textapp",
+            "image_bytes": 7669,
+            "bss_bytes": 291,
+            "entry_offset": 2985
+          }
+        ]
+      },
+      "after": {
+        "slot": 7,
+        "file": "text.app",
+        "title": "TEXT",
+        "bytes": 7777,
+        "sha256": "5864ae7cf0ca28824924d1920f08effd121147635bd36e7d6ff486e78528b19d",
+        "segments": [
+          {
+            "source": "textapp",
+            "image_bytes": 7669,
+            "bss_bytes": 291,
+            "entry_offset": 2985
+          }
+        ]
+      },
+      "physical_start": 1933312
+    },
+    {
+      "slot": 8,
+      "before": {
+        "slot": 8,
+        "file": "fm.app",
+        "title": "FM",
+        "bytes": 3800,
+        "sha256": "335e5c23b6aa60bf1eacaa074ff95ca26bfd6311bf289c9d954c72103a8a354b",
+        "segments": [
+          {
+            "source": "fm",
+            "image_bytes": 3692,
+            "bss_bytes": 4,
+            "entry_offset": 1225
+          }
+        ]
+      },
+      "after": {
+        "slot": 8,
+        "file": "fm.app",
+        "title": "FM",
+        "bytes": 3800,
+        "sha256": "cd9eafc05c18ef96022e0922d0d8c4a3f39079c7df6e621e7b4fedd46c94f7de",
+        "segments": [
+          {
+            "source": "fm",
+            "image_bytes": 3692,
+            "bss_bytes": 4,
+            "entry_offset": 1225
+          }
+        ]
+      },
+      "physical_start": 1966080
+    }
+  ],
+  "changed_slots": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "write_range": [
+    1703936,
+    1998848
+  ],
+  "factory_data_writable": false
+}

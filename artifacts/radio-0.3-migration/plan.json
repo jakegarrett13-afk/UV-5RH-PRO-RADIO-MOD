@@ -1,0 +1,232 @@
+{
+  "version": "0.3",
+  "applied": false,
+  "backup_sha256": "44dc9a135c02a57f025ed1c70b01a15d2aec277fa4a717a8e78b14463b4d9902",
+  "kernel_package_sha256": "f4b29482a0334c635c95b1ee28458cd6e6c3ea4a7a61537700d1425cf1cbd46c",
+  "channels_sha256": "240d78713eac83cdd1b0b4e8db9773b720a3ec74809a25554faf2d6d491fd8b3",
+  "settings_sha256": "563df4b831c82d9888a32ec87276e307f495785f13dbe70cafc401cd8de1d34a",
+  "active_channel_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+  ],
+  "active_channels": 42,
+  "names_truncated_to_12_chars": [],
+  "apps": [
+    {
+      "slot": 0,
+      "file": "settings.app",
+      "title": "SETTINGS",
+      "bytes": 21164,
+      "sha256": "4725d824bdc5c485b39662e8cbc11a6273aa974f0161358393433294bc6d7b79",
+      "segments": [
+        {
+          "source": "settings/menu",
+          "image_bytes": 6520,
+          "bss_bytes": 4,
+          "entry_offset": 1705
+        },
+        {
+          "source": "settings/radio",
+          "image_bytes": 7632,
+          "bss_bytes": 4,
+          "entry_offset": 2273
+        },
+        {
+          "source": "settings/system",
+          "image_bytes": 6904,
+          "bss_bytes": 4,
+          "entry_offset": 1589
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "file": "chanmgr.app",
+      "title": "CHAN MGR",
+      "bytes": 7792,
+      "sha256": "5731a085a413e581f768e688e279bc359392af6ef085b239192c0cbc765d94b4",
+      "segments": [
+        {
+          "source": "chanmgr",
+          "image_bytes": 7684,
+          "bss_bytes": 136,
+          "entry_offset": 2121
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "file": "searchqt.app",
+      "title": "SEARCH/QT SCAN",
+      "bytes": 3680,
+      "sha256": "9ce196be8412732d101625b7290e524b031aad0ad3e2d1799f8a776fea698124",
+      "segments": [
+        {
+          "source": "qtscan2",
+          "image_bytes": 1184,
+          "bss_bytes": 8,
+          "entry_offset": 241
+        },
+        {
+          "source": "search2",
+          "image_bytes": 2388,
+          "bss_bytes": 24,
+          "entry_offset": 449
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "file": "spectrum.app",
+      "title": "SPECTRUM",
+      "bytes": 6176,
+      "sha256": "73766f9631174dc1f59dfd7ceb1bebc5577d7026526d821817df98a322023a29",
+      "segments": [
+        {
+          "source": "spectrum",
+          "image_bytes": 6068,
+          "bss_bytes": 1348,
+          "entry_offset": 1929
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "file": "bandsweep.app",
+      "title": "BAND SWEEP",
+      "bytes": 6756,
+      "sha256": "16e1806e00d359f9b8039197f2d069bb7beeda71dcac81897afc40a242bc238a",
+      "segments": [
+        {
+          "source": "bandsweep",
+          "image_bytes": 6648,
+          "bss_bytes": 4,
+          "entry_offset": 1401
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "file": "foxhunt.app",
+      "title": "FOX HUNT",
+      "bytes": 5028,
+      "sha256": "3ea84f0f39c3f9f180cd931566931d14ab23a0d2042c7eb1685100e8b78b7054",
+      "segments": [
+        {
+          "source": "foxhunt",
+          "image_bytes": 4920,
+          "bss_bytes": 4,
+          "entry_offset": 965
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "file": "rptfinder.app",
+      "title": "RPT FINDER",
+      "bytes": 5460,
+      "sha256": "37fc6a72420699a2f062c2db64518c16ccc3848f9393d0ccd157507c38641a6b",
+      "segments": [
+        {
+          "source": "rptfind",
+          "image_bytes": 5352,
+          "bss_bytes": 4,
+          "entry_offset": 773
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "file": "text.app",
+      "title": "TEXT",
+      "bytes": 7918,
+      "sha256": "349f55a3f9c57060416e29d9c6daba74320ab97301af0f3c4516f0111e2b3124",
+      "segments": [
+        {
+          "source": "textapp",
+          "image_bytes": 7810,
+          "bss_bytes": 290,
+          "entry_offset": 2993
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "file": "fm.app",
+      "title": "FM",
+      "bytes": 3800,
+      "sha256": "a4be77d49c1a33be366baedc40274608a5565b22a2d3e8d984efed06e9c018e7",
+      "segments": [
+        {
+          "source": "fm",
+          "image_bytes": 3692,
+          "bss_bytes": 4,
+          "entry_offset": 1225
+        }
+      ]
+    }
+  ],
+  "write_window": [
+    1638400,
+    2088960
+  ],
+  "protected_regions": [
+    [
+      0,
+      1638400
+    ],
+    [
+      2088960,
+      2097152
+    ]
+  ],
+  "preserved": [
+    "All factory channels/settings bytes",
+    "Original calibration",
+    "Voice resources",
+    "Fonts",
+    "Metadata tail"
+  ],
+  "tx_inhibited": true,
+  "readback_verification_before_commit": true
+}

@@ -1,0 +1,13 @@
+{
+  "0.9": {
+    "main_fixed_frame_bytes": 3960,
+    "system_dispatcher_fixed_frame_bytes": 704,
+    "scope": "Compiled prologues only, not total call-chain stack high-water"
+  },
+  "0.9.1": {
+    "main_fixed_frame_bytes": 1992,
+    "system_dispatcher_fixed_frame_bytes": 16,
+    "scope": "Compiled prologues only, not total call-chain stack high-water"
+  },
+  "restored_bytes": 2656
+}

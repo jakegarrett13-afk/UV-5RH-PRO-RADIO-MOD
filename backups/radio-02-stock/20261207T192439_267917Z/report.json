@@ -1,0 +1,26 @@
+{
+  "port": "COM5",
+  "timestamp_utc": "20261207T192439_267917Z",
+  "success": false,
+  "error": "No GPS stock-protocol response at 115200 or 19200",
+  "trace": [
+    {
+      "tx": "000000000000000000000000ffffffff",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "56"
+    },
+    {
+      "tx": "000000000000000000000000ffffffff",
+      "baud": 19200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "37"
+    }
+  ]
+}

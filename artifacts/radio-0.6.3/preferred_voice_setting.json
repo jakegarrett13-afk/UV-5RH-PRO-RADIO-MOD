@@ -1,0 +1,12 @@
+{
+  "user_feedback": "much better",
+  "frequency_hz": 462650000,
+  "wide_fm": true,
+  "mic_step": 31,
+  "mic_word": 59775,
+  "pa_word": 30624,
+  "deviation_word": 13520,
+  "release_cutoff_verified": true,
+  "duration_ms": 2169,
+  "measured_rf_power_watts": null
+}

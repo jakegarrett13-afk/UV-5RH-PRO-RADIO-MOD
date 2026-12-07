@@ -1,0 +1,13 @@
+{
+  "port": "COM5",
+  "baud": 115200,
+  "duration_seconds": 55.0,
+  "bytes": 5875,
+  "sha256": "13008a3b8c60127569167a00a61c9d1af8b35bedade33ec479706b35a6488954",
+  "banner_seen": false,
+  "cpu_ids": [],
+  "gps_fix_lines": 0,
+  "gps_search_lines": 55,
+  "text_log": "artifacts\\diagnostic\\telemetry\\20261206T033444_704179Z.txt",
+  "serial_bytes_sent": 0
+}

@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "plan_sha256": "039a26d5ffb87a5b446debb0da74d8c39093bd735d1e55daf3e06382b91d7873",
+  "kernel_package_sha256": "2dc17c13e1ca8e5473983084dd35e575f5fdf644a9ab7f37f1ca04ce0537b378",
+  "port": "COM5",
+  "slots": [
+    {
+      "slot": 1,
+      "already_current": true
+    },
+    {
+      "slot": 2,
+      "already_current": true
+    },
+    {
+      "slot": 3,
+      "already_current": true
+    },
+    {
+      "slot": 4,
+      "already_current": true
+    },
+    {
+      "slot": 5,
+      "already_current": true
+    },
+    {
+      "slot": 6,
+      "already_current": true
+    },
+    {
+      "slot": 7,
+      "already_current": true
+    },
+    {
+      "slot": 8,
+      "already_current": true
+    },
+    {
+      "slot": 0,
+      "sha256": "e2ad31cf89b3eb96e74a73434549c2cdcfcf2de5225e51b5957997ebbbd89e37"
+    }
+  ],
+  "channels_settings_and_factory_calibration_unchanged": true
+}

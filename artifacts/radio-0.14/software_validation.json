@@ -1,0 +1,20 @@
+{
+  "software_passed": true,
+  "installed": true,
+  "rust_tests": 106,
+  "python_tests": 67,
+  "clippy_warnings_denied": true,
+  "direwolf_synthetic_decodes": 8,
+  "legacy_aprs_migration_preserves_settings": true,
+  "main_stack_frame_bytes": 2128,
+  "startup_note_count": 20,
+  "startup_notes_nominal_ms": 1800,
+  "new_hardware_validation_pending": true,
+  "package_sha256": "261cf362d2dc5ef326579797dac5741ef8f2b95f9c70316b6b46b17575d58447",
+  "startup_tune_applied": true,
+  "flash_receipt": "artifacts\\radio-0.14\\flash_receipts\\20261207T184445_826018Z.json",
+  "normal_startup_validated": true,
+  "startup_tune_readback_verified": true,
+  "audible_two_repeats_owner_confirmed": false,
+  "boot_with_tune_ms": 3198
+}

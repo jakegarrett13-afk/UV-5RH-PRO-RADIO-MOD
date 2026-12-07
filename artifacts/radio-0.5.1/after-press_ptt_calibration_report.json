@@ -1,0 +1,95 @@
+{
+  "success": true,
+  "phase": "after-press",
+  "port": "COM5",
+  "read_only": true,
+  "pa_reference_package_sha256": "07ed427a05939132f6e0aa34a51301ad2627e19dd64ee2ead6b684e3315051df",
+  "connection_attempts": 2,
+  "hardware": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 35973,
+    "gps_errors": 4,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": true,
+    "tx_inhibited": true,
+    "nor_read_only": false,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "storage_protocol": 3,
+    "battery_raw": 2031,
+    "battery_bars": 3,
+    "jedec_valid": true
+  },
+  "ptt": {
+    "raw_pressed": false,
+    "qualified_pressed": false,
+    "release_seen": true,
+    "press_count": 1,
+    "last_duration_ms": 1362
+  },
+  "gps_uart_errors": 4,
+  "gps_queue_overflows": 0,
+  "profiles": [
+    {
+      "frequency_hz": 144925000,
+      "valid": true,
+      "targets": [
+        111,
+        168,
+        238
+      ],
+      "words": [
+        28576,
+        43168,
+        61119
+      ],
+      "gain": 63,
+      "lower_address": 49156,
+      "upper_address": 49160,
+      "offset_mhz": 4,
+      "width_mhz": 5
+    },
+    {
+      "frequency_hz": 150000000,
+      "valid": true,
+      "targets": [
+        111,
+        170,
+        234
+      ],
+      "words": [
+        28576,
+        43680,
+        60095
+      ],
+      "gain": 63,
+      "lower_address": 49164,
+      "upper_address": 49168,
+      "offset_mhz": 0,
+      "width_mhz": 5
+    },
+    {
+      "frequency_hz": 462725000,
+      "valid": true,
+      "targets": [
+        119,
+        171,
+        248
+      ],
+      "words": [
+        30624,
+        43936,
+        63679
+      ],
+      "gain": 63,
+      "lower_address": 49332,
+      "upper_address": 49336,
+      "offset_mhz": 2,
+      "width_mhz": 5
+    }
+  ]
+}

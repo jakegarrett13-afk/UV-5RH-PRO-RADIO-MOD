@@ -1,0 +1,14 @@
+{
+  "software_passed": true,
+  "rust_tests": 108,
+  "python_tests": 73,
+  "clippy_warnings_denied": true,
+  "all_nine_apps_unchanged": true,
+  "installed": true,
+  "fresh_unit_setup_pending": false,
+  "installation_unit": "radio-02",
+  "normal_startup_validated": true,
+  "startup_tune_applied": true,
+  "boot_with_tune_ms": 3701,
+  "per_unit_commission_report": "radios/radio-02/commission_report.json"
+}

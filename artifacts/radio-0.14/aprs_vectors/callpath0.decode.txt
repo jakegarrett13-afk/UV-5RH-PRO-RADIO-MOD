@@ -1,0 +1,11 @@
+48000 samples per second.  16 bits per sample.  1 audio channels.
+98640 audio bytes in file.  Duration = 1.0 seconds.
+Fix Bits level = 0
+Channel 0: 1200 baud, AFSK 1200 & 2200 Hz, A, 48000 sample rate, Tx AX.25.
+
+DECODED[1] 0:00.919 K7ABC-7 audio level = 73(21/20)     
+[0] K7ABC-7>APZUVR:!4903.50N/07201.75W[123/010/A=000100 UV-5RH PRO ID:UV5RH-1
+
+
+1 from C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\radio-0.14\aprs_vectors\callpath0.wav
+1 packets decoded in 0.014 seconds.  71.3 x realtime

@@ -1,0 +1,7 @@
+{
+  "compatible_with_installed_0_6_1_apps": true,
+  "all_nine_packages_byte_identical": true,
+  "app_rewrite_required": false,
+  "candidate_package_sha256": "01319de4af82ffb712a3745c007a711b5286151d4db8931527ade9770c45502e",
+  "hardware_validation_pending": true
+}

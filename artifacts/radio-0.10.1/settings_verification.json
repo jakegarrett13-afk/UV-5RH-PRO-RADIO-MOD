@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "lower_side_short_function": 9,
+  "device_id": "Jake",
+  "tx_inhibit": false,
+  "band_lock": 9,
+  "utc_offset_record_hex": "545a31e0",
+  "no_settings_writes": true
+}

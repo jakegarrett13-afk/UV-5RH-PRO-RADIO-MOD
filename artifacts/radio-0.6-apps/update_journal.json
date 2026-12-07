@@ -1,0 +1,50 @@
+{
+  "plan_sha256": "256aaf2507425636663f7273be5c191ddf79a8a00179ce6167bc442501d4f67d",
+  "slots": {
+    "0": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.6-apps\\slot_backups_20261206T193915_423954Z\\slot_0.bin",
+      "before_sha256": "0f81126ae06cfa6cb8894cea399a00c93e0a5ba5a941235b9cf752879b22cf5a",
+      "phase": "verified"
+    },
+    "1": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.6-apps\\slot_backups_20261206T193915_423954Z\\slot_1.bin",
+      "before_sha256": "c3e417793020e71cc6d5bb43c4cd85aa70f62c860da303b9183eefe7f5eb4c1b",
+      "phase": "verified"
+    },
+    "2": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.6-apps\\slot_backups_20261206T193915_423954Z\\slot_2.bin",
+      "before_sha256": "063d060d0fa2473808e94295e407eff25001d389598d166810caa0e63eac82cc",
+      "phase": "verified"
+    },
+    "3": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.6-apps\\slot_backups_20261206T193915_423954Z\\slot_3.bin",
+      "before_sha256": "d85c4bc7f4e76c080d13fb19b0697bd718ed07a8f6394b81cd6f298e39e07a9a",
+      "phase": "verified"
+    },
+    "4": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.6-apps\\slot_backups_20261206T193915_423954Z\\slot_4.bin",
+      "before_sha256": "0eaddc2ea4a4ad38238f1975691f94f58f927b2b0d497b77ccbd7f357f15f2fa",
+      "phase": "verified"
+    },
+    "5": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.6-apps\\slot_backups_20261206T193915_423954Z\\slot_5.bin",
+      "before_sha256": "b4089e2b310bd7ecac1da6a66ab8140258aa859328153aec8c095feb412fd8c9",
+      "phase": "verified"
+    },
+    "6": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.6-apps\\slot_backups_20261206T193915_423954Z\\slot_6.bin",
+      "before_sha256": "b99778ddec8a73b84e5dd7015d7bf75ce1fc610d985f9b25c2bf8c02e0c8315d",
+      "phase": "verified"
+    },
+    "7": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.6-apps\\slot_backups_20261206T193915_423954Z\\slot_7.bin",
+      "before_sha256": "01f5984e35a380b68f28d75a557b9abbf1fb18d398aa4a65d3e3c82b18c2e731",
+      "phase": "verified"
+    },
+    "8": {
+      "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.6-apps\\slot_backups_20261206T193915_423954Z\\slot_8.bin",
+      "before_sha256": "c3b09e084cca6b2c685f26d8282648ae6bb7ada019bb5ff26f97a2ff4fed2d6b",
+      "phase": "verified"
+    }
+  }
+}

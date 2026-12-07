@@ -1,0 +1,23 @@
+{
+  "rust_tests_passed": 67,
+  "python_tests_passed": 54,
+  "hardware_core_clippy": "passed with -D warnings",
+  "package_sha256": "0fb88d6565ba1219b5e3c1f31b4d7633fe5e6671416ef282d57bf4f99bcdbad1",
+  "working_source_hashes_match": true,
+  "all_nine_apps_match_installed_0_7": true,
+  "arena_origin": "0x20000800",
+  "abi_hash": "0x62d94a03",
+  "new_kernel_installed": true,
+  "medium_high_hardware_validated": true,
+  "prebuild_vfo_a_power_raw": 1,
+  "test_frequency_hz": 462650000,
+  "test_deadline_ms": 3000,
+  "power_words": [
+    "77A0",
+    "ABA0",
+    "F8BF"
+  ],
+  "high_held_ptt_cutoff_ms": 3005,
+  "restored_low": true,
+  "rf_output_watts_measured": false
+}

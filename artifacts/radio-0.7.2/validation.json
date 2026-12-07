@@ -1,0 +1,15 @@
+{
+  "rust_tests_passed": 65,
+  "python_tests_passed": 51,
+  "hardware_core_clippy": "passed with -D warnings",
+  "package_sha256": "d032b37d6b10b7c2d539c702f5a46b29e3877e8b2479fd1fb63571e4ea89d102",
+  "working_source_hashes_match": true,
+  "all_nine_apps_match_installed_0_7": true,
+  "arena_origin": "0x20000800",
+  "abi_hash": "0x62d94a03",
+  "new_kernel_installed": true,
+  "release_tail_hardware_validated": true,
+  "held_ptt_cutoff_hardware_validated": true,
+  "held_ptt_rf_ms": 3005,
+  "scope": "462.650 MHz WIDE factoryLow only; receiver voice/tail compatibility and cutoff, no RF instrument measurements"
+}

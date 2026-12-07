@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "abi_hash": "0xa9b26cca",
+  "identical_to_installed": [
+    "settings.app",
+    "chanmgr.app",
+    "searchqt.app",
+    "spectrum.app",
+    "bandsweep.app",
+    "foxhunt.app",
+    "rptfinder.app",
+    "text.app",
+    "fm.app"
+  ],
+  "physical_readback_this_build": false
+}

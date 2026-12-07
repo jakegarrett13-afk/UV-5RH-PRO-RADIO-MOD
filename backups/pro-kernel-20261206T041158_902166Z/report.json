@@ -1,0 +1,21 @@
+{
+  "port": "COM5",
+  "success": true,
+  "full_backup": false,
+  "read_only": true,
+  "hardware": {
+    "jedec_id": "ffffff",
+    "flash_responding": true,
+    "flash_capacity": null,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 27777,
+    "gps_errors": 0,
+    "rf_chip_id": "0xffff",
+    "gps_enabled": true,
+    "gps_fix": false,
+    "tx_inhibited": true,
+    "nor_read_only": true,
+    "adc_unvalidated": true,
+    "jedec_valid": false
+  }
+}

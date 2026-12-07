@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "actual_kernel_pre_init": "0x8011164",
+  "gate_disabled_before_stack_paint": true,
+  "peripheral_writes": [
+    {
+      "address": "0x40021018",
+      "value": 32
+    },
+    {
+      "address": "0x40011410",
+      "value": 4
+    },
+    {
+      "address": "0x40011400",
+      "value": 512
+    }
+  ],
+  "scope": "Actual ARM kernel pre_init emulated with peripheral memory; physical appearance pending"
+}

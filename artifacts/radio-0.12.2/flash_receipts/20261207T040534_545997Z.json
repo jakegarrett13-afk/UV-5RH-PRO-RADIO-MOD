@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-07T04:05:34.546280+00:00",
+  "port": "COM5",
+  "package": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.12.2\\UV-5RH_PRO_0.12.2_LCD_POLARITY.dat",
+  "sha256": "6051ac774848509321b95bf669a52d3a39b28dc4c639e43dd98ebc91d8987cf9",
+  "updater_reported_success": true,
+  "verification": "Loader block acknowledgments and final checksum; not an independent executable readback"
+}

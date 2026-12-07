@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "port": "COM5",
+  "setting": "TAIL",
+  "requested": "off",
+  "before_sha256": "13977fc796c6a4981b2095594d1246546eba7b2c938267cb8e55ff13a56bf9b2",
+  "after_sha256": "9a419bcbc17d7aa6d419686a19dcef23d7af58b50028117858b885cb91d53b6b",
+  "changed_byte_indices": [
+    1
+  ],
+  "all_other_settings_unchanged": true
+}

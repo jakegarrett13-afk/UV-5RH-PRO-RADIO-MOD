@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "plan_sha256": "877899048605b85a82e7dfa1ca622ca99af30a3171880e10ab0d561ecfb96f0b",
+  "port": "COM5",
+  "slot": 0,
+  "before": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 6265,
+    "gps_errors": 0,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": false,
+    "tx_inhibited": true,
+    "nor_read_only": false,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "storage_protocol": 3,
+    "battery_raw": 2048,
+    "battery_bars": 3,
+    "jedec_valid": true
+  },
+  "backup": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.4-apps\\settings_slot_before_20261206T174650_486043Z.bin",
+  "after_sha256": "0f81126ae06cfa6cb8894cea399a00c93e0a5ba5a941235b9cf752879b22cf5a"
+}

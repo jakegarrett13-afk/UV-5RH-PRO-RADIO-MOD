@@ -1,0 +1,231 @@
+{
+  "unit": "radio-02",
+  "kernel": "radio-0.14.2",
+  "package_sha256": "a3fe0c66ff2baab3d3371a58ec55d2dfebc5bd7f7852c758c195d3a9fd985fec",
+  "backup_sha256": "816a0794281dcde19bdc7b102e77d30b959c5d773e074cc8899b1320829d8551",
+  "stock_sha256": "ff5c74547059d463326a984d398d6dec5d9ca804dc9969638b06d0dc51cd409d",
+  "channels_sha256": "b11470f0064124048d55fe8de5a3def32c8e86429ac2143c852d046e8967c1b7",
+  "active_channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+  ],
+  "settings_inhibited_sha256": "22ec8b4a6f2647b9a696f09404e47ad2f78fbaa5118697a341036196e65e50ae",
+  "settings_desired_sha256": "37ce1ec1dd2701a5fc22e7d35c0b7683009230acf3cd600bd826262a9c4672d3",
+  "logo_path": "artifacts\\radio-0.11\\reaper.rgb565",
+  "logo_sha256": "48a6ac230196738f6eaeb82536720207856ad27c10259a4b89c8775bc734ef10",
+  "apps": [
+    {
+      "slot": 0,
+      "file": "settings.app",
+      "title": "SETTINGS",
+      "bytes": 22504,
+      "sha256": "9c6465189cd2e89cbf6a7ed107b216168c091a07afb29cae1ec08e1dfbc9601b",
+      "segments": [
+        {
+          "source": "settings/menu",
+          "image_bytes": 6552,
+          "bss_bytes": 4,
+          "entry_offset": 3977
+        },
+        {
+          "source": "settings/radio",
+          "image_bytes": 7752,
+          "bss_bytes": 4,
+          "entry_offset": 5297
+        },
+        {
+          "source": "settings/system",
+          "image_bytes": 8092,
+          "bss_bytes": 4,
+          "entry_offset": 5581
+        }
+      ],
+      "path": "artifacts\\radio-0.14.2-apps\\settings.app"
+    },
+    {
+      "slot": 1,
+      "file": "chanmgr.app",
+      "title": "CHAN MGR",
+      "bytes": 7792,
+      "sha256": "0b32a8f2373e9dd84e0269e89d137b9dff0db07625da8797b3f447191f5dbb92",
+      "segments": [
+        {
+          "source": "chanmgr",
+          "image_bytes": 7684,
+          "bss_bytes": 136,
+          "entry_offset": 2121
+        }
+      ],
+      "path": "artifacts\\radio-0.14.2-apps\\chanmgr.app"
+    },
+    {
+      "slot": 2,
+      "file": "searchqt.app",
+      "title": "SEARCH/QT SCAN",
+      "bytes": 3680,
+      "sha256": "7d08053981057f86aab1a57438c30c5e64e4f5bbbacb6949475fcdd9ef6b004b",
+      "segments": [
+        {
+          "source": "qtscan2",
+          "image_bytes": 1184,
+          "bss_bytes": 8,
+          "entry_offset": 241
+        },
+        {
+          "source": "search2",
+          "image_bytes": 2388,
+          "bss_bytes": 24,
+          "entry_offset": 449
+        }
+      ],
+      "path": "artifacts\\radio-0.14.2-apps\\searchqt.app"
+    },
+    {
+      "slot": 3,
+      "file": "spectrum.app",
+      "title": "SPECTRUM",
+      "bytes": 6176,
+      "sha256": "0dc7fe5cea04132e6e3eece2d9285c82998439f9a3a5ac5956f0e0ab06a72f4d",
+      "segments": [
+        {
+          "source": "spectrum",
+          "image_bytes": 6068,
+          "bss_bytes": 1348,
+          "entry_offset": 1929
+        }
+      ],
+      "path": "artifacts\\radio-0.14.2-apps\\spectrum.app"
+    },
+    {
+      "slot": 4,
+      "file": "bandsweep.app",
+      "title": "BAND SWEEP",
+      "bytes": 6744,
+      "sha256": "40a689e33810b23dd1069e39f64270bb6b2145718388bea670e384fbbf9297a6",
+      "segments": [
+        {
+          "source": "bandsweep",
+          "image_bytes": 6636,
+          "bss_bytes": 4,
+          "entry_offset": 1401
+        }
+      ],
+      "path": "artifacts\\radio-0.14.2-apps\\bandsweep.app"
+    },
+    {
+      "slot": 5,
+      "file": "foxhunt.app",
+      "title": "FOX HUNT",
+      "bytes": 4964,
+      "sha256": "d3e5edc1de1a9a76e9a8a5ee13e42e8f0971148435667e17d31090dd143e8bcc",
+      "segments": [
+        {
+          "source": "foxhunt",
+          "image_bytes": 4856,
+          "bss_bytes": 4,
+          "entry_offset": 965
+        }
+      ],
+      "path": "artifacts\\radio-0.14.2-apps\\foxhunt.app"
+    },
+    {
+      "slot": 6,
+      "file": "rptfinder.app",
+      "title": "RPT FINDER",
+      "bytes": 5460,
+      "sha256": "2d3d59357179ae07e1cc722f4fe0878415741c26fbe67501f8e3cf5296163d07",
+      "segments": [
+        {
+          "source": "rptfind",
+          "image_bytes": 5352,
+          "bss_bytes": 4,
+          "entry_offset": 773
+        }
+      ],
+      "path": "artifacts\\radio-0.14.2-apps\\rptfinder.app"
+    },
+    {
+      "slot": 7,
+      "file": "text.app",
+      "title": "TEXT",
+      "bytes": 7777,
+      "sha256": "5864ae7cf0ca28824924d1920f08effd121147635bd36e7d6ff486e78528b19d",
+      "segments": [
+        {
+          "source": "textapp",
+          "image_bytes": 7669,
+          "bss_bytes": 291,
+          "entry_offset": 2985
+        }
+      ],
+      "path": "artifacts\\radio-0.14.2-apps\\text.app"
+    },
+    {
+      "slot": 8,
+      "file": "fm.app",
+      "title": "FM",
+      "bytes": 3800,
+      "sha256": "cd9eafc05c18ef96022e0922d0d8c4a3f39079c7df6e621e7b4fedd46c94f7de",
+      "segments": [
+        {
+          "source": "fm",
+          "image_bytes": 3692,
+          "bss_bytes": 4,
+          "entry_offset": 1225
+        }
+      ],
+      "path": "artifacts\\radio-0.14.2-apps\\fm.app"
+    }
+  ],
+  "protected": [
+    [
+      0,
+      1638400
+    ],
+    [
+      2088960,
+      2097152
+    ]
+  ],
+  "calibration_source": "This unit's own unchanged physical factory calibration"
+}

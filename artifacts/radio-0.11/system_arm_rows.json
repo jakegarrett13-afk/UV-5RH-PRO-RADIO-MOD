@@ -1,0 +1,526 @@
+{
+  "success": true,
+  "kernel": "radio-0.11",
+  "draws_checked": 11,
+  "minimum_app_only_sp": "0x20003880",
+  "scope": "Actual ARM app with mocked kernel callbacks, not a physical stack/render measurement",
+  "draws": [
+    {
+      "start": 0,
+      "selected": 0,
+      "total": 10,
+      "rows": [
+        {
+          "label": "DEVICE ID",
+          "value": "Jake",
+          "has_value": 1
+        },
+        {
+          "label": "FLOCK",
+          "value": "UNLOCK",
+          "has_value": 1
+        },
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        }
+      ]
+    },
+    {
+      "start": 0,
+      "selected": 1,
+      "total": 10,
+      "rows": [
+        {
+          "label": "DEVICE ID",
+          "value": "Jake",
+          "has_value": 1
+        },
+        {
+          "label": "FLOCK",
+          "value": "UNLOCK",
+          "has_value": 1
+        },
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        }
+      ]
+    },
+    {
+      "start": 0,
+      "selected": 2,
+      "total": 10,
+      "rows": [
+        {
+          "label": "DEVICE ID",
+          "value": "Jake",
+          "has_value": 1
+        },
+        {
+          "label": "FLOCK",
+          "value": "UNLOCK",
+          "has_value": 1
+        },
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        }
+      ]
+    },
+    {
+      "start": 0,
+      "selected": 3,
+      "total": 10,
+      "rows": [
+        {
+          "label": "DEVICE ID",
+          "value": "Jake",
+          "has_value": 1
+        },
+        {
+          "label": "FLOCK",
+          "value": "UNLOCK",
+          "has_value": 1
+        },
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        }
+      ]
+    },
+    {
+      "start": 0,
+      "selected": 4,
+      "total": 10,
+      "rows": [
+        {
+          "label": "DEVICE ID",
+          "value": "Jake",
+          "has_value": 1
+        },
+        {
+          "label": "FLOCK",
+          "value": "UNLOCK",
+          "has_value": 1
+        },
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        }
+      ]
+    },
+    {
+      "start": 1,
+      "selected": 5,
+      "total": 10,
+      "rows": [
+        {
+          "label": "FLOCK",
+          "value": "UNLOCK",
+          "has_value": 1
+        },
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        },
+        {
+          "label": "CHIPID",
+          "value": "0x4829",
+          "has_value": 1
+        }
+      ]
+    },
+    {
+      "start": 2,
+      "selected": 6,
+      "total": 10,
+      "rows": [
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        },
+        {
+          "label": "CHIPID",
+          "value": "0x4829",
+          "has_value": 1
+        },
+        {
+          "label": "RESET",
+          "value": "",
+          "has_value": 0
+        }
+      ]
+    },
+    {
+      "start": 2,
+      "selected": 7,
+      "total": 10,
+      "rows": [
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        },
+        {
+          "label": "CHIPID",
+          "value": "0x4829",
+          "has_value": 1
+        },
+        {
+          "label": "RESET",
+          "value": "",
+          "has_value": 0
+        }
+      ]
+    },
+    {
+      "start": 2,
+      "selected": 8,
+      "total": 10,
+      "rows": [
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        },
+        {
+          "label": "CHIPID",
+          "value": "0x4829",
+          "has_value": 1
+        },
+        {
+          "label": "RESET",
+          "value": "",
+          "has_value": 0
+        }
+      ]
+    },
+    {
+      "start": 2,
+      "selected": 9,
+      "total": 10,
+      "rows": [
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        },
+        {
+          "label": "CHIPID",
+          "value": "0x4829",
+          "has_value": 1
+        },
+        {
+          "label": "RESET",
+          "value": "",
+          "has_value": 0
+        }
+      ]
+    },
+    {
+      "start": 0,
+      "selected": 0,
+      "total": 10,
+      "rows": [
+        {
+          "label": "DEVICE ID",
+          "value": "Jake",
+          "has_value": 1
+        },
+        {
+          "label": "FLOCK",
+          "value": "UNLOCK",
+          "has_value": 1
+        },
+        {
+          "label": "LAT",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "LON",
+          "value": "----",
+          "has_value": 1
+        },
+        {
+          "label": "BAT ADC",
+          "value": "2090 RAW",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSCR",
+          "value": "NONE",
+          "has_value": 1
+        },
+        {
+          "label": "BOOTSND",
+          "value": "OFF",
+          "has_value": 1
+        },
+        {
+          "label": "VER",
+          "value": "UV-5RH",
+          "has_value": 1
+        }
+      ]
+    }
+  ]
+}

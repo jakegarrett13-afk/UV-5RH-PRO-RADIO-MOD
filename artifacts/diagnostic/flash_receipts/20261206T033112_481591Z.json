@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-06T03:31:12.481152+00:00",
+  "port": "COM5",
+  "package": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\diagnostic\\UV-5RH_PRO_GPS_Diagnostic_0.1.dat",
+  "sha256": "a4d47373b531ba8daaeae912a1617d28d9755d1f1eb10fd02dbef6e38f189c1d",
+  "user_authorized": true,
+  "updater_reported_success": true,
+  "verification": "Loader acknowledgments for programming blocks and final checksum; no independent flash readback"
+}

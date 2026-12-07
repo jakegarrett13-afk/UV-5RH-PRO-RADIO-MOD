@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-07T03:53:23.494389+00:00",
+  "port": "COM5",
+  "package": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.12.1\\UV-5RH_PRO_0.12.1_BACKLIGHT_GATE.dat",
+  "sha256": "beea2f1733852007d71a39179c2f2cb946c2c2d5768c4549e31f2333b638490f",
+  "updater_reported_success": true,
+  "verification": "Loader block acknowledgments and final checksum; not an independent executable readback"
+}

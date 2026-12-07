@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "read_only": true,
+  "backlight_timeout_seconds": 10,
+  "lower_gps_key": 9,
+  "boot_mode": 2,
+  "device_id": "Jake",
+  "utc_record_hex": "545a31e0",
+  "changed_vs_last_installed_settings": []
+}

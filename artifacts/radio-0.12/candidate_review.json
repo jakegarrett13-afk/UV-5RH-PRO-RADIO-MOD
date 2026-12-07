@@ -1,0 +1,23 @@
+{
+  "version": "0.12",
+  "installed": false,
+  "package": "UV-5RH_PRO_0.12_MENU_RX_PTT_SLEEP.dat",
+  "sha256": "638412260d0b004d36c90631a0acdb503f2c1f9ed7670e711309823a6eba556f",
+  "software_validation": {
+    "rust_tests_passed": 86,
+    "python_tests_passed": 60,
+    "hardware_core_clippy": "passed",
+    "actual_arm_system_draws_checked": 11,
+    "actual_physical_ptt_dispatcher_tests": "passed cleanup-before-TX and keylock/release cases",
+    "actual_lcd_init_test": "passed noDISPON before complete GRAM fill",
+    "apps": "all9 byte-identical to installed0.11",
+    "source_package_hashes": "verified",
+    "main_fixed_stack_bytes": 2008,
+    "prior_main_fixed_stack_bytes": 2000
+  },
+  "app_or_artwork_writes_required": false,
+  "settings_writes_required": false,
+  "prior_saved_backlight_setting": 2,
+  "prior_saved_timeout_seconds": 10,
+  "no_hardware_writes_this_turn": true
+}

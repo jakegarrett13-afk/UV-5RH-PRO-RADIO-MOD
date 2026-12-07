@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-07T19:37:04.346389+00:00",
+  "port": "COM5",
+  "package": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14.2\\UV-5RH_PRO_0.14.2_FRESH_UNIT.dat",
+  "sha256": "a3fe0c66ff2baab3d3371a58ec55d2dfebc5bd7f7852c758c195d3a9fd985fec",
+  "updater_reported_success": true,
+  "verification": "Loader block acknowledgments and final checksum; not an independent executable readback"
+}

@@ -1,0 +1,164 @@
+{
+  "target": "thumbv7m-none-eabi",
+  "kernel": "radio-0.10.1",
+  "kernel_sha256": "6dae7b88029514db237b21bcb4b594087806e5c7cac74e9bd3e3849a27aeba6a",
+  "arena_origin": "0x20000800",
+  "abi_hash": "0xa9b26cca",
+  "installed": true,
+  "apps": [
+    {
+      "slot": 0,
+      "file": "settings.app",
+      "title": "SETTINGS",
+      "bytes": 22504,
+      "sha256": "9c6465189cd2e89cbf6a7ed107b216168c091a07afb29cae1ec08e1dfbc9601b",
+      "segments": [
+        {
+          "source": "settings/menu",
+          "image_bytes": 6552,
+          "bss_bytes": 4,
+          "entry_offset": 3977
+        },
+        {
+          "source": "settings/radio",
+          "image_bytes": 7752,
+          "bss_bytes": 4,
+          "entry_offset": 5297
+        },
+        {
+          "source": "settings/system",
+          "image_bytes": 8092,
+          "bss_bytes": 4,
+          "entry_offset": 5581
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "file": "chanmgr.app",
+      "title": "CHAN MGR",
+      "bytes": 7792,
+      "sha256": "0b32a8f2373e9dd84e0269e89d137b9dff0db07625da8797b3f447191f5dbb92",
+      "segments": [
+        {
+          "source": "chanmgr",
+          "image_bytes": 7684,
+          "bss_bytes": 136,
+          "entry_offset": 2121
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "file": "searchqt.app",
+      "title": "SEARCH/QT SCAN",
+      "bytes": 3680,
+      "sha256": "7d08053981057f86aab1a57438c30c5e64e4f5bbbacb6949475fcdd9ef6b004b",
+      "segments": [
+        {
+          "source": "qtscan2",
+          "image_bytes": 1184,
+          "bss_bytes": 8,
+          "entry_offset": 241
+        },
+        {
+          "source": "search2",
+          "image_bytes": 2388,
+          "bss_bytes": 24,
+          "entry_offset": 449
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "file": "spectrum.app",
+      "title": "SPECTRUM",
+      "bytes": 6176,
+      "sha256": "370ef19d0f1699c1962be51953fdd5ff835064406955645873bd5cb53f52d746",
+      "segments": [
+        {
+          "source": "spectrum",
+          "image_bytes": 6068,
+          "bss_bytes": 1348,
+          "entry_offset": 1929
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "file": "bandsweep.app",
+      "title": "BAND SWEEP",
+      "bytes": 6756,
+      "sha256": "8629f1c766a63cd706314d52102ffe845bb7b7f48e97f17219f5977b3a765901",
+      "segments": [
+        {
+          "source": "bandsweep",
+          "image_bytes": 6648,
+          "bss_bytes": 4,
+          "entry_offset": 1401
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "file": "foxhunt.app",
+      "title": "FOX HUNT",
+      "bytes": 5028,
+      "sha256": "260a8fb6f7cb3774642f6438ae939630f3acd83da8b8f4c586cd90410d49a929",
+      "segments": [
+        {
+          "source": "foxhunt",
+          "image_bytes": 4920,
+          "bss_bytes": 4,
+          "entry_offset": 965
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "file": "rptfinder.app",
+      "title": "RPT FINDER",
+      "bytes": 5460,
+      "sha256": "0a17447e168f882b174f2f6ea0c64f123bf0b7baa6ff3c689d8fbc75803cc9aa",
+      "segments": [
+        {
+          "source": "rptfind",
+          "image_bytes": 5352,
+          "bss_bytes": 4,
+          "entry_offset": 773
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "file": "text.app",
+      "title": "TEXT",
+      "bytes": 7777,
+      "sha256": "0762f20738f0981600eaf4c4aa9febb40bfe31881894497e6c3b0790f088ac33",
+      "segments": [
+        {
+          "source": "textapp",
+          "image_bytes": 7669,
+          "bss_bytes": 291,
+          "entry_offset": 2985
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "file": "fm.app",
+      "title": "FM",
+      "bytes": 3800,
+      "sha256": "335e5c23b6aa60bf1eacaa074ff95ca26bfd6311bf289c9d954c72103a8a354b",
+      "segments": [
+        {
+          "source": "fm",
+          "image_bytes": 3692,
+          "bss_bytes": 4,
+          "entry_offset": 1225
+        }
+      ]
+    }
+  ],
+  "installation_verification": "Retained0.10 apps: all9 packages byte-identical, ABI/arena unchanged; physical slot verification in0.10-apps/application_report.json. No app writes performed for0.10.1."
+}

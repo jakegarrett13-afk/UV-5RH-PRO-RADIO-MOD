@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "requested_id": "Jake",
+  "before_sha256": "13977fc796c6a4981b2095594d1246546eba7b2c938267cb8e55ff13a56bf9b2",
+  "after_sha256": "5251dc36a82a462788f0ba929acc5726fffd22db2031dbdeac74733b1d32f9bd",
+  "changed_byte_indices": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "all_other_settings_unchanged": true
+}

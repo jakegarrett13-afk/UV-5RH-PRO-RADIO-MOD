@@ -1,0 +1,27 @@
+{
+  "purpose": "Temporary GPS-only hardware diagnostic, NOT full radio firmware",
+  "hardware_validation": "Installed and running. Location fix, altitude, UTC and date confirmed in 10 consecutive samples using 11 satellites, with zero UART errors.",
+  "approved_for_installation": true,
+  "required_loader_identity": "V2_00_00",
+  "flash_application_origin": "0x08001000",
+  "original_bootloader_outside_linker_region": true,
+  "binary_bytes": 11520,
+  "container_payload_bytes": 12288,
+  "initial_stack": "0x20004000",
+  "reset_vector": "0x8001401",
+  "binary_sha256": "665413ad0c04eba4995ba101fa21868eed523440e575fda788111816ecae778b",
+  "package_sha256": "a4d47373b531ba8daaeae912a1617d28d9755d1f1eb10fd02dbef6e38f189c1d",
+  "package": "UV-5RH_PRO_GPS_Diagnostic_0.1.dat",
+  "source": "firmware-pro/diagnostic/src/main.rs",
+  "constraints": [
+    "No normal voice/RF functions",
+    "No display initialization; screen may stay black",
+    "GPS pin/register assumptions still experimental",
+    "No external flash or settings write support",
+    "Installing replaces the stock executable application",
+    "Exact original v1_0_09 executable is unavailable"
+  ],
+  "installation_date_local": "2026-12-05",
+  "runtime_telemetry_report": "artifacts\\diagnostic\\telemetry\\20261206T033238_693459Z.json",
+  "runtime_validation": "runtime_validation.json"
+}

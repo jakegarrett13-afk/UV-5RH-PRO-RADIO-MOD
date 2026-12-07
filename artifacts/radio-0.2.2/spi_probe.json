@@ -1,0 +1,90 @@
+[
+  {
+    "mode": 0,
+    "status": {
+      "jedec_id": "c46015",
+      "flash_responding": true,
+      "flash_capacity": 2097152,
+      "cpuid": "0x412fc230",
+      "gps_bytes": 3465,
+      "gps_errors": 0,
+      "rf_chip_id": "0x4829",
+      "gps_enabled": true,
+      "gps_fix": false,
+      "tx_inhibited": true,
+      "nor_read_only": true,
+      "adc_unvalidated": true,
+      "spi_read_mode": 0,
+      "jedec_valid": true
+    },
+    "prefix_matches": true,
+    "shifted_matches": false,
+    "first8": "3f00000000000000"
+  },
+  {
+    "mode": 1,
+    "status": {
+      "jedec_id": "c46015",
+      "flash_responding": true,
+      "flash_capacity": 2097152,
+      "cpuid": "0x412fc230",
+      "gps_bytes": 3465,
+      "gps_errors": 0,
+      "rf_chip_id": "0x4829",
+      "gps_enabled": true,
+      "gps_fix": false,
+      "tx_inhibited": true,
+      "nor_read_only": true,
+      "adc_unvalidated": true,
+      "spi_read_mode": 1,
+      "jedec_valid": true
+    },
+    "prefix_matches": true,
+    "shifted_matches": false,
+    "first8": "3f00000000000000"
+  },
+  {
+    "mode": 2,
+    "status": {
+      "jedec_id": "c46015",
+      "flash_responding": true,
+      "flash_capacity": 2097152,
+      "cpuid": "0x412fc230",
+      "gps_bytes": 3465,
+      "gps_errors": 0,
+      "rf_chip_id": "0x4829",
+      "gps_enabled": true,
+      "gps_fix": false,
+      "tx_inhibited": true,
+      "nor_read_only": true,
+      "adc_unvalidated": true,
+      "spi_read_mode": 2,
+      "jedec_valid": true
+    },
+    "prefix_matches": true,
+    "shifted_matches": false,
+    "first8": "3f00000000000000"
+  },
+  {
+    "mode": 3,
+    "status": {
+      "jedec_id": "c46015",
+      "flash_responding": true,
+      "flash_capacity": 2097152,
+      "cpuid": "0x412fc230",
+      "gps_bytes": 3465,
+      "gps_errors": 0,
+      "rf_chip_id": "0x4829",
+      "gps_enabled": true,
+      "gps_fix": false,
+      "tx_inhibited": true,
+      "nor_read_only": true,
+      "adc_unvalidated": true,
+      "spi_read_mode": 3,
+      "jedec_valid": true
+    },
+    "prefix_matches": true,
+    "shifted_matches": false,
+    "first8": "3f00000000000000"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "slot": 0,
+  "physical_range": [
+    1703936,
+    1736704
+  ],
+  "before": {
+    "slot": 0,
+    "file": "settings.app",
+    "title": "SETTINGS",
+    "bytes": 21164,
+    "sha256": "4725d824bdc5c485b39662e8cbc11a6273aa974f0161358393433294bc6d7b79",
+    "segments": [
+      {
+        "source": "settings/menu",
+        "image_bytes": 6520,
+        "bss_bytes": 4,
+        "entry_offset": 1705
+      },
+      {
+        "source": "settings/radio",
+        "image_bytes": 7632,
+        "bss_bytes": 4,
+        "entry_offset": 2273
+      },
+      {
+        "source": "settings/system",
+        "image_bytes": 6904,
+        "bss_bytes": 4,
+        "entry_offset": 1589
+      }
+    ]
+  },
+  "after": {
+    "slot": 0,
+    "file": "settings.app",
+    "title": "SETTINGS",
+    "bytes": 21180,
+    "sha256": "aa98db1bfc6a4a742243d386a78f24ebb4f1fb5e27bc9fc18e698328bca3e360",
+    "segments": [
+      {
+        "source": "settings/menu",
+        "image_bytes": 6520,
+        "bss_bytes": 4,
+        "entry_offset": 1705
+      },
+      {
+        "source": "settings/radio",
+        "image_bytes": 7632,
+        "bss_bytes": 4,
+        "entry_offset": 2273
+      },
+      {
+        "source": "settings/system",
+        "image_bytes": 6920,
+        "bss_bytes": 4,
+        "entry_offset": 1589
+      }
+    ]
+  },
+  "kernel_package_sha256": "3bf91731f9058e6796ed77a3ed44ea635b81be444b1deaf431736d787ba1c62f",
+  "writes_factory_data": false,
+  "resets_custom_storage": false
+}

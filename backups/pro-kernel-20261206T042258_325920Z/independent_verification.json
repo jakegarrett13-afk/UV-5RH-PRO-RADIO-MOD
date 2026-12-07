@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "2026-12-06T04:35:50.427638+00:00",
+  "independent_read_backend": "software SPI mode0",
+  "bytes": 65536,
+  "exact_match_to_hardware_spi_backup": true,
+  "sha256": "e48c93cccd6d0c5b88a0fb783b4e31f9492654f74ed1076940a21e9f07c3618f",
+  "before": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 49876,
+    "gps_errors": 0,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": true,
+    "tx_inhibited": true,
+    "nor_read_only": true,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "jedec_valid": true
+  },
+  "after": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 56597,
+    "gps_errors": 0,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": true,
+    "tx_inhibited": true,
+    "nor_read_only": true,
+    "adc_unvalidated": true,
+    "spi_read_mode": 2,
+    "jedec_valid": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "candidate_version": "0.10",
+  "package_sha256": "5db4f77bf568ae5947425718adaeeff3f7064999e79d4e8f97ce66ca99bf63a5",
+  "installed": false,
+  "software_validation": {
+    "rust_tests_passed": 78,
+    "python_tests_passed": 57,
+    "text_system_gps_simulator_checks_passed": 241,
+    "actual_arm_system_draws_checked": 11,
+    "hardware_core_clippy": "passed",
+    "source_and_package_hashes": "verified",
+    "main_fixed_stack_bytes": 2000,
+    "prior_main_fixed_stack_bytes": 1992
+  },
+  "settings_baseline": "settings_preflash.bin",
+  "baseline_ani_tx": 0,
+  "baseline_roger": 5,
+  "baseline_battery_cal_raw": 2537,
+  "baseline_lower_short": 0,
+  "requested_lower_short": 9,
+  "gps_default_offset_minutes": 0,
+  "changed_app_slots": [
+    0
+  ],
+  "app_plan_sha256": "6c2bbd9307a9123aaea12f6ee437af2494b474218c601c6ef4baedb0edf32892",
+  "no_hardware_writes_this_turn": true,
+  "validation_pending": [
+    "Normal startup and battery/clock header appearance",
+    "GPS shortcut, offset editing and persistence on hardware",
+    "Unplugged voice/roger/tail listening check on receiving UV-5RM PLUS",
+    "Absolute voltage accuracy (PLUS calculation reused by request)"
+  ]
+}

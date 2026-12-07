@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "20261206T041644_599571Z",
+  "hardware": {
+    "jedec_id": "ffc460",
+    "flash_responding": true,
+    "flash_capacity": null,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 17206,
+    "gps_errors": 4,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": false,
+    "tx_inhibited": true,
+    "nor_read_only": true,
+    "adc_unvalidated": true,
+    "jedec_valid": false
+  },
+  "screen_user_confirmed": "Upright and steady",
+  "nor_prefix_exact": false,
+  "prefix_equal_bytes": 360,
+  "no_nor_writes": true
+}

@@ -1,0 +1,9 @@
+{
+  "compatible": true,
+  "already_installed": true,
+  "arena_origin": "0x200006e0",
+  "abi_hash": "0x7588dc5a",
+  "all_nine_packages_byte_identical": true,
+  "app_reinstallation_required": false,
+  "storage_reinitialization_required": false
+}

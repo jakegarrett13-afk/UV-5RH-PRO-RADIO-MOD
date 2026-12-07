@@ -1,0 +1,36 @@
+{
+  "version": "0.11",
+  "installed": false,
+  "package": "UV-5RH_PRO_0.11_REAPER.dat",
+  "sha256": "a054eabf9356e07d05b3721ac2ef4923296ccf4184abbce14d2b8726072705c6",
+  "assets_plan_sha256": "efe329d73b3400e656ec7203a39e19c41e62530252948aa4a943512b5c3fb29e",
+  "artwork_sha256": "48a6ac230196738f6eaeb82536720207856ad27c10259a4b89c8775bc734ef10",
+  "software_validation": {
+    "rust_tests_passed": 81,
+    "python_tests_passed": 60,
+    "simulator_checks_passed": 253,
+    "actual_arm_system_draws_checked": 11,
+    "hardware_core_clippy": "passed",
+    "source_package_hashes": "verified",
+    "main_fixed_stack_bytes": 2000,
+    "app_changes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "unchanged_apps": [
+      0,
+      1,
+      2
+    ],
+    "preview": "screens/menu_3_apps.png"
+  },
+  "boot_settings_change": {
+    "byte": 30,
+    "value": 2
+  },
+  "no_hardware_writes_this_turn": true
+}

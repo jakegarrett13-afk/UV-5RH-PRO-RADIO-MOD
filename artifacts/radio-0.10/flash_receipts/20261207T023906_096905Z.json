@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-07T02:39:06.097184+00:00",
+  "port": "COM5",
+  "package": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.10\\UV-5RH_PRO_0.10_GPS_TX_AUDIO.dat",
+  "sha256": "5db4f77bf568ae5947425718adaeeff3f7064999e79d4e8f97ce66ca99bf63a5",
+  "updater_reported_success": true,
+  "verification": "Loader block acknowledgments and final checksum; not an independent executable readback"
+}

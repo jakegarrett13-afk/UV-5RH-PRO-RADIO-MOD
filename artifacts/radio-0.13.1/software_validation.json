@@ -1,0 +1,25 @@
+{
+  "software_passed": true,
+  "rust_tests": 102,
+  "python_tests": 64,
+  "clippy_warnings_denied": true,
+  "source_and_package_verified": true,
+  "installed": true,
+  "hardware_aprs_tx_tested": false,
+  "all_nine_apps_identical_to_0_13": [
+    "settings.app",
+    "chanmgr.app",
+    "searchqt.app",
+    "spectrum.app",
+    "bandsweep.app",
+    "foxhunt.app",
+    "rptfinder.app",
+    "text.app",
+    "fm.app"
+  ],
+  "package_sha256": "205fbb5d39817e2144676da20dab959b4aa6c61b9d39769a3d8b27954072fb20",
+  "basis": "Current reserved sector read back as 4096 zero bytes, exactly matching original full NOR backup. Only uniform 00 or FF filler or valid existing APR1 is accepted. Unknown/mixed/corrupt data remains refused.",
+  "flash_receipt": "artifacts\\radio-0.13.1\\flash_receipts\\20261207T163627_871087Z.json",
+  "normal_startup_validated": true,
+  "first_aprs_save_verified": false
+}

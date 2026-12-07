@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "actual_kernel_pre_init": "0x801115c",
+  "lcd_zero_and_keypad_off_before_stack_paint": true,
+  "peripheral_writes": [
+    {
+      "address": "0x40021018",
+      "value": 36
+    },
+    {
+      "address": "0x40011410",
+      "value": 4
+    },
+    {
+      "address": "0x40011400",
+      "value": 1145324100
+    },
+    {
+      "address": "0x4002101c",
+      "value": 536870912
+    },
+    {
+      "address": "0x40007414",
+      "value": 0
+    },
+    {
+      "address": "0x40007400",
+      "value": 65536
+    },
+    {
+      "address": "0x40010800",
+      "value": 1141130308
+    }
+  ],
+  "scope": "Actual compiled kernel ARM emulation; visual behavior still pending"
+}

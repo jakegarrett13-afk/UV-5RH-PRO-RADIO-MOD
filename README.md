@@ -72,9 +72,15 @@ More detail is in [`research/HARDWARE_RESEARCH.md`](research/HARDWARE_RESEARCH.m
 | `firmware-pro/programming-core/` | PC programming protocol |
 | `firmware-pro/text-simulator/` | Host simulator for the TEXT protocol |
 | `tools/` | Python build, flash, commissioning and diagnostic scripts, with their tests |
-| `artifacts/` | The current release kernel and app packages |
+| `tools/vendor/fw_updater.py` | The V2 bootloader flasher (public domain, from kholdfuzion/Baofeng-5RHPRO-RE) |
+| `artifacts/radio-0.14.5/` | The current release |
+| `artifacts/radio-0.14.2/`, `radio-0.14.2-apps/`, `radio-0.14.1/`, `radio-0.11/` | Kernel, apps, settings template and Reaper logo used to commission a stock radio |
+| `artifacts/` (other) | Every earlier build from 0.2 on, with manifests, reports and flash receipts |
 | `UV-5RM-PLUS/` | The complete UV-5RM PLUS Radio Mod: source, ready-to-flash firmware, apps and flashing guide (see below) |
 | `UV Channels.html` | Browser-based channel programming app |
+| `research/` | Hardware notes, evidence files and offline analysis of the stock firmware |
+| `backups/`, `radios/` | NOR backups and commissioning records from the two development radios (reference only; never write them to another radio) |
+| `Reaper.png` | Source image for the boot logo |
 | `PORT_STATUS.md` | Full development log, one section per version |
 
 ## Building
@@ -82,14 +88,12 @@ More detail is in [`research/HARDWARE_RESEARCH.md`](research/HARDWARE_RESEARCH.m
 You need:
 
 - Rust with the `thumbv7m-none-eabi` target.
-- Python 3 with `pyserial`.
-- A local clone of [kholdfuzion/Baofeng-5RHPRO-RE](https://github.com/kholdfuzion/Baofeng-5RHPRO-RE) at `research/Baofeng-5RHPRO-RE/`.
-  - It supplies the stock V2 container header the build copies, and the firmware updater.
-  - It is not redistributed here.
+- Python 3 with `pyserial` (`py -m pip install pyserial`).
+
+Everything else is in this repo.
 
 ```powershell
 rustup target add thumbv7m-none-eabi
-git clone https://github.com/kholdfuzion/Baofeng-5RHPRO-RE research/Baofeng-5RHPRO-RE
 
 py tools/build_radio.py                     # writes artifacts/radio-0.14.5/
 cargo test --manifest-path firmware-pro/Cargo.toml --workspace
@@ -97,7 +101,18 @@ cargo clippy --manifest-path firmware-pro/Cargo.toml -p pro-hardware-core --all-
 py -m unittest discover -s tools -p "test_*.py"
 ```
 
-`artifacts/radio-0.14.5/manifest.json` records the SHA-256 of every source file the release was built from, plus the binary and package hashes.
+`artifacts/radio-0.14.5/manifest.json` records the SHA-256 of every source file the release was built from, plus the binary and package hashes. A test (`tools/test_pro_container.py`) checks that repackaging the release binary reproduces the published `.dat` exactly.
+
+To rebuild the overlay apps: `py tools/build_pro_apps.py --kernel radio-0.14.2`.
+
+### Optional tools
+
+`py tools/setup_tools.py` downloads two GPL-2.0 tools into `.tools/` from their official sources:
+
+- **Dire Wolf 1.8.1:** for `tools/check_aprs_vectors.py`, which decodes the APRS test audio.
+- **Unicorn 2.1.4:** for the `tools/emulate_*.py` research scripts.
+
+Neither is needed to build or flash. The `emulate_pro_calibration.py` script also needs the stock Baofeng firmware from [kholdfuzion/Baofeng-5RHPRO-RE](https://github.com/kholdfuzion/Baofeng-5RHPRO-RE), cloned into `research/Baofeng-5RHPRO-RE/`.
 
 ## Flashing
 
@@ -115,12 +130,39 @@ To check a radio afterwards without transmitting:
 py tools/general_tx_check.py --kernel radio-0.14.5 --timing --boot --screen --aprs --port COM5
 ```
 
-**A stock radio** must be commissioned first with `tools/commission_new_radio.py`, in three steps: `backup`, then `prepare`, then `apply`.
+### Converting a stock radio
 
-- `backup` saves a full copy of that radio's NOR flash, including its factory calibration, under `radios/<unit>/`.
-- `prepare` and `apply` then install the kernel, the apps, the boot artwork and default settings.
+A stock radio is converted in seven steps. Pick a unit name for it, such as `radio-03`. Each step checks the one before, and nothing is written to the factory data or calibration. Between steps, wait about 5 s after the radio restarts.
 
-Commissioning also needs local assets that this repo doesn't include: the boot logo image, a settings template and the 0.14.2 build. Keep each radio's backup safe, because it can't be recreated.
+1. **Back up the stock configuration** with the radio on and running stock firmware:
+   ```powershell
+   py tools/stock_backup.py COM5 --output backups/radio-03-stock
+   ```
+2. **Flash the 0.14.2 commissioning kernel.** Put the radio in update mode, then run:
+   ```powershell
+   py tools/install_test_build.py 0.14.2 --prebuilt --expected-sha256 a3fe0c66ff2baab3d3371a58ec55d2dfebc5bd7f7852c758c195d3a9fd985fec --port COM5
+   ```
+   `--prebuilt` flashes the published package as-is. Its SHA-256 is still checked, but the source in this repo has moved on since 0.14.2.
+   Then power on normally. Transmit stays inhibited until commissioning finishes.
+3. **Back up the whole 2 MiB NOR flash** to `radios/radio-03/`. This takes a few minutes and writes nothing to the radio:
+   ```powershell
+   py tools/commission_new_radio.py backup --unit radio-03 --stock backups/radio-03-stock/<timestamp>/stock_configuration.bin --port COM5
+   ```
+4. **Prepare the plan** offline. This converts the radio's own channels and prints a `plan_sha256`:
+   ```powershell
+   py tools/commission_new_radio.py prepare --unit radio-03
+   ```
+5. **Apply the plan.** This installs the channels, the nine apps, the Reaper logo and the settings, verifies the factory data is unchanged, and then enables transmit:
+   ```powershell
+   py tools/commission_new_radio.py apply --unit radio-03 --expected-plan-sha256 <plan_sha256> --port COM5
+   ```
+6. **Update to 0.14.5** with the `install_test_build.py` command above.
+7. **Set your own TEXT/APRS device ID.** The default settings use the developer's ("Jake"):
+   ```powershell
+   py tools/configure_device_id.py --name YOURNAME --port COM5
+   ```
+
+Keep `radios/<unit>/` safe. It is that radio's only full backup and can't be recreated. The `backups/` and `radios/` folders in this repo belong to the two development radios: they are reference copies, never to be written to your radio.
 
 ## UV-5RM PLUS firmware (included)
 
@@ -152,7 +194,9 @@ git subtree pull --prefix=UV-5RM-PLUS https://github.com/jakegarrett13-afk/UV-5R
 - [bf-5rh-firmware-open](https://github.com/sophiel-meow/bf-5rh-firmware-open): the open firmware this work is based on.
 - [UV-5RM PLUS Radio Mod](https://github.com/jakegarrett13-afk/UV-5RM-PLUS-Radio-Mod) (`UV-5RM-PLUS/`): the PLUS firmware this is ported from.
 - [kamilsss655/uv-k5-firmware-custom](https://github.com/kamilsss655/uv-k5-firmware-custom): modem settings for the TEXT protocol.
-- [kholdfuzion/Baofeng-5RHPRO-RE](https://github.com/kholdfuzion/Baofeng-5RHPRO-RE), [MrJeems/Baofeng_UV-5RM-Pro-GPS](https://github.com/MrJeems/Baofeng_UV-5RM-Pro-GPS) and [stefendy-dotcom/NUSA-UV5RH-PRO-V2-APRS](https://github.com/stefendy-dotcom/NUSA-UV5RH-PRO-V2-APRS): PRO reverse-engineering references.
+- `research/baofeng_5rh_pro.py`: GPL-3.0 CHIRP driver by Dan, used as the stock programming-protocol reference.
+- `research/air32-sdk-reference/`: excerpts from the AIR32 SDK (MIT, license included).
+- [kholdfuzion/Baofeng-5RHPRO-RE](https://github.com/kholdfuzion/Baofeng-5RHPRO-RE) (source of the vendored public-domain `fw_updater.py`), [MrJeems/Baofeng_UV-5RM-Pro-GPS](https://github.com/MrJeems/Baofeng_UV-5RM-Pro-GPS) and [stefendy-dotcom/NUSA-UV5RH-PRO-V2-APRS](https://github.com/stefendy-dotcom/NUSA-UV5RH-PRO-V2-APRS): PRO reverse-engineering references.
 - [APRS Protocol Reference 1.0.1](https://www.aprs.org/doc/APRS101.PDF) and [Dire Wolf](https://github.com/wb2osz/direwolf): protocol reference and independent decoder.
 
 This project is licensed under the GNU General Public License v3.0; see [LICENSE](LICENSE).

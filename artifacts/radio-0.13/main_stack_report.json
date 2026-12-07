@@ -1,0 +1,111 @@
+{
+  "success": true,
+  "scope": "Actual ARM main prologues only; physical maximum stack depth still requires runtime diagnostics",
+  "versions": [
+    {
+      "version": "0.12.2",
+      "symbol": "_RNvCsiEEgfbKPTAm_9pro_radio18___cortex_m_rt_main",
+      "main_frame_bytes": 2008,
+      "first_instructions": [
+        [
+          "0x80036f0",
+          "0x20004000",
+          "80b5"
+        ],
+        [
+          "0x80036f2",
+          "0x20003ff8",
+          "6f46"
+        ],
+        [
+          "0x80036f4",
+          "0x20003ff8",
+          "adf5fa6d"
+        ],
+        [
+          "0x80036f8",
+          "0x20003828",
+          "dff8942e"
+        ],
+        [
+          "0x80036fc",
+          "0x20003828",
+          "eff31080"
+        ],
+        [
+          "0x8003700",
+          "0x20003828",
+          "72b6"
+        ],
+        [
+          "0x8003702",
+          "0x20003828",
+          "517a"
+        ],
+        [
+          "0x8003704",
+          "0x20003828",
+          "19b1"
+        ],
+        [
+          "0x800370e",
+          "0x20003828",
+          "ba4e"
+        ]
+      ]
+    },
+    {
+      "version": "0.13",
+      "symbol": "_RNvCsiEEgfbKPTAm_9pro_radio18___cortex_m_rt_main",
+      "main_frame_bytes": 2112,
+      "first_instructions": [
+        [
+          "0x80036f0",
+          "0x20004000",
+          "80b5"
+        ],
+        [
+          "0x80036f2",
+          "0x20003ff8",
+          "6f46"
+        ],
+        [
+          "0x80036f4",
+          "0x20003ff8",
+          "adf6380d"
+        ],
+        [
+          "0x80036f8",
+          "0x200037c0",
+          "dff8a02e"
+        ],
+        [
+          "0x80036fc",
+          "0x200037c0",
+          "eff31080"
+        ],
+        [
+          "0x8003700",
+          "0x200037c0",
+          "72b6"
+        ],
+        [
+          "0x8003702",
+          "0x200037c0",
+          "517a"
+        ],
+        [
+          "0x8003704",
+          "0x200037c0",
+          "19b1"
+        ],
+        [
+          "0x800370e",
+          "0x200037c0",
+          "b84e"
+        ]
+      ]
+    }
+  ],
+  "binary_sha256": "c02296b88c5409850527def6e73bd2bcf63f7376aa27faa287f01b03b5ffb3dd"
+}

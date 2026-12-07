@@ -1,0 +1,54 @@
+{
+  "preview_only": true,
+  "radio_modified": false,
+  "firmware_modified": false,
+  "bpm": 120,
+  "subdivision": "eighth notes",
+  "note_ms": 250,
+  "duration_seconds": 2.5,
+  "repeat_count": 1,
+  "notes": [
+    [
+      "C#6",
+      1100
+    ],
+    [
+      "F#5",
+      740
+    ],
+    [
+      "F#5",
+      740
+    ],
+    [
+      "C#6",
+      1100
+    ],
+    [
+      "F#5",
+      740
+    ],
+    [
+      "F#5",
+      740
+    ],
+    [
+      "C#6",
+      1100
+    ],
+    [
+      "F#5",
+      740
+    ],
+    [
+      "D6",
+      1180
+    ],
+    [
+      "F#5",
+      740
+    ]
+  ],
+  "frequency_basis": "Same radio tone-table approximations as previous preview; only F# notes lowered to octave 5.",
+  "sha256": "497a209ba99e16923e0f9bb7f8310f7d07d9beeb30a5a7928e4b8ee1518f5baa"
+}

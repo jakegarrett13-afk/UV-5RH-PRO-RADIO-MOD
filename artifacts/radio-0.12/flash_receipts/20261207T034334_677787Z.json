@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-07T03:43:34.678144+00:00",
+  "port": "COM5",
+  "package": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.12\\UV-5RH_PRO_0.12_MENU_RX_PTT_SLEEP.dat",
+  "sha256": "638412260d0b004d36c90631a0acdb503f2c1f9ed7670e711309823a6eba556f",
+  "updater_reported_success": true,
+  "verification": "Loader block acknowledgments and final checksum; not an independent executable readback"
+}

@@ -1,0 +1,7 @@
+{
+  "success": false,
+  "phase": "after-press",
+  "port": "COM5",
+  "read_only": true,
+  "pa_reference_package_sha256": "07ed427a05939132f6e0aa34a51301ad2627e19dd64ee2ead6b684e3315051df"
+}

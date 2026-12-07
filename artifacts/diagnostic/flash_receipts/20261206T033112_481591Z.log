@@ -1,0 +1,14 @@
+2026-12-05 19:31:08,778 - INFO - Starting firmware update from C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\diagnostic\UV-5RH_PRO_GPS_Diagnostic_0.1.dat on COM5
+2026-12-05 19:31:08,787 - INFO - Header indicates firmware size: 12288 bytes
+2026-12-05 19:31:08,787 - INFO - Firmware header validation passed
+2026-12-05 19:31:08,787 - INFO - Firmware file size validation passed: C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\diagnostic\UV-5RH_PRO_GPS_Diagnostic_0.1.dat (12368 bytes)
+2026-12-05 19:31:08,787 - INFO - Padding firmware data from 12368 to 524288 bytes
+2026-12-05 19:31:08,789 - INFO - Firmware size from header: 12288 bytes
+2026-12-05 19:31:08,790 - INFO - Initiating handshake with radio
+2026-12-05 19:31:08,801 - INFO - Connected to new hardware radio
+2026-12-05 19:31:08,801 - INFO - Sending initial ACK
+2026-12-05 19:31:08,811 - INFO - Erasing flash memory - DO NOT INTERRUPT OR POWER OFF
+2026-12-05 19:31:11,081 - INFO - Sending PROGRAM command
+2026-12-05 19:31:11,093 - INFO - Beginning firmware upload
+2026-12-05 19:31:12,469 - INFO - Sending END command and checksum
+2026-12-05 19:31:12,480 - INFO - Firmware update completed successfully!

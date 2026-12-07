@@ -1,0 +1,169 @@
+{
+  "target": "thumbv7m-none-eabi",
+  "kernel": "radio-0.8",
+  "kernel_sha256": "6199f4d9cc67b579fbbc8d0098d2332bbd460d44618d39aad5ed7a632899790d",
+  "arena_origin": "0x20000800",
+  "abi_hash": "0x62d94a03",
+  "installed": false,
+  "apps": [
+    {
+      "slot": 0,
+      "file": "settings.app",
+      "title": "SETTINGS",
+      "bytes": 21180,
+      "sha256": "e2ad31cf89b3eb96e74a73434549c2cdcfcf2de5225e51b5957997ebbbd89e37",
+      "segments": [
+        {
+          "source": "settings/menu",
+          "image_bytes": 6520,
+          "bss_bytes": 4,
+          "entry_offset": 1705
+        },
+        {
+          "source": "settings/radio",
+          "image_bytes": 7632,
+          "bss_bytes": 4,
+          "entry_offset": 2273
+        },
+        {
+          "source": "settings/system",
+          "image_bytes": 6920,
+          "bss_bytes": 4,
+          "entry_offset": 1589
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "file": "chanmgr.app",
+      "title": "CHAN MGR",
+      "bytes": 7792,
+      "sha256": "efafbfa534f27e457a5c9fadb1cc4961ea25b216bd385d4fda02973dc966a419",
+      "segments": [
+        {
+          "source": "chanmgr",
+          "image_bytes": 7684,
+          "bss_bytes": 136,
+          "entry_offset": 2121
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "file": "searchqt.app",
+      "title": "SEARCH/QT SCAN",
+      "bytes": 3680,
+      "sha256": "baae2df5d45966f31f9193c2dd90ebda8b56946a82620df92373fb2b1ebdf8dc",
+      "segments": [
+        {
+          "source": "qtscan2",
+          "image_bytes": 1184,
+          "bss_bytes": 8,
+          "entry_offset": 241
+        },
+        {
+          "source": "search2",
+          "image_bytes": 2388,
+          "bss_bytes": 24,
+          "entry_offset": 449
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "file": "spectrum.app",
+      "title": "SPECTRUM",
+      "bytes": 6176,
+      "sha256": "129286c39e2382b634b7a39b72ea1a2a330c8e5d3bbeb73e7073f2db64282e12",
+      "segments": [
+        {
+          "source": "spectrum",
+          "image_bytes": 6068,
+          "bss_bytes": 1348,
+          "entry_offset": 1929
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "file": "bandsweep.app",
+      "title": "BAND SWEEP",
+      "bytes": 6756,
+      "sha256": "077203e0c68ff410a6f4ac99625767a493a4aebb3981705f390366e866ca167f",
+      "segments": [
+        {
+          "source": "bandsweep",
+          "image_bytes": 6648,
+          "bss_bytes": 4,
+          "entry_offset": 1401
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "file": "foxhunt.app",
+      "title": "FOX HUNT",
+      "bytes": 5028,
+      "sha256": "7e9aad994562da3edb91751263907b5a78eaca08dd731e36693e84e9ae8f24b2",
+      "segments": [
+        {
+          "source": "foxhunt",
+          "image_bytes": 4920,
+          "bss_bytes": 4,
+          "entry_offset": 965
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "file": "rptfinder.app",
+      "title": "RPT FINDER",
+      "bytes": 5460,
+      "sha256": "536ac97c1626719e0be62e35296ec2bc65adc8fbae0f71fec506b1a3035b7157",
+      "segments": [
+        {
+          "source": "rptfind",
+          "image_bytes": 5352,
+          "bss_bytes": 4,
+          "entry_offset": 773
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "file": "text.app",
+      "title": "TEXT",
+      "bytes": 7918,
+      "sha256": "009c2ede2fde4d3cc862d0ef13b6225c3d9217a8db34e60daa6cbbad61606be0",
+      "segments": [
+        {
+          "source": "textapp",
+          "image_bytes": 7810,
+          "bss_bytes": 290,
+          "entry_offset": 2993
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "file": "fm.app",
+      "title": "FM",
+      "bytes": 3800,
+      "sha256": "e24ffee86a433dbd5d65f204ea1444652715570a9d3d86c5cea9016c09613c90",
+      "segments": [
+        {
+          "source": "fm",
+          "image_bytes": 3692,
+          "bss_bytes": 4,
+          "entry_offset": 1225
+        }
+      ]
+    }
+  ],
+  "compatibility": {
+    "compared_with": "radio-0.7-apps/manifest.json",
+    "all_nine_packages_identical": true,
+    "existing_apps_can_be_retained": true,
+    "verification": "Offline package and ABI comparison only; no fresh app read or write"
+  }
+}

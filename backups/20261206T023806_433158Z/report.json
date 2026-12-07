@@ -1,0 +1,65 @@
+{
+  "port": "COM5",
+  "timestamp_utc": "20261206T023806_433158Z",
+  "success": false,
+  "model": "BF-5RH",
+  "model_hex": "42462d355248ffff00ffffffffffffff",
+  "baud": 115200,
+  "error": "Unexpected block header at 0x0000: 57000000",
+  "trace": [
+    {
+      "tx": "000000000000000000000000ffffffff",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "41"
+    },
+    {
+      "tx": "50524f4752414d00",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "41"
+    },
+    {
+      "tx": "ffffffffffffffff",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "41"
+    },
+    {
+      "tx": "494e464f524d4154494f4e",
+      "baud": 115200
+    },
+    {
+      "rx_length": 16,
+      "expected_length": 16,
+      "rx_prefix": "42462d355248ffff00ffffffffffffff"
+    },
+    {
+      "tx": "52",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "41"
+    },
+    {
+      "tx": "52000000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "570000003f000000000000000000000000000000000060130000401700000022"
+    }
+  ]
+}

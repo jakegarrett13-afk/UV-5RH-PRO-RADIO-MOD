@@ -1,0 +1,23 @@
+{
+  "version": "0.10.1",
+  "installed": false,
+  "package_sha256": "da1f4a6d5974cb9bfcbb0ef675d53a0c16b3ed5f15b93029d42c0564d02a81e5",
+  "tx_root_cause": "0.10 internal write policy rejected generator-cleanup zero writes before PA setup",
+  "button_root_cause": "lower direct PC7 column1 confused with matrix row0 digit9; PA9 was wrong candidate",
+  "voltage_root_cause": "PLUS ADC reference2537 differs from PRO hardware; published stock conversion recovered",
+  "software_validation": {
+    "rust_tests_passed": 80,
+    "python_tests_passed": 57,
+    "hardware_core_clippy": "passed",
+    "stock_voltage_all_4096_inputs": "matched stock ARM routine",
+    "all9_apps": "byte-identical to installed0.10; retain without rewriting",
+    "source_and_package_hashes": "verified"
+  },
+  "hardware_checks_pending": [
+    "TX voice and TEXT start",
+    "Lower GPS button and front9 independence",
+    "Stock-derived battery display"
+  ],
+  "apps_require_writes": false,
+  "settings_require_writes": false
+}

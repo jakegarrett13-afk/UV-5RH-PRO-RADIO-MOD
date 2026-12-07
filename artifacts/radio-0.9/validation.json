@@ -1,0 +1,21 @@
+{
+  "rust_tests_passed": 72,
+  "python_tests_passed": 56,
+  "text_system_simulator_checks_passed": 235,
+  "hardware_core_clippy": "passed with -D warnings",
+  "working_source_hashes_match": true,
+  "package_sha256": "e7f345a02fac175dee3add5414db10bed81bc85a18671bcb83c77f9f5a8ced6d",
+  "binary_bytes": 82084,
+  "package_bytes": 86096,
+  "loader_blocks": 84,
+  "abi_hash": "0xa9b26cca",
+  "all_nine_apps_built_for_matching_abi": true,
+  "app_update_plan_sha256": "5c890424153b9b35464fffda08b5dc792946d114176531500023694f26685fbd",
+  "installed": true,
+  "hardware_validation_pending": true,
+  "initial_device_id_requested": "Jake",
+  "matching_apps_installed_and_verified": true,
+  "initial_device_id_saved": "Jake",
+  "startup_status_verified": true,
+  "gps_fix_verified": true
+}

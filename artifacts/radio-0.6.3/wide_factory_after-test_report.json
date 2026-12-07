@@ -1,0 +1,96 @@
+{
+  "success": true,
+  "port": "COM5",
+  "mode": "after-test",
+  "pc_keys_transmitter": false,
+  "expected_low_pa_word": 30624,
+  "kernel_package_sha256": "39e8806895b192089215c9af5897a96cb78e69cf26a234838964d42b7ff31261",
+  "expected_mic_word": 59747,
+  "requested_mic_step": null,
+  "hardware": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 105931,
+    "gps_errors": 3,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": true,
+    "tx_inhibited": true,
+    "nor_read_only": false,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "storage_protocol": 3,
+    "battery_raw": 1891,
+    "battery_bars": 2,
+    "jedec_valid": true
+  },
+  "clock": {
+    "status": 0,
+    "core_hz": 64000000,
+    "pclk1_hz": 32000000,
+    "pclk2_hz": 64000000,
+    "chip_id": 447372760,
+    "rom_entry": 536865149,
+    "rcc_cr": 50541699,
+    "rcc_cfgr": 1688586,
+    "cps_uart_brr": 556,
+    "gps_uart_brr": 3333,
+    "systick_reload": 63999
+  },
+  "ptt": {
+    "raw_pressed": false,
+    "qualified_pressed": false,
+    "release_seen": true,
+    "press_count": 1,
+    "last_duration_ms": 2207
+  },
+  "gps_uart_errors": 3,
+  "gps_queue_overflows": 0,
+  "gps_error_types": {
+    "overrun": 0,
+    "framing": 3,
+    "noise": 0,
+    "parity": 0
+  },
+  "info": {
+    "frequency_hz": 462650000,
+    "limit_ms": 3000,
+    "arm_window_ms": 60000,
+    "armed": false,
+    "active": false,
+    "general_tx_blocked": true,
+    "stop_reason": 1,
+    "transmissions": 1,
+    "last_pa_word": 30624,
+    "last_duration_ms": 2163,
+    "selected_tx_frequency_hz": 462650000,
+    "raw_ptt": false,
+    "qualified_ptt": false,
+    "stop_write_errors": 0
+  },
+  "gain_info": {
+    "mic_step": null,
+    "wide_fm": true
+  },
+  "rf_debug": {
+    "fault_stage": 0,
+    "last_register": 48,
+    "mic": 59747,
+    "deviation": 13520,
+    "gpio": 32832,
+    "pa": 30624,
+    "state": 49662,
+    "actual_frequency_word": 46265000,
+    "expected_frequency_word": 46265000
+  },
+  "rf_audio_registers": {
+    "mic_agc_19": 4161,
+    "bandwidth_43": 12328,
+    "af_path_47": 24640,
+    "tx_mute_50": 0,
+    "dc_filter_7e": 12350,
+    "compression_29": 43520
+  }
+}

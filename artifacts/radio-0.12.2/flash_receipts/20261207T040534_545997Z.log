@@ -1,0 +1,14 @@
+2026-12-06 20:05:34,546 - INFO - Starting firmware update from C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\radio-0.12.2\UV-5RH_PRO_0.12.2_LCD_POLARITY.dat on COM5
+2026-12-06 20:05:34,555 - INFO - Header indicates firmware size: 86016 bytes
+2026-12-06 20:05:34,555 - INFO - Firmware header validation passed
+2026-12-06 20:05:34,555 - INFO - Firmware file size validation passed: C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\radio-0.12.2\UV-5RH_PRO_0.12.2_LCD_POLARITY.dat (86096 bytes)
+2026-12-06 20:05:34,555 - INFO - Padding firmware data from 86096 to 524288 bytes
+2026-12-06 20:05:34,557 - INFO - Firmware size from header: 86016 bytes
+2026-12-06 20:05:34,557 - INFO - Initiating handshake with radio
+2026-12-06 20:05:34,568 - INFO - Connected to new hardware radio
+2026-12-06 20:05:34,568 - INFO - Sending initial ACK
+2026-12-06 20:05:34,578 - INFO - Erasing flash memory - DO NOT INTERRUPT OR POWER OFF
+2026-12-06 20:05:35,946 - INFO - Sending PROGRAM command
+2026-12-06 20:05:35,957 - INFO - Beginning firmware upload
+2026-12-06 20:05:45,591 - INFO - Sending END command and checksum
+2026-12-06 20:05:45,602 - INFO - Firmware update completed successfully!

@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "read_only": true,
+  "status": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 3837,
+    "gps_errors": 0,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": false,
+    "tx_inhibited": true,
+    "nor_read_only": true,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "storage_protocol": 3,
+    "battery_raw": 2190,
+    "battery_bars": 4,
+    "jedec_valid": true
+  },
+  "stock_file": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\backups\\radio-02-stock\\20261207T192739_886888Z\\stock_configuration.bin",
+  "stock_sha256": "ff5c74547059d463326a984d398d6dec5d9ca804dc9969638b06d0dc51cd409d",
+  "nor_sha256": "816a0794281dcde19bdc7b102e77d30b959c5d773e074cc8899b1320829d8551",
+  "first64k_crc32": "0x8331f5c6",
+  "contains_executable_firmware": false
+}

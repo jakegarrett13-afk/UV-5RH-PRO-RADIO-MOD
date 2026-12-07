@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-07T20:38:07.304335+00:00",
+  "port": "COM5",
+  "package": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14.5\\UV-5RH_PRO_0.14.5_CHANNEL_MEMORY.dat",
+  "sha256": "61f08c51db5dd89e8991e2825876c7635fb50d9aab0f61923ba5f3b5edc746a8",
+  "updater_reported_success": true,
+  "verification": "Loader block acknowledgments and final checksum; not an independent executable readback"
+}

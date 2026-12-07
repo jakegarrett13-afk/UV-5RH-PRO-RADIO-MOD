@@ -1,0 +1,7 @@
+{
+  "rust_tests_passed": 53,
+  "python_tests_passed": 43,
+  "hardware_core_clippy_warnings_denied": true,
+  "hardware_validation_pending": true,
+  "package_sha256": "39e8806895b192089215c9af5897a96cb78e69cf26a234838964d42b7ff31261"
+}

@@ -1,0 +1,14 @@
+2026-12-06 15:55:50,888 - INFO - Starting firmware update from C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\radio-0.7.1\UV-5RH_PRO_0.7.1_TAIL_TEST.dat on COM5
+2026-12-06 15:55:50,902 - INFO - Header indicates firmware size: 81920 bytes
+2026-12-06 15:55:50,902 - INFO - Firmware header validation passed
+2026-12-06 15:55:50,902 - INFO - Firmware file size validation passed: C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\radio-0.7.1\UV-5RH_PRO_0.7.1_TAIL_TEST.dat (82000 bytes)
+2026-12-06 15:55:50,903 - INFO - Padding firmware data from 82000 to 524288 bytes
+2026-12-06 15:55:50,904 - INFO - Firmware size from header: 81920 bytes
+2026-12-06 15:55:50,905 - INFO - Initiating handshake with radio
+2026-12-06 15:55:50,916 - INFO - Connected to new hardware radio
+2026-12-06 15:55:50,916 - INFO - Sending initial ACK
+2026-12-06 15:55:50,927 - INFO - Erasing flash memory - DO NOT INTERRUPT OR POWER OFF
+2026-12-06 15:55:52,283 - INFO - Sending PROGRAM command
+2026-12-06 15:55:52,294 - INFO - Beginning firmware upload
+2026-12-06 15:56:01,485 - INFO - Sending END command and checksum
+2026-12-06 15:56:01,495 - INFO - Firmware update completed successfully!

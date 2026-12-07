@@ -1,0 +1,18 @@
+{
+  "software_passed": true,
+  "rust_tests": 107,
+  "python_tests": 68,
+  "clippy_warnings_denied": true,
+  "all_nine_apps_unchanged": true,
+  "absolute_note_slots_ms": 250,
+  "notes": 10,
+  "gap_ms": 8,
+  "startup_tune_applied": true,
+  "installed": true,
+  "approval": "Owner approved mixed-octave 2.5-second preview and explicitly requested flash",
+  "flash_receipt": "artifacts\\radio-0.14.1\\flash_receipts\\20261207T191311_725866Z.json",
+  "normal_startup_validated": true,
+  "startup_tune_readback_verified": true,
+  "boot_with_tune_ms": 3693,
+  "audible_preview_match_owner_confirmed": false
+}

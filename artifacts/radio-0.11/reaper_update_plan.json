@@ -1,0 +1,22 @@
+{
+  "kernel_package_sha256": "a054eabf9356e07d05b3721ac2ef4923296ccf4184abbce14d2b8726072705c6",
+  "app_plan_sha256": "ba2d73410016d6af9ffcd8b84cd252ef7573bccf076feb65eff6720a3c39208d",
+  "artwork": {
+    "source": "Reaper.png",
+    "source_sha256": "2deafb3e86436c105026a0a85bf0fe52be031084d82be921c34d1526b122e08d",
+    "raw_file": "reaper.rgb565",
+    "raw_sha256": "48a6ac230196738f6eaeb82536720207856ad27c10259a4b89c8775bc734ef10",
+    "bytes": 40960,
+    "size": [
+      160,
+      128
+    ],
+    "fit": "contain on black, complete artwork",
+    "accent_rgb565": "0xfc00",
+    "accent_rgb": "#ff8000",
+    "logical_start": "0xc0000",
+    "physical_start": "0x1e8000",
+    "physical_end": "0x1f2000"
+  },
+  "writes": "Reviewed app slots and40KiB custom logo; enable logo boot mode2, preserve all other settings; temporarily inhibit TX"
+}

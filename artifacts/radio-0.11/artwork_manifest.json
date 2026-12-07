@@ -1,0 +1,17 @@
+{
+  "source": "Reaper.png",
+  "source_sha256": "2deafb3e86436c105026a0a85bf0fe52be031084d82be921c34d1526b122e08d",
+  "raw_file": "reaper.rgb565",
+  "raw_sha256": "48a6ac230196738f6eaeb82536720207856ad27c10259a4b89c8775bc734ef10",
+  "bytes": 40960,
+  "size": [
+    160,
+    128
+  ],
+  "fit": "contain on black, complete artwork",
+  "accent_rgb565": "0xfc00",
+  "accent_rgb": "#ff8000",
+  "logical_start": "0xc0000",
+  "physical_start": "0x1e8000",
+  "physical_end": "0x1f2000"
+}

@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-06T03:45:29.830864+00:00",
+  "installed_package_sha256": "a4d47373b531ba8daaeae912a1617d28d9755d1f1eb10fd02dbef6e38f189c1d",
+  "flash_result": "All 12 blocks and final checksum accepted by V2 loader",
+  "runtime_confirmed": true,
+  "status_lines": 124,
+  "gps_fix_lines": 10,
+  "max_uart_error_count": 0,
+  "gps_received_bytes_latest": 66562,
+  "utc_seen": true,
+  "position_fix_confirmed": true,
+  "reports": [
+    "artifacts\\diagnostic\\telemetry\\20261206T033238_693459Z.txt",
+    "artifacts\\diagnostic\\telemetry\\20261206T033346_813527Z.txt",
+    "artifacts\\diagnostic\\telemetry\\20261206T033444_704179Z.txt",
+    "artifacts\\diagnostic\\telemetry\\20261206T034448_484494Z.txt"
+  ],
+  "normal_radio_functions_available": false,
+  "cpu_id_captured": false,
+  "capture_report": "artifacts\\diagnostic\\telemetry\\20261206T034448_484494Z.json",
+  "consecutive_fix_lines": 10,
+  "satellites_used_min": 11,
+  "satellites_used_max": 11,
+  "uart_errors_max": 0,
+  "position_time_date_altitude_reported": true
+}

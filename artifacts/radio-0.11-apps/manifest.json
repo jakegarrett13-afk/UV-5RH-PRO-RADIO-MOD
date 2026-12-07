@@ -1,0 +1,164 @@
+{
+  "target": "thumbv7m-none-eabi",
+  "kernel": "radio-0.11",
+  "kernel_sha256": "adab85224a826b22fa40557c7781170ea309fbe62c5aa0154f4830514bdc5df7",
+  "arena_origin": "0x20000800",
+  "abi_hash": "0xa9b26cca",
+  "installed": true,
+  "apps": [
+    {
+      "slot": 0,
+      "file": "settings.app",
+      "title": "SETTINGS",
+      "bytes": 22504,
+      "sha256": "9c6465189cd2e89cbf6a7ed107b216168c091a07afb29cae1ec08e1dfbc9601b",
+      "segments": [
+        {
+          "source": "settings/menu",
+          "image_bytes": 6552,
+          "bss_bytes": 4,
+          "entry_offset": 3977
+        },
+        {
+          "source": "settings/radio",
+          "image_bytes": 7752,
+          "bss_bytes": 4,
+          "entry_offset": 5297
+        },
+        {
+          "source": "settings/system",
+          "image_bytes": 8092,
+          "bss_bytes": 4,
+          "entry_offset": 5581
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "file": "chanmgr.app",
+      "title": "CHAN MGR",
+      "bytes": 7792,
+      "sha256": "0b32a8f2373e9dd84e0269e89d137b9dff0db07625da8797b3f447191f5dbb92",
+      "segments": [
+        {
+          "source": "chanmgr",
+          "image_bytes": 7684,
+          "bss_bytes": 136,
+          "entry_offset": 2121
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "file": "searchqt.app",
+      "title": "SEARCH/QT SCAN",
+      "bytes": 3680,
+      "sha256": "7d08053981057f86aab1a57438c30c5e64e4f5bbbacb6949475fcdd9ef6b004b",
+      "segments": [
+        {
+          "source": "qtscan2",
+          "image_bytes": 1184,
+          "bss_bytes": 8,
+          "entry_offset": 241
+        },
+        {
+          "source": "search2",
+          "image_bytes": 2388,
+          "bss_bytes": 24,
+          "entry_offset": 449
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "file": "spectrum.app",
+      "title": "SPECTRUM",
+      "bytes": 6176,
+      "sha256": "0dc7fe5cea04132e6e3eece2d9285c82998439f9a3a5ac5956f0e0ab06a72f4d",
+      "segments": [
+        {
+          "source": "spectrum",
+          "image_bytes": 6068,
+          "bss_bytes": 1348,
+          "entry_offset": 1929
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "file": "bandsweep.app",
+      "title": "BAND SWEEP",
+      "bytes": 6744,
+      "sha256": "40a689e33810b23dd1069e39f64270bb6b2145718388bea670e384fbbf9297a6",
+      "segments": [
+        {
+          "source": "bandsweep",
+          "image_bytes": 6636,
+          "bss_bytes": 4,
+          "entry_offset": 1401
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "file": "foxhunt.app",
+      "title": "FOX HUNT",
+      "bytes": 4964,
+      "sha256": "d3e5edc1de1a9a76e9a8a5ee13e42e8f0971148435667e17d31090dd143e8bcc",
+      "segments": [
+        {
+          "source": "foxhunt",
+          "image_bytes": 4856,
+          "bss_bytes": 4,
+          "entry_offset": 965
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "file": "rptfinder.app",
+      "title": "RPT FINDER",
+      "bytes": 5460,
+      "sha256": "2d3d59357179ae07e1cc722f4fe0878415741c26fbe67501f8e3cf5296163d07",
+      "segments": [
+        {
+          "source": "rptfind",
+          "image_bytes": 5352,
+          "bss_bytes": 4,
+          "entry_offset": 773
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "file": "text.app",
+      "title": "TEXT",
+      "bytes": 7777,
+      "sha256": "5864ae7cf0ca28824924d1920f08effd121147635bd36e7d6ff486e78528b19d",
+      "segments": [
+        {
+          "source": "textapp",
+          "image_bytes": 7669,
+          "bss_bytes": 291,
+          "entry_offset": 2985
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "file": "fm.app",
+      "title": "FM",
+      "bytes": 3800,
+      "sha256": "cd9eafc05c18ef96022e0922d0d8c4a3f39079c7df6e621e7b4fedd46c94f7de",
+      "segments": [
+        {
+          "source": "fm",
+          "image_bytes": 3692,
+          "bss_bytes": 4,
+          "entry_offset": 1225
+        }
+      ]
+    }
+  ],
+  "installation_verification": "Six orange app packages updated, all9 slots independently read back; Reaper full40KiB readback verified; logo boot enabled and all other settings restored"
+}

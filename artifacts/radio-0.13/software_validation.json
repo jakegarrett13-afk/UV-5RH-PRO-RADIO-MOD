@@ -1,0 +1,16 @@
+{
+  "software_passed": true,
+  "installed": true,
+  "physical_aprs_tested": false,
+  "package_sha256": "2f7a607a14f5c90cb8fe82b5e37cc76a8bf732d2ff135940bdb9dd76cfd16a8a",
+  "rust_tests": 100,
+  "python_tests": 64,
+  "clippy_warnings_denied": true,
+  "direwolf_synthetic_vectors_decoded": 4,
+  "all_nine_app_packages_unchanged": true,
+  "main_stack_frame_bytes": 2112,
+  "source_and_package_verified": true,
+  "flash_receipt": "artifacts\\radio-0.13\\flash_receipts\\20261207T162937_441241Z.json",
+  "normal_startup_validated": true,
+  "aprs_persistence_requires_0_13_1": true
+}

@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "port": "COM5",
+  "before": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 73523,
+    "gps_errors": 0,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": true,
+    "tx_inhibited": true,
+    "nor_read_only": false,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "storage_protocol": 3,
+    "jedec_valid": true
+  },
+  "logical_channel_table_sha256": "240d78713eac83cdd1b0b4e8db9773b720a3ec74809a25554faf2d6d491fd8b3",
+  "changed_setting_survived_reset": true,
+  "original_settings_restored_after_reset": true,
+  "after": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 2272,
+    "gps_errors": 3,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": true,
+    "tx_inhibited": true,
+    "nor_read_only": false,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "storage_protocol": 3,
+    "jedec_valid": true
+  }
+}

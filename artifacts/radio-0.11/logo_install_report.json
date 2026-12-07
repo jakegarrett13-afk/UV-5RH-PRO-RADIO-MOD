@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "physical_start": "0x1e8000",
+  "bytes": 40960,
+  "before_sha256": "02b1c2234680617802901a77eae606ad02e4ddb4282ccbc60061eac5b2d90bba",
+  "readback_sha256": "48a6ac230196738f6eaeb82536720207856ad27c10259a4b89c8775bc734ef10",
+  "settings_and_guards_unchanged": true
+}

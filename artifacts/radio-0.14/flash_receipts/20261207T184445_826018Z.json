@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-07T18:44:45.826305+00:00",
+  "port": "COM5",
+  "package": "C:\\Users\\jakeg\\OneDrive\\Desktop\\UV-5RH PRO\\artifacts\\radio-0.14\\UV-5RH_PRO_0.14_CALLSIGN_BOOT.dat",
+  "sha256": "261cf362d2dc5ef326579797dac5741ef8f2b95f9c70316b6b46b17575d58447",
+  "updater_reported_success": true,
+  "verification": "Loader block acknowledgments and final checksum; not an independent executable readback"
+}

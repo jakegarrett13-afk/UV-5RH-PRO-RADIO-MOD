@@ -1,0 +1,14 @@
+2026-12-06 19:10:15,264 - INFO - Starting firmware update from C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\radio-0.11\UV-5RH_PRO_0.11_REAPER.dat on COM5
+2026-12-06 19:10:15,273 - INFO - Header indicates firmware size: 86016 bytes
+2026-12-06 19:10:15,273 - INFO - Firmware header validation passed
+2026-12-06 19:10:15,273 - INFO - Firmware file size validation passed: C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\radio-0.11\UV-5RH_PRO_0.11_REAPER.dat (86096 bytes)
+2026-12-06 19:10:15,273 - INFO - Padding firmware data from 86096 to 524288 bytes
+2026-12-06 19:10:15,274 - INFO - Firmware size from header: 86016 bytes
+2026-12-06 19:10:15,275 - INFO - Initiating handshake with radio
+2026-12-06 19:10:15,286 - INFO - Connected to new hardware radio
+2026-12-06 19:10:15,286 - INFO - Sending initial ACK
+2026-12-06 19:10:15,296 - INFO - Erasing flash memory - DO NOT INTERRUPT OR POWER OFF
+2026-12-06 19:10:16,657 - INFO - Sending PROGRAM command
+2026-12-06 19:10:16,668 - INFO - Beginning firmware upload
+2026-12-06 19:10:26,295 - INFO - Sending END command and checksum
+2026-12-06 19:10:26,306 - INFO - Firmware update completed successfully!

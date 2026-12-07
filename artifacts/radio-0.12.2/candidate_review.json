@@ -1,0 +1,17 @@
+{
+  "version": "0.12.2",
+  "installed": false,
+  "package_sha256": "6051ac774848509321b95bf669a52d3a39b28dc4c639e43dd98ebc91d8987cf9",
+  "app_artwork_settings_writes_required": false,
+  "no_hardware_writes_this_turn": true,
+  "software_validation": {
+    "rust_tests_passed": 88,
+    "python_tests_passed": 60,
+    "hardware_core_clippy": "passed",
+    "stock_lcd_reference": "Actual publishedV2_0_9 on/off emulation: off0, levels1800/2000/2200/2400/4095",
+    "compiled_kernel_pre_init": "LCDzero/keypad off confirmed before stack paint in actual ARM emulation",
+    "all9_apps": "byte-identical to installed0.12.1/0.11",
+    "main_fixed_stack_bytes": 2008,
+    "source_package_hashes": "verified"
+  }
+}

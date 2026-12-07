@@ -1,0 +1,178 @@
+{
+  "port": "COM5",
+  "timestamp_utc": "20261207T192739_886888Z",
+  "success": true,
+  "model": "BF-5RH",
+  "model_hex": "42462d355248ffff00ffffffffffffff",
+  "baud": 115200,
+  "firmware_version": "v1_0_09",
+  "hardware_version": "v1_0_0",
+  "program_date": "2026.09.19 07:07",
+  "bytes": 49152,
+  "sha256": "ff5c74547059d463326a984d398d6dec5d9ca804dc9969638b06d0dc51cd409d",
+  "contains_executable_firmware": false,
+  "trace": [
+    {
+      "tx": "000000000000000000000000ffffffff",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "41"
+    },
+    {
+      "tx": "50524f4752414d00",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "41"
+    },
+    {
+      "tx": "ffffffffffffffff",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "41"
+    },
+    {
+      "tx": "494e464f524d4154494f4e",
+      "baud": 115200
+    },
+    {
+      "rx_length": 16,
+      "expected_length": 16,
+      "rx_prefix": "42462d355248ffff00ffffffffffffff"
+    },
+    {
+      "tx": "52",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "41"
+    },
+    {
+      "tx": "52000000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "5700000000000000000000000000000000000000000060130000401700000022"
+    },
+    {
+      "tx": "52100000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "5710000000000000000000000000000000000000002545430025454300000000"
+    },
+    {
+      "tx": "52200000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "5720000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "tx": "52300000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "5730000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "tx": "52400000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "5740000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "tx": "52500000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "5750000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "tx": "52600000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "5760000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "tx": "52700000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "5770000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "tx": "52800000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "57800000ffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    {
+      "tx": "52900000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "5790000000ff00ffffffffffffffffffffffffffffffffffffffff0000000000"
+    },
+    {
+      "tx": "52a00000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "57a00000feffffffffffffffffffffffffffffff0100436f6e74616374203100"
+    },
+    {
+      "tx": "52b00000",
+      "baud": 115200
+    },
+    {
+      "rx_length": 4100,
+      "expected_length": 4100,
+      "rx_prefix": "57b0000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "tx": "454e4400",
+      "baud": 115200
+    },
+    {
+      "rx_length": 1,
+      "expected_length": 1,
+      "rx_prefix": "41"
+    }
+  ]
+}

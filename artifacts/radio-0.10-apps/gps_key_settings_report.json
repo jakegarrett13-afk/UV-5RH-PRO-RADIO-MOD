@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "changed_byte_indices": [
+    25
+  ],
+  "lower_side_short_function": "GPS",
+  "all_other_settings_unchanged": true,
+  "device_id": "Jake",
+  "tx_inhibit": false
+}

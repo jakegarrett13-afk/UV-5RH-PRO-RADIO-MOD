@@ -1,0 +1,56 @@
+   Compiling qtscan2 v0.1.0 (C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\firmware-pro\radio\apps\qtscan2)
+warning: creating a mutable reference to mutable static
+   --> src\logic.rs:167:23
+    |
+167 |     let st = unsafe { &mut STATE };
+    |                       ^^^^^^^^^^ mutable reference to mutable static
+    |
+    = note: mutable references to mutable statics are dangerous; it's undefined behavior if any other pointer to the static is used or if any other reference is created for the static while the mutable reference lives
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html>
+    = note: `#[warn(static_mut_refs)]` (part of `#[warn(rust_2024_compatibility)]`) on by default
+help: use `&raw mut` instead to create a raw pointer
+    |
+167 |     let st = unsafe { &raw mut STATE };
+    |                        +++
+
+warning: creating a mutable reference to mutable static
+   --> src\logic.rs:225:23
+    |
+225 |     let st = unsafe { &mut STATE };
+    |                       ^^^^^^^^^^ mutable reference to mutable static
+    |
+    = note: mutable references to mutable statics are dangerous; it's undefined behavior if any other pointer to the static is used or if any other reference is created for the static while the mutable reference lives
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html>
+help: use `&raw mut` instead to create a raw pointer
+    |
+225 |     let st = unsafe { &raw mut STATE };
+    |                        +++
+
+warning: creating a shared reference to mutable static
+   --> src\logic.rs:258:23
+    |
+258 |     let st = unsafe { &STATE };
+    |                       ^^^^^^ shared reference to mutable static
+    |
+    = note: shared references to mutable statics are dangerous; it's undefined behavior if the static is mutated or if a mutable reference is created for it while the shared reference lives
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html>
+help: use `&raw const` instead to create a raw pointer
+    |
+258 |     let st = unsafe { &raw const STATE };
+    |                        +++++++++
+
+warning: creating a shared reference to mutable static
+   --> src\logic.rs:285:23
+    |
+285 |     let st = unsafe { &STATE };
+    |                       ^^^^^^ shared reference to mutable static
+    |
+    = note: shared references to mutable statics are dangerous; it's undefined behavior if the static is mutated or if a mutable reference is created for it while the shared reference lives
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/static-mut-references.html>
+help: use `&raw const` instead to create a raw pointer
+    |
+285 |     let st = unsafe { &raw const STATE };
+    |                        +++++++++
+
+warning: `qtscan2` (bin "qtscan2") generated 4 warnings
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.21s

@@ -1,0 +1,25 @@
+{
+  "port": "COM5",
+  "success": true,
+  "full_backup": true,
+  "read_only": true,
+  "hardware": {
+    "jedec_id": "c46015",
+    "flash_responding": true,
+    "flash_capacity": 2097152,
+    "cpuid": "0x412fc230",
+    "gps_bytes": 1708,
+    "gps_errors": 0,
+    "rf_chip_id": "0x4829",
+    "gps_enabled": true,
+    "gps_fix": false,
+    "tx_inhibited": true,
+    "nor_read_only": true,
+    "adc_unvalidated": true,
+    "spi_read_mode": 0,
+    "jedec_valid": true
+  },
+  "configuration_sha256": "49f995385b29f3fdc5a5449e31cf74aa6b37ef8ea1f9b2135b34a25c15bc4483",
+  "nor_sha256": "44dc9a135c02a57f025ed1c70b01a15d2aec277fa4a717a8e78b14463b4d9902",
+  "nor_bytes": 2097152
+}

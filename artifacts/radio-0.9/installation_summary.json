@@ -1,0 +1,11 @@
+{
+  "kernel_installed": true,
+  "matching_apps_installed_and_readback_verified": 9,
+  "device_id_saved": "Jake",
+  "settings_restored_after_app_update": true,
+  "tx_inhibit": false,
+  "band_lock": 9,
+  "development_cutoff_ms": 0,
+  "gps_fix": true,
+  "new_air_tests_pending": true
+}

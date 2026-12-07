@@ -1,0 +1,8 @@
+2026-12-07 11:09:39,030 - INFO - Starting firmware update from C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\radio-0.14.1\UV-5RH_PRO_0.14.1_APPROVED_JINGLE.dat on COM5
+2026-12-07 11:09:39,039 - INFO - Header indicates firmware size: 98304 bytes
+2026-12-07 11:09:39,039 - INFO - Firmware header validation passed
+2026-12-07 11:09:39,039 - INFO - Firmware file size validation passed: C:\Users\jakeg\OneDrive\Desktop\UV-5RH PRO\artifacts\radio-0.14.1\UV-5RH_PRO_0.14.1_APPROVED_JINGLE.dat (98384 bytes)
+2026-12-07 11:09:39,039 - INFO - Padding firmware data from 98384 to 524288 bytes
+2026-12-07 11:09:39,041 - INFO - Firmware size from header: 98304 bytes
+2026-12-07 11:09:39,041 - INFO - Initiating handshake with radio
+2026-12-07 11:09:49,047 - ERROR - No response from radio. Is the radio in update mode?

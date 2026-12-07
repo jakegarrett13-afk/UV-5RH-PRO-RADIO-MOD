@@ -5,6 +5,8 @@ from pathlib import Path
 import struct
 import subprocess
 
+from pro_container import V2_HEADER
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "artifacts/radio-0.14.5"
 FLASH_BASE = 0x08001000
@@ -55,7 +57,7 @@ def flatten_elf(data):
     return bytes(image), allocated, stack - ram_end
 
 
-def package_binary(payload, template):
+def package_binary(payload, template=V2_HEADER):
     header = bytearray(template[:80])
     if len(header) != 80 or header[:7] != b"BaoFeng" or header[16:22] != b"BF_5RH" or header[48:56] != b"V2.0.0.0":
         raise ValueError("Expected PRO V2 container header")
@@ -80,8 +82,7 @@ def main():
     arena = next(s for s in sections if s["name"] == ".uninit")
     if arena["address"] != 0x20000800 or arena["size"] != 8192:
         raise ValueError("Overlay arena moved: review ABI generation and rebuild all apps before release")
-    template = (ROOT / "research/Baofeng-5RHPRO-RE/firmware/BF_5RH_501_v2_0_9.dat").read_bytes()
-    package = package_binary(payload, template)
+    package = package_binary(payload)
     stem = "UV-5RH_PRO_0.14.5_CHANNEL_MEMORY"
     (OUT / f"{stem}.bin").write_bytes(payload)
     (OUT / f"{stem}.dat").write_bytes(package)

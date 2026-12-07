@@ -6,6 +6,8 @@ import struct
 import subprocess
 import sys
 
+from pro_container import V2_HEADER
+
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "firmware-pro/diagnostic/Cargo.toml"
 OUTPUT = ROOT / "artifacts/diagnostic"
@@ -26,8 +28,7 @@ def main():
     stack, reset = struct.unpack_from("<II", payload)
     if not (0x20000000 < stack <= 0x20004000 and 0x08001000 <= reset & ~1 < 0x08008000 and reset & 1):
         raise ValueError("Diagnostic vector placement is incorrect")
-    template = ROOT / "research/Baofeng-5RHPRO-RE/firmware/BF_5RH_501_v2_0_9.dat"
-    header = bytearray(template.read_bytes()[:80])
+    header = bytearray(V2_HEADER)
     if header[:7] != b"BaoFeng" or header[16:22] != b"BF_5RH" or header[48:56] != b"V2.0.0.0":
         raise ValueError("Unknown V2 container header")
     padded = payload + b"\xff" * (-len(payload) % 4096)

@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "programming_reset_preserved_frequency": true,
+  "frequency_hz": 462650000,
+  "wide_fm": true,
+  "mic_step": 31,
+  "normal_ptt_available": true,
+  "band_lock": 9
+}

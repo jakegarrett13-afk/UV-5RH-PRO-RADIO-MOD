@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "requested_power": "low",
+  "pc_keys_transmitter": false,
+  "master_side": 0,
+  "changed_byte_indices": [
+    16
+  ],
+  "before_sha256": "7f83ab99c0526c3838d0858a616ed6dd18c24c8cda36c51a614e5af869ef0c5d",
+  "after_sha256": "48d33a7bddefe5aa2aaad26432f07d26f8d14bad09aeb27d7f87e50c2f526b10",
+  "all_other_vfo_bytes_unchanged": true,
+  "settings_unchanged": true
+}
