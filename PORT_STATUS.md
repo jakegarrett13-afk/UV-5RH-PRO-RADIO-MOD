@@ -1,4 +1,47 @@
-# Current: 0.14.5 on BOTH radios, owner confirmed ("both radios are good")
+# Current: 0.14.6 UV-5RM receive fixes built, NOT installed (both radios on 0.14.5)
+
+2026-12-20. GitHub #1 ("Radio stuck in TX-Prohibited"): reporter's PRO is
+hardware v1_0_4, stock v2_0_09, RF chip BK4819 (0x4819). validate_status
+requires 0x4829, so commissioning refused and the radio stayed on the 0.14.2
+commissioning kernel: settings uncommitted -> Settings::DEFAULT (tx_forbid,
+CE band lock), NOR read-only. Working as designed; BK4819 TX with BK4829
+PA/register values is unsafe. Verified path checked: commissioning's final
+write sets tx_forbid=0 and band_lock=9 (UNLOCK) with readback, and
+install_test_build leaves settings untouched. README now dated, with a
+verified-hardware/TX-lock warning (v1_0_09, hw v1_0_0, BK4829 only).
+
+Ported from the UV-5RM firmware's 2026-12-20 changes (UV-5RM-Radio-Mod edd6a58,
+7b0a944). The PRO's fd6818b.rs driver is the same BK4829 (ID 0x4829) code, so
+the RF values carry over unchanged.
+- AM (UV-5RM #15): BK4829 AM demodulator via REG31 bit0 (read-modify-write),
+  REG42=0x6F5C, REG2A=0x7434 (FM values saved/restored), REG43=0x345C,
+  REG2B=0x0500, AGC REG14=0x0000/REG49=(50<<7)|32. AM no longer uses the
+  BK4819 0x0600 route with volume fixed at 0xB3AA; it uses calibrated volume.
+  enter_rx calls apply_modulation, so an AM channel at power-on is covered.
+- AFC (REG73 bit4) off in all modes (UV-5RM #14: strong carrier 12.5 kHz below
+  pulled in).
+- Narrow REG43 0x4048 -> 0x2048 (RF filter step 2; was 4, wider than wide's 3).
+- leave_app releases the fixed AGC (SPECTRUM/BAND SWEEP returning Exit never
+  got Leave).
+- read_mic_level returns 0 while RX audio is open (UV-5RM #5 earpiece drilling).
+  The PRO kernel and apps don't call it today (VOX disabled); a guard for later.
+Not ported, with reasons: TEXT-opens-and-sends loader fix (owner: TEXT was
+fine on the PRO, and build_pro_apps.py already sets bss_len to the real end of
+.bss); KEYS 9 skip (9 is GPS on the PRO, not NONE); boot RX
+(already enter_rx since 0.3.1); TEXT device ID (already a kernel feature with
+case-preserving IDs); flash savings (95 KB of 124 KB used); TXINH/FLOCK
+defaults (commissioning requires a blank radio to report TX inhibited, and the
+settings template already sets TXINH off and FLOCK UNLOCK).
+ABI unchanged, so installed apps stay valid.
+95,644raw/98,384container. SHA
+fbac21777e4a93229fa72aea2cfe13f406d6e22c8322843e8bd0fe91942d4fc9.
+116 Rust/Clippy/76 Python pass.
+Needs owner approval+update mode: py tools/install_test_build.py 0.14.6
+--expected-sha256 <SHA> --port COM5. Checks: airband AM level and strong-AM
+distortion; two radios 12.5 kHz apart (TX on the lower) on wide and narrow;
+same-frequency narrow audio and squelch; SPECTRUM then Exit, main-screen RX normal.
+
+# Historical: 0.14.5 on BOTH radios, owner confirmed ("both radios are good")
 
 RX/TX LEDs and channel/side memory across power cycles confirmed on both units.
 Repository cleaned (build dirs/caches removed) and published to GitHub.

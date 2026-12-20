@@ -56,7 +56,7 @@ fn main() {
 
     println!(
         "cargo:rustc-env=GIT_VERSION={}",
-        format!("PRO 0.14.5 {}", git_version())
+        format!("PRO 0.14.6 {}", git_version())
     );
     watch_git_dir();
 }

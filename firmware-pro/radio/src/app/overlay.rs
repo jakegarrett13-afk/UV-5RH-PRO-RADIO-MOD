@@ -344,6 +344,9 @@ fn leave_app(app: &mut App, syst: &mut SYST) {
         app.set_ptt(syst, false);
     }
     app.mode = if tool { Mode::ToolsMenu } else { Mode::AppMenu };
+    // An app that returns Exit gets no Leave event, so SPECTRUM and BAND SWEEP
+    // left their fixed AGC gain in place on the main screen until a restart.
+    app.radio_mut().set_agc_fix(syst, None);
     app.sync_watching_to_master(syst);
     app.reset_key_idle();
 }

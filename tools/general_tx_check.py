@@ -61,7 +61,7 @@ def parse_aprs(data):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--port',default='COM5')
-    p.add_argument('--kernel',choices=('radio-0.9','radio-0.9.1','radio-0.10','radio-0.10.1','radio-0.11','radio-0.12','radio-0.12.1','radio-0.12.2','radio-0.13','radio-0.13.1','radio-0.14','radio-0.14.1','radio-0.14.2','radio-0.14.3','radio-0.14.4','radio-0.14.5'),default='radio-0.14.5')
+    p.add_argument('--kernel',choices=('radio-0.9','radio-0.9.1','radio-0.10','radio-0.10.1','radio-0.11','radio-0.12','radio-0.12.1','radio-0.12.2','radio-0.13','radio-0.13.1','radio-0.14','radio-0.14.1','radio-0.14.2','radio-0.14.3','radio-0.14.4','radio-0.14.5','radio-0.14.6'),default='radio-0.14.6')
     p.add_argument('--timing',action='store_true')
     p.add_argument('--boot',action='store_true',help='Read0.11 startup fade timing')
     p.add_argument('--screen',action='store_true',help='Read0.12 last runtime backlight state')
@@ -90,7 +90,7 @@ def main():
                     if len(raw)!=16 or raw[:4]!=b'BTF1':raise ValueError('Invalid boot timing report')
                     target,image_ready,main_ready=struct.unpack_from('<3I',raw,4)
                     report['boot']={'target_ms':target,'image_ready_ms':image_ready,'main_screen_ready_ms':main_ready,'enabled':settings[30]!=0}
-                    expected=3500 if args.kernel in ('radio-0.14.1','radio-0.14.2','radio-0.14.3','radio-0.14.4','radio-0.14.5') else 3000
+                    expected=3500 if args.kernel in ('radio-0.14.1','radio-0.14.2','radio-0.14.3','radio-0.14.4','radio-0.14.5','radio-0.14.6') else 3000
                     if target!=expected or not main_ready or (settings[30]!=0 and not expected<=main_ready<=expected+500):
                         raise ValueError('Startup is outside the configured timing budget')
                 if args.screen:
@@ -101,8 +101,8 @@ def main():
                         'rx_audio_open':bool(flags&2),'transmitting':bool(flags&4),
                         'app_hold':bool(flags&8),'timeout_setting':(flags>>8)&255,
                         'last_runtime_update_ms':at,'dac_word':dac,
-                        'keypad_lamps_off':bool(flags&0x10000) if args.kernel in ('radio-0.12.1','radio-0.12.2','radio-0.13','radio-0.13.1','radio-0.14','radio-0.14.1','radio-0.14.2','radio-0.14.3','radio-0.14.4','radio-0.14.5') else None,
-                        'lcd_brightness_zero':dac==0 if args.kernel in ('radio-0.12.2','radio-0.13','radio-0.13.1','radio-0.14','radio-0.14.1','radio-0.14.2','radio-0.14.3','radio-0.14.4','radio-0.14.5') else None}
+                        'keypad_lamps_off':bool(flags&0x10000) if args.kernel in ('radio-0.12.1','radio-0.12.2','radio-0.13','radio-0.13.1','radio-0.14','radio-0.14.1','radio-0.14.2','radio-0.14.3','radio-0.14.4','radio-0.14.5','radio-0.14.6') else None,
+                        'lcd_brightness_zero':dac==0 if args.kernel in ('radio-0.12.2','radio-0.13','radio-0.13.1','radio-0.14','radio-0.14.1','radio-0.14.2','radio-0.14.3','radio-0.14.4','radio-0.14.5','radio-0.14.6') else None}
                     if len(raw)==32:
                         output,control,gpio=struct.unpack_from('<3I',raw,20)
                         report['screen'].update(lcd_dac_output=output,dac_control=hex(control),pa5_mode=(gpio>>20)&15)

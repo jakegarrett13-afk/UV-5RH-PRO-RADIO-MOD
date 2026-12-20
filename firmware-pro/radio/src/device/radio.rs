@@ -477,6 +477,12 @@ impl<'a> Radio<'a> {
     const MIC_MUTE_SETTLE_US: u32 = 500;
 
     pub fn read_mic_level(&mut self, syst: &mut SYST) -> u8 {
+        // While receive audio is open, don't pulse the amplifier off and on to
+        // sample the mic: the pulses are heard as drilling in an earpiece
+        // (UV-5RM #5). VOX ignores the level during reception anyway.
+        if self.speaker_on && !self.tx_state {
+            return 0;
+        }
         let was_on = self.speaker_on;
         if was_on {
             self.set_speaker(false);

@@ -8,7 +8,7 @@ import subprocess
 from pro_container import V2_HEADER
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "artifacts/radio-0.14.5"
+OUT = ROOT / "artifacts/radio-0.14.6"
 FLASH_BASE = 0x08001000
 FLASH_LIMIT = 124 * 1024
 
@@ -83,7 +83,7 @@ def main():
     if arena["address"] != 0x20000800 or arena["size"] != 8192:
         raise ValueError("Overlay arena moved: review ABI generation and rebuild all apps before release")
     package = package_binary(payload)
-    stem = "UV-5RH_PRO_0.14.5_CHANNEL_MEMORY"
+    stem = "UV-5RH_PRO_0.14.6_RX_FIXES"
     (OUT / f"{stem}.bin").write_bytes(payload)
     (OUT / f"{stem}.dat").write_bytes(package)
     (OUT / f"{stem}.elf").write_bytes(elf.read_bytes())
@@ -97,7 +97,7 @@ def main():
     source_hashes.update({str(p.relative_to(ROOT)).replace("\\", "/"): hashlib.sha256(p.read_bytes()).hexdigest()
                           for p in (ROOT / "firmware-pro/radio").iterdir() if p.name in ("Cargo.toml", "Cargo.lock", "memory.x", "build.rs")})
     metadata = {
-        "version": "0.14.5", "purpose": "Selected channel, VFO/channel mode and A/B side survive power cycles (saved when stable; PRO has no soft power key); owner-confirmed RX/TX LEDs from 0.14.4",
+        "version": "0.14.6", "purpose": "UV-5RM 2026-12-20 receive fixes: real BK4829 AM demodulator/filter/AGC, AFC off in all modes, tighter narrow RF filter, AGC reset on every app exit, no mic sampling with RX audio open",
         "installed": False, "hardware_validated": False, "required_loader": "V2_00_00",
         "startup_tune": {"file": "startup_tune.bin", "sha256": hashlib.sha256(tune).hexdigest(), "notes": 10, "pitches": "C#6 F#5 F#5 C#6 F#5 F#5 C#6 F#5 D6 F#5", "note_ms": 250, "repeat_count": 1, "gap_ms": 8, "boot_budget_ms": 3500, "controls": "Apply configure_boot_tune.py after flashing; existing BOOTSND controls playback"},
         "aprs_defaults": {"enabled": False, "station": "UV5RH-1", "callsign": "", "interval_seconds": 300, "report_channel": "current", "power": "low", "path": "direct"},
@@ -110,7 +110,8 @@ def main():
         "enabled": ["Channel/side memory saved 2 s after the selection settles, deferred during TX and scan", "RX green indicator BK4829 GPIO1 (stock squelch 0x08014506/0x08014b10, owner-confirmed on 0.14.3) and TX red indicator BK4829 GPIO2 (stock TX indicator callback 0x08018418)", "Separate APRS callsign as AX.25 source and device ID in report text; legacy ID fallback", "Owner-approved C#6 F#5 F#5 C#6 F#5 F#5 C#6 F#5 D6 F#5 once, exact 120 BPM eighth-note timing", "Settings/Channel Manager/Apps/Text/GPS/APRS launcher", "1200 baud Bell 202 AX.25 position beacon TX; off by default; UV5RH-1", "Reaper boot/menu artwork with orange accents", "Smooth DAC backlight fade with3.5-second total boot budget", "Read-only boot timing diagnostic", "GPS page with lower-side shortcut and saved15-minute UTC offset", "Fix-gated main clock and stock PRO voltage calculation", "TX generator cleanup and mic-free roger tail", "interrupt GPS reception with deferred parsing",
                     "GPS UTC clock and live observer-coordinate API", "PRO LCD and RF two-wire drivers",
                     "receiver/keypad test", "PLUS CPS handshake, CRC frames and read adapter",
-                    "physical NOR backup and hardware status", "Protected custom storage after explicit verified migration", "Measured front-key mapping and separate side-key detection", "PC0 battery ADC and PRO stock bar thresholds", "Qualified PTT diagnostic and read-only PRO PA preview", "Calibrated voice/VOX/app TX across stock calibration bands, normal user TXINH/FLOCK/TOT controls", "MIC GAIN five-bit control with voice-tested default31", "Validated release tail55.1Hz with factoryC4D8 gain and300ms hold", "GPS parser service during long LCD drawing and separate error counters", "TEXT first quick option sends live GPS location", "System device ID with case-preserving TEXT signatures", "TEXT keypad reference removed; all ten saved quick texts preserved"],
+                    "physical NOR backup and hardware status", "Protected custom storage after explicit verified migration", "Measured front-key mapping and separate side-key detection", "PC0 battery ADC and PRO stock bar thresholds", "Qualified PTT diagnostic and read-only PRO PA preview", "Calibrated voice/VOX/app TX across stock calibration bands, normal user TXINH/FLOCK/TOT controls", "MIC GAIN five-bit control with voice-tested default31", "Validated release tail55.1Hz with factoryC4D8 gain and300ms hold", "GPS parser service during long LCD drawing and separate error counters", "TEXT first quick option sends live GPS location", "System device ID with case-preserving TEXT signatures", "TEXT keypad reference removed; all ten saved quick texts preserved",
+                    "AM through the BK4829 AM demodulator (REG31 bit0, REG42/2A, 0x43=0x345C, AM AGC) at calibrated volume", "AFC disabled in every mode (REG73 bit4)", "Narrow RF filter step 2 (0x43=0x2048)", "Fixed AGC released whenever an app exits", "Mic level not sampled while receive audio is open"],
         "disabled": ["PC arming commands (not used by normal voice/apps)",
                      "VOX measurement", "Flashlight output (stock PA7 identified, not driven)",
                      "Writes to factory data, calibration and the metadata tail"],

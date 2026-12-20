@@ -16,7 +16,7 @@ def boot_payload(settings, tune, version='0.14.1'):
         raise ValueError('Expected 168-byte settings and 96-byte melody')
     if version == '0.14':
         phrase, units = (29,34,34,29,34,34,29,34,30,34)*2, 3
-    elif version in ('0.14.1','0.14.2','0.14.3','0.14.4','0.14.5'):
+    elif version in ('0.14.1','0.14.2','0.14.3','0.14.4','0.14.5','0.14.6'):
         phrase, units = (41,34,34,41,34,34,41,34,42,34), 8
     else:
         raise ValueError('No approved startup melody for this build')
